@@ -33,10 +33,26 @@ def corpus_for(projection: pd.DataFrame, grain: str) -> pd.DataFrame:
     return projection.sort_values("entity_id").reset_index(drop=True)
 
 
-def qrels_index(qrels: list[dict]) -> dict[str, dict[str, int]]:
+GRADE_MODES = ("commercial", "semantic")
+
+
+def effective_grade(row: dict, mode: str = "commercial") -> int:
+    """Gain used by the metrics.
+    * ``commercial`` (end-to-end, constraint-aware): the stored ``grade`` (0 for ineligible rows).
+    * ``semantic`` (semantic-search benchmarks, e.g. embeddings): the ``semantic_grade``, independent of commercial eligibility
+      (price / stock / MOQ / market / status_scope). Only the catalog-visibility policy still applies: an inactive listing is outside
+      the searchable catalog, so it carries 0 in both modes."""
+    if mode not in GRADE_MODES:
+        raise ValueError(f"mode must be one of {GRADE_MODES}")
+    if mode == "commercial":
+        return int(row["grade"])
+    return 0 if row.get("eligibility") == "out_of_scope_inactive" else int(row.get("semantic_grade", row["grade"]))
+
+
+def qrels_index(qrels: list[dict], mode: str = "commercial") -> dict[str, dict[str, int]]:
     out: dict[str, dict[str, int]] = defaultdict(dict)
     for r in qrels:
-        out[r["query_id"]][r["entity_id"]] = r["grade"]
+        out[r["query_id"]][r["entity_id"]] = effective_grade(r, mode)
     return out
 
 
@@ -102,8 +118,8 @@ def run_split(retriever: Retriever, queries: list[dict], cfg: RunConfig, *, k: i
 
 
 def evaluate_run(run: dict, queries: list[dict], qrels: list[dict], retriever: Retriever, cfg: RunConfig,
-                 *, ks=(5, 10), threshold: int = 2) -> pd.DataFrame:
-    grades_by_q = qrels_index(qrels)
+                 *, ks=(5, 10), threshold: int = 2, grade_mode: str = "commercial") -> pd.DataFrame:
+    grades_by_q = qrels_index(qrels, grade_mode)
     rows = []
     for q in queries:
         qid, grain = q["query_id"], q["target_grain"]
@@ -122,6 +138,8 @@ def evaluate_run(run: dict, queries: list[dict], qrels: list[dict], retriever: R
             index = df.set_index("entity_id")
             distinct = len({index.loc[i, "product_id"] for i in ranked[:10]})
         rows.append({"query_id": qid, "query_type": q["query_type"], "language": q["language"], "grain": grain,
+                     "eval_scope": q.get("eval_scope", "english_core" if q["language"] == "en" else "deferred_non_english"),
+                     "held_out_excluded": bool(q.get("held_out_excluded", False)), "grade_mode": grade_mode,
                      "expected_behavior": q["expected_behavior"], "family": q["family"], "split": q["split"],
                      "has_unsupported": bool(q["unsupported_constraints"]), "has_constraints": bool(split_constraints(q["constraints"], grain)[0]),
                      "top_score": run[qid][0][1] if run[qid] else 0.0, "violations@10": bad, "evaluated@10": seen,
@@ -130,13 +148,30 @@ def evaluate_run(run: dict, queries: list[dict], qrels: list[dict], retriever: R
     return pd.DataFrame(rows)
 
 
-def eligible(per_query: pd.DataFrame) -> pd.DataFrame:
-    """Queries that enter the headline averages: expected results and at least one relevant in scope."""
-    return per_query[(per_query["expected_behavior"] == "results") & per_query["has_relevant"]]
+def english_scope(per_query: pd.DataFrame) -> pd.DataFrame:
+    """Rows of the current English-first evaluation scope. Deferred (Arabic / mixed) queries are dropped. Frames produced before
+    dataset v2 have no ``eval_scope`` column; for them ``language == 'en'`` defines the scope."""
+    if "eval_scope" in per_query.columns:
+        return per_query[per_query["eval_scope"] == "english_core"]
+    return per_query[per_query["language"] == "en"]
 
 
-def summarize(per_query: pd.DataFrame, by: list[str] | None = None, keys=METRIC_KEYS) -> pd.DataFrame:
-    sub = eligible(per_query)
+def independent_scope(per_query: pd.DataFrame) -> pd.DataFrame:
+    """Drop ``held_out_excluded`` queries (contaminated by earlier tuning exposure) from every metric frame."""
+    if "held_out_excluded" in per_query.columns:
+        return per_query[~per_query["held_out_excluded"].astype(bool)]
+    return per_query
+
+
+def eligible(per_query: pd.DataFrame, *, english_only: bool = True) -> pd.DataFrame:
+    """Queries that enter the headline averages: expected results and at least one relevant in scope. ``english_only`` (default)
+    drops the deferred non-English queries; ``held_out_excluded`` queries are always dropped."""
+    base = independent_scope(english_scope(per_query) if english_only else per_query)
+    return base[(base["expected_behavior"] == "results") & base["has_relevant"]]
+
+
+def summarize(per_query: pd.DataFrame, by: list[str] | None = None, keys=METRIC_KEYS, *, english_only: bool = True) -> pd.DataFrame:
+    sub = eligible(per_query, english_only=english_only)
     if by:
         out = sub.groupby(by)[keys].mean()
         out["n"] = sub.groupby(by).size()
@@ -146,7 +181,8 @@ def summarize(per_query: pd.DataFrame, by: list[str] | None = None, keys=METRIC_
     return out
 
 
-def no_match_report(per_query: pd.DataFrame) -> dict:
+def no_match_report(per_query: pd.DataFrame, *, english_only: bool = True) -> dict:
+    per_query = independent_scope(english_scope(per_query) if english_only else per_query)
     nm = per_query[per_query["expected_behavior"] == "no_match"]
     cl = per_query[per_query["expected_behavior"] == "clarification"]
     return {"n_no_match": int(len(nm)), "no_match_returned_something": int(nm["returned_any"].sum()),
@@ -158,6 +194,7 @@ def tune_on_dev(retriever: Retriever, dev_queries: list[dict], dev_qrels: list[d
                 *, metric: str = "ndcg@10") -> pd.DataFrame:
     """Score every candidate on development queries only and return a ranked table (best first, ties by label)."""
     assert all(q["split"] == "dev" for q in dev_queries), "tuning is restricted to the development split"
+    assert not any(q.get("held_out_excluded") for q in dev_queries), "held_out_excluded queries can never be used for configuration selection"
     rows = []
     for cfg in candidates:
         run = run_split(retriever, dev_queries, cfg)
@@ -171,6 +208,7 @@ def score_held_out(retriever: Retriever, test_queries: list[dict], test_qrels: l
                    evaluation_dir: Path, expected_fingerprint: str | None) -> pd.DataFrame:
     """Guarded entry point for the final held-out evaluation. Raises HeldOutNotApproved without owner approval."""
     require_test_approval(evaluation_dir, expected_fingerprint)
+    test_queries = [q for q in test_queries if not q.get("held_out_excluded")]          # contaminated queries are never scored as held-out
     run = run_split(retriever, test_queries, cfg)
     return evaluate_run(run, test_queries, test_qrels, retriever, cfg)
 

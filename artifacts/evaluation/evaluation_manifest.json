@@ -1,21 +1,83 @@
 {
-  "dataset_fingerprint": "sha256:831647439977f2fe545b43d536c3fcd92eb9d1347f352ff72cb477642794fbe7",
+  "change_log": [
+    "closure: Q011 / Q137 flagged held_out_excluded (definitions and judgments preserved); 3 borderline grades documented for optional grade-1 sensitivity; semantic vs commercial grade modes",
+    "pool review of 239 flagged pairs (3 added as marginal, 236 explicit irrelevant) + 1 new pair from a v2 concept",
+    "judgment corrections: tuna_frozen, poultry, skincare, fasteners, furniture_office",
+    "strict/inclusive boundary semantics (lt_* keys); 4 existing 'under' queries re-keyed",
+    "new exclude_market_code (negation)",
+    "10 English queries appended (Q160-Q169)",
+    "judgments gain semantic_grade, judgment_kind, eligibility, violated/unverifiable constraints",
+    "eval_scope: Arabic / mixed deferred",
+    "cluster-based split audit (versioned corrections)"
+  ],
+  "company_projection_sha256": "627e80cdf98b81bc6fac4002c1e46e26058b717cb5027df999d4ecbb760f4a16",
+  "dataset_fingerprint": "sha256:4ddc77f3cb18f4bda45598a0341776cbae7e61c121ed6a044e5579bbc44306f3",
+  "dataset_version": "2.0.0-draft",
+  "english_independent_test_queries": 43,
   "files": {
-    "qrels_dev.jsonl": "7ce679d06ce7731bbbfb8a9b838c3b5c370205fb4f816a2db4c87717df54a95e",
-    "qrels_test.jsonl": "ec34f15ecc8177253355f6270b84f087b8d429a1cf6a31c963b27a89e6fa7b39",
-    "queries_dev.jsonl": "6542a0f14372fe7ed86414b3ab19b7319bbc9af0ca592e8d1749d9f682656514",
-    "queries_test.jsonl": "cf26fca246156ff457b89425463f124919b4609a73a214f75e51fa503bbb341b"
+    "qrels_dev.jsonl": "3dd258f89b4dac1a55f17d650c308263d4d9fff3ec80b64a49e90b5c2066393e",
+    "qrels_test.jsonl": "26e4a38937120532372856dbb713b45f8e01d58ee9701bd85867aac6f3eaa7f7",
+    "queries_dev.jsonl": "87784bb159af7151f6f731e6971edb96d353dad6ec1db4f36312b28e6f3dc6c1",
+    "queries_test.jsonl": "d46cc39e4e251c8b2a93c3d01bcff8eb2e14c828dc733200e0d2110164d35e3a"
   },
+  "held_out_excluded": [
+    "Q011",
+    "Q137"
+  ],
   "judgment_status": "provisional_generated",
-  "n_dev": 110,
-  "n_qrels": 908,
-  "n_qrels_dev": 611,
-  "n_qrels_test": 297,
-  "n_queries": 159,
-  "n_test": 49,
+  "n_deferred_non_english_queries": 24,
+  "n_dev": 115,
+  "n_english_core_queries": 145,
+  "n_qrels": 1200,
+  "n_qrels_dev": 822,
+  "n_qrels_test": 378,
+  "n_queries": 169,
+  "n_test": 54,
   "owner_approved": false,
+  "parent_dataset_fingerprint": "sha256:831647439977f2fe545b43d536c3fcd92eb9d1347f352ff72cb477642794fbe7",
   "release_fingerprint": "sha256:5221fdd66b240ca29aa3352f77142f6fd51fcc9c860bfd812e336128484fbeb0",
   "release_id": "sm06b-c2416a5cf4dae52c21fa01a1645ac5be2e91647a31c7d3f3b1ce6a9b919f21bc",
   "seed": 20260101,
+  "sensitivity_grade1_candidates": [
+    [
+      "furniture_bedroom",
+      "442090"
+    ],
+    [
+      "furniture_office",
+      "442090"
+    ],
+    [
+      "wood_articles",
+      "450490"
+    ]
+  ],
+  "split_corrections": [
+    {
+      "cluster": "amb_plastic",
+      "family": "special_listing_code",
+      "from": "dev",
+      "queries_moved": 1,
+      "reason": "family shares relevant products with a family of the other split (semantic leakage)",
+      "to": "test"
+    },
+    {
+      "cluster": "amb_oil",
+      "family": "amb_oil",
+      "from": "test",
+      "queries_moved": 2,
+      "reason": "family shares relevant products with a family of the other split (semantic leakage)",
+      "to": "dev"
+    },
+    {
+      "cluster": "amb_wood",
+      "family": "amb_wood",
+      "from": "dev",
+      "queries_moved": 1,
+      "reason": "family shares relevant products with a family of the other split (semantic leakage)",
+      "to": "test"
+    }
+  ],
+  "split_version": "v2",
   "test_set_frozen": false
 }

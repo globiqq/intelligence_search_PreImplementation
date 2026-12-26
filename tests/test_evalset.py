@@ -14,16 +14,18 @@ def test_drafted_dataset_passes_every_validation_check(drafted, projections):
 
 def test_dataset_size_and_composition(drafted):
     queries, _ = drafted
-    assert 140 <= len(queries) <= 175
+    assert 140 <= len(queries) <= 190
     types = {q["query_type"] for q in queries}
-    assert types >= {"exact_code", "exact_name", "keyword", "paraphrase", "typo", "arabic", "structured", "complex", "ambiguous", "no_match"}
+    assert types >= {"exact_code", "exact_name", "keyword", "paraphrase", "typo", "arabic", "structured", "complex", "ambiguous", "no_match", "negation"}
     assert {q["language"] for q in queries} >= {"en", "ar"}
     assert {q["target_grain"] for q in queries} == {"product", "listing", "company"}
 
 
 def test_unique_ids_and_stable_regeneration(drafted, projections, tables, config):
     queries, qrels = drafted
-    again_q, again_r = E.draft_dataset(projections, tables["markets"], seed=config["seed"])
+    from globiq_search.config import ARTIFACTS
+    again_q, again_r, _, _ = E.build_v2(tables, config["documented_release_id"], seed=config["seed"], test_fraction=config["split"]["test_fraction"],
+                                        baseline_dir=ARTIFACTS / "evaluation" / "baseline_v1")
     assert again_q == queries and again_r == qrels
     assert E.dataset_fingerprint(queries, qrels, "x") == E.dataset_fingerprint(again_q, again_r, "x")
 

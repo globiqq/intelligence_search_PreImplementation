@@ -1,0 +1,30 @@
+{
+  "ambiguous_queries": 7,
+  "approval_fingerprint": "sha256:4ddc77f3cb18f4bda45598a0341776cbae7e61c121ed6a044e5579bbc44306f3",
+  "baseline_v1_provisional": "artifacts/lexical/baseline_v1_provisional/",
+  "dataset_fingerprint": "sha256:4ddc77f3cb18f4bda45598a0341776cbae7e61c121ed6a044e5579bbc44306f3",
+  "dataset_version": "2.0.0-draft",
+  "deferred_non_english_dev_queries_excluded": 15,
+  "english_dev_queries": 100,
+  "frozen_config_sha256": "18bb9e2ed26b735faf366d7707d3bd4d73d9a2ce499ca5bd31994c735dadcb91",
+  "grid_configurations": 312,
+  "held_out_excluded": [
+    "Q011",
+    "Q137"
+  ],
+  "held_out_scored": false,
+  "metric_eligible_queries": 81,
+  "mode": "DEV-ONLY, owner-approved dataset (held-out NOT scored)",
+  "no_match_queries": 12,
+  "notebook": "03_lexical_search_benchmark",
+  "parent_dataset_fingerprint": "sha256:831647439977f2fe545b43d536c3fcd92eb9d1347f352ff72cb477642794fbe7",
+  "projection_sha256": {
+    "company": "627e80cdf98b81bc6fac4002c1e46e26058b717cb5027df999d4ecbb760f4a16",
+    "listing": "449097d655611ad04677f9adc7d1e1895faa9539e1736e33efc9c8a27808c20d",
+    "product": "774c3d27ea282b7ea7654462a694630021049f3f0b7875d9949442322383e261"
+  },
+  "release_fingerprint": "sha256:5221fdd66b240ca29aa3352f77142f6fd51fcc9c860bfd812e336128484fbeb0",
+  "release_id": "sm06b-c2416a5cf4dae52c21fa01a1645ac5be2e91647a31c7d3f3b1ce6a9b919f21bc",
+  "run_hash_bm25_dev": "47fde85e4378471f",
+  "run_hash_primary_dev": "2a1ac7f2f82ef873"
+}

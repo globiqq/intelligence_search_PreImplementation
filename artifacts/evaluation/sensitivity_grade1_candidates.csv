@@ -1,0 +1,4 @@
+﻿concept,product,baseline_grade,sensitivity_grade,queries,splits,rows_affected,why
+furniture_bedroom,442090,0,1,Q061,test,1,"wooden articles of furniture not falling in chapter 94 (marquetry, caskets): furniture-like wooden articles"
+furniture_office,442090,0,1,"Q036, Q096",test,2,same product 442090 judged for 'wooden office furniture'
+wood_articles,450490,0,1,,,0,agglomerated cork articles: nearest plant-material neighbour of 'wooden articles'

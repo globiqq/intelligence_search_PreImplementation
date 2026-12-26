@@ -1,0 +1,516 @@
+{
+  "approval_json_exists": false,
+  "closure": {
+    "english_dev_reconciliation": {
+      "denominators": {
+        "mrr": 81,
+        "ndcg@k (k=5,10)": 81,
+        "precision@k (k=5,10)": 81,
+        "recall@k (k=5,10)": 81
+      },
+      "eligible": 81,
+      "eligible_by_grain": {
+        "company": 9,
+        "listing": 16,
+        "product": 56
+      },
+      "eligible_by_type": {
+        "complex": 7,
+        "exact_code": 7,
+        "exact_name": 9,
+        "keyword": 21,
+        "negation": 2,
+        "paraphrase": 15,
+        "structured": 10,
+        "typo": 10
+      },
+      "eligible_with_fewer_relevant_than_10": 77,
+      "eligible_with_fewer_relevant_than_5": 72,
+      "english_queries": 100,
+      "reasons": {
+        "ambiguous / clarification (scored separately)": 7,
+        "metric-eligible": 81,
+        "no_match (scored separately: false-positive rate, judged_distractor@k)": 12
+      },
+      "split": "dev"
+    },
+    "english_independent_test_queries": 43,
+    "english_test_reconciliation_labels_only": {
+      "denominators": {
+        "mrr": 39,
+        "ndcg@k (k=5,10)": 39,
+        "precision@k (k=5,10)": 39,
+        "recall@k (k=5,10)": 39
+      },
+      "eligible": 39,
+      "eligible_by_grain": {
+        "company": 3,
+        "listing": 13,
+        "product": 23
+      },
+      "eligible_by_type": {
+        "complex": 2,
+        "exact_code": 3,
+        "exact_name": 4,
+        "keyword": 9,
+        "negation": 1,
+        "paraphrase": 6,
+        "structured": 7,
+        "typo": 7
+      },
+      "eligible_with_fewer_relevant_than_10": 37,
+      "eligible_with_fewer_relevant_than_5": 31,
+      "english_queries": 45,
+      "reasons": {
+        "ambiguous / clarification (scored separately)": 1,
+        "held_out_excluded": 2,
+        "metric-eligible": 39,
+        "no_match (scored separately: false-positive rate, judged_distractor@k)": 3
+      },
+      "split": "test"
+    },
+    "held_out_excluded": [
+      "Q011",
+      "Q137"
+    ],
+    "nb03_frozen_fingerprint": "sha256:831647439977f2fe545b43d536c3fcd92eb9d1347f352ff72cb477642794fbe7",
+    "nb03_status": "STALE",
+    "q164_listing_LST-000220": {
+      "effective_commercial_grade": 0,
+      "eligibility": "ineligible",
+      "relevant_items_commercial_mode": 5,
+      "relevant_items_semantic_mode": 10,
+      "semantic_grade": 2,
+      "violated": [
+        "lt_unit_price_usd"
+      ]
+    },
+    "sensitivity_grade1_candidates": [
+      {
+        "baseline_grade": 0,
+        "concept": "furniture_bedroom",
+        "product": "442090",
+        "queries": [
+          "Q061"
+        ]
+      },
+      {
+        "baseline_grade": 0,
+        "concept": "furniture_office",
+        "product": "442090",
+        "queries": [
+          "Q036",
+          "Q096"
+        ]
+      },
+      {
+        "baseline_grade": 0,
+        "concept": "wood_articles",
+        "product": "450490",
+        "queries": []
+      }
+    ],
+    "tune_on_dev_refuses_test_and_held_out_excluded": true
+  },
+  "dataset_fingerprint": "sha256:4ddc77f3cb18f4bda45598a0341776cbae7e61c121ed6a044e5579bbc44306f3",
+  "dataset_version": "2.0.0-draft",
+  "english_scope": {
+    "coverage_counts_consistent": true,
+    "coverage_report_deferred": 24,
+    "coverage_report_english_queries": 145,
+    "deferred_among_them": 15,
+    "deferred_in_default_eligible": 0,
+    "deferred_in_that_diagnostic_view": 14,
+    "deferred_query_ids": [
+      "Q002",
+      "Q086",
+      "Q087",
+      "Q088",
+      "Q089",
+      "Q090",
+      "Q091",
+      "Q092",
+      "Q093",
+      "Q094",
+      "Q095",
+      "Q096",
+      "Q097",
+      "Q098",
+      "Q099",
+      "Q100",
+      "Q101",
+      "Q102",
+      "Q103",
+      "Q104",
+      "Q127",
+      "Q140",
+      "Q150",
+      "Q156"
+    ],
+    "dev_queries_scored_with_a_trivial_exact_run_(not_tuning,_not_test)": 115,
+    "eligible_rows_default_english_only": 81,
+    "eligible_rows_if_english_only_false_(diagnostic_only)": 95,
+    "finding_before_fix": "FAILED: benchmark.eligible / summarize / no_match_report had no scope filter, so a re-run would have averaged the 24 Arabic/mixed queries into every headline and sliced metric (the per-query frame carried only `language`). Fixed minimally: evaluate_run now records eval_scope; eligible / summarize / no_match_report default to english_only=True (english_only=False remains available for a labelled diagnostic).",
+    "legacy_frame_without_eval_scope_filtered_by_language": 0,
+    "no_match_report_excludes_deferred": true,
+    "summarize_by_query_type_has_arabic_slice": false,
+    "summarize_default_n": 81
+  },
+  "generic_sample": {
+    "allocation": {
+      "detergent": 3,
+      "fur": 4,
+      "furniture_bedroom": 1,
+      "furniture_office": 1,
+      "jute": 1,
+      "knitted_fabric": 1,
+      "lubricant": 3,
+      "mineral_water": 1,
+      "ore": 1,
+      "paper_scrap": 1,
+      "pet_food": 1,
+      "raw_cotton": 1,
+      "safety_shoes": 1,
+      "soft_drinks": 1,
+      "sugar": 1,
+      "terry_fabric": 1,
+      "veg_oil": 2,
+      "wood_articles": 4,
+      "wool_yarn": 1
+    },
+    "clearly_wrong": 0,
+    "concepts": 19,
+    "confirmed_irrelevant": 27,
+    "method": "largest-remainder proportional allocation (min 1 per concept), then SHA-256(concept|product) order within a concept",
+    "population": 191,
+    "questionable": [
+      {
+        "concept": "furniture_bedroom",
+        "product_code": "442090",
+        "reviewer_note": "description includes 'wooden articles of furniture not falling in chapter 94' - furniture-like wooden articles; bedroom furniture itself is 940350. Irrelevant is defensible; marginal (1) is arguable."
+      },
+      {
+        "concept": "furniture_office",
+        "product_code": "442090",
+        "reviewer_note": "same product as above for 'wooden office furniture' (940330): arguable marginal (1)."
+      },
+      {
+        "concept": "wood_articles",
+        "product_code": "450490",
+        "reviewer_note": "agglomerated cork articles: cork is not wood, but is the nearest plant-material neighbour of 'wooden articles' (HS chapter 45); arguable marginal (1)."
+      }
+    ],
+    "sample_size": 30
+  },
+  "held_out_contamination": {
+    "correction_applied": "Q011 and Q137 carry held_out_excluded = true (definitions, judgments and split label preserved for lineage); they are removed from independent test metrics and from configuration selection.",
+    "dev_to_test_migrations": [
+      {
+        "error_analysis_cause": [],
+        "family": "special_listing_code",
+        "in_top10_ranked_results_file": 21,
+        "inspected_in_error_analysis": false,
+        "query_id": "Q011",
+        "scored_in_nb03_runs": 6,
+        "text": "LST-000159",
+        "used_in_nb03_tuning_average": true,
+        "v1_split": "dev",
+        "v2_split": "test"
+      },
+      {
+        "error_analysis_cause": [
+          "ambiguous query answered without clarification"
+        ],
+        "family": "amb_wood",
+        "in_top10_ranked_results_file": 32,
+        "inspected_in_error_analysis": true,
+        "query_id": "Q137",
+        "scored_in_nb03_runs": 6,
+        "text": "wood",
+        "used_in_nb03_tuning_average": false,
+        "v1_split": "dev",
+        "v2_split": "test"
+      }
+    ],
+    "finding": "CONTAMINATED: two v1-dev queries now sit in the held-out test split. Q011 (exact listing-code lookup) was one of the dev queries averaged for NB03 tuning selection; Q137 ('wood', ambiguous, expected clarification) is excluded from the tuning average but was scored and appeared in the dev error analysis (the author inspected its failure). The two test->dev moves (Q131, Q140) were never scored or inspected by NB03, so moving them into dev contaminates nothing (it only shrinks the clean test set).",
+    "flagged": [
+      "Q011",
+      "Q137"
+    ],
+    "gap_between_best_and_second_best_config_per_method_(ndcg@10)": {
+      "bm25": 0.0,
+      "char_tfidf": 0.0244,
+      "overlap": 0.002,
+      "word_tfidf": 0.0005
+    },
+    "independent_test_queries": {
+      "all": 52,
+      "english_core": 43
+    },
+    "max_effect_of_one_query_on_a_config_mean": 0.0111,
+    "nb03_eligible_dev_queries_in_tuning_average": 91,
+    "test_to_dev_migrations": [
+      "Q131",
+      "Q140"
+    ],
+    "test_to_dev_were_ever_scored_by_nb03": false,
+    "tuning_influence": "bounded, not zero: dropping one query changes any config's dev mean by at most 1/(N-1); per-method best-vs-second-best gaps are given above. Whether Q011 changed a winner cannot be shown without re-running the 312-configuration grid, which is not permitted before owner approval."
+  },
+  "nb03_reconciliation": {
+    "categories_exclusive_over_union": {
+      "A_moved_out_of_dev": 2,
+      "B_moved_into_dev": 2,
+      "C_new_in_dev": 5,
+      "D_definition_changed": 3,
+      "E_graded_judgments_changed": 8,
+      "F_only_explicit_grade0_rows_added": 13,
+      "G_unchanged": 84
+    },
+    "explanation": "The earlier '33 changed + 84 unchanged = 117' counted the UNION of v1-dev (110) and v2-dev (115) queries (117 distinct ids), not the 110 v1 dev queries; 'changed' mixed moved, new, re-keyed and judgment-changed queries.",
+    "ids": {
+      "A_moved_out_of_dev": [
+        "Q011",
+        "Q137"
+      ],
+      "B_moved_into_dev": [
+        "Q131",
+        "Q140"
+      ],
+      "C_new_in_dev": [
+        "Q161",
+        "Q162",
+        "Q165",
+        "Q168",
+        "Q169"
+      ],
+      "D_definition_changed": [
+        "Q106",
+        "Q108",
+        "Q121"
+      ],
+      "E_graded_judgments_changed": [
+        "Q028",
+        "Q050",
+        "Q064",
+        "Q072",
+        "Q086",
+        "Q097",
+        "Q122",
+        "Q130"
+      ]
+    },
+    "queries_metric_neutral_or_unchanged": 97,
+    "queries_whose_nb03_metrics_could_differ_on_a_rerun": 20,
+    "union_dev_v1_or_v2": 117,
+    "v1_and_v2_dev": 108,
+    "v1_dev_queries": 110,
+    "v2_dev_queries": 115,
+    "view_of_v1_dev_110": {
+      "A_moved_out_of_dev": 2,
+      "D_definition_changed": 3,
+      "E_graded_judgments_changed": 8,
+      "F_only_explicit_grade0_rows_added": 13,
+      "G_unchanged": 84
+    },
+    "view_of_v2_dev_115": {
+      "B_moved_into_dev": 2,
+      "C_new_in_dev": 5,
+      "D_definition_changed": 3,
+      "E_graded_judgments_changed": 8,
+      "F_only_explicit_grade0_rows_added": 13,
+      "G_unchanged": 84
+    }
+  },
+  "owner_review": {
+    "boundary_examples": [
+      {
+        "eligibility": "eligible",
+        "grade": 2,
+        "listing": "LST-000220",
+        "price_per_unit": "3.9500",
+        "query": "Q163 'at most 3.95' (inclusive)"
+      },
+      {
+        "eligibility": "ineligible",
+        "grade": 0,
+        "listing": "LST-000220",
+        "price_per_unit": "3.9500",
+        "query": "Q164 'below 3.95' (strict)",
+        "violated": [
+          "lt_unit_price_usd"
+        ]
+      }
+    ],
+    "boundary_pair": {
+      "Q163": "chocolate at most 3.95 USD per kg",
+      "Q164": "chocolate below 3.95 USD per kg"
+    },
+    "fingerprint": "sha256:4ddc77f3cb18f4bda45598a0341776cbae7e61c121ed6a044e5579bbc44306f3",
+    "judgment_changes": [
+      {
+        "concept": "dried_fruit",
+        "product": "200899",
+        "reason": "Prepared or preserved fruit and nuts (with added sugar/spirit): a related preserved-fruit neighbour, not dried fruit as such.",
+        "v1": "unjudged",
+        "v2": 1
+      },
+      {
+        "concept": "ink",
+        "product": "960990",
+        "reason": "Pastels, drawing charcoals and writing/drawing chalks: related writing/drawing media, but not ink.",
+        "v1": "unjudged",
+        "v2": 1
+      },
+      {
+        "concept": "womens_clothing",
+        "product": "430310",
+        "reason": "Furskin apparel and clothing accessories: apparel, but no gender indicated: related, not clearly women's clothing.",
+        "v1": "unjudged",
+        "v2": 1
+      },
+      {
+        "concept": "tuna_frozen",
+        "product": "051191",
+        "reason": "fish by-products unfit for consumption",
+        "v1": 1,
+        "v2": "0 (hard negative)"
+      },
+      {
+        "concept": "poultry",
+        "product": "160239",
+        "reason": "prepared poultry is a neighbour, like prepared beef",
+        "v1": 2,
+        "v2": 1
+      },
+      {
+        "concept": "skincare",
+        "product": "330590",
+        "reason": "hair preparations are not skin care",
+        "v1": 2,
+        "v2": 1
+      },
+      {
+        "concept": "fasteners",
+        "product": "731822 / 731824 / 731829",
+        "reason": "washers, cotters, other non-threaded: fasteners but not screws, bolts or nuts",
+        "v1": 3,
+        "v2": 2
+      },
+      {
+        "concept": "furniture_office",
+        "product": "940360",
+        "reason": "description: 'other than for office, kitchen or bedroom use'",
+        "v1": 1,
+        "v2": "0 (hard negative)"
+      }
+    ],
+    "split_changes": [
+      {
+        "family": "special_listing_code",
+        "query_id": "Q011",
+        "text": "LST-000159",
+        "v1": "dev",
+        "v2": "test"
+      },
+      {
+        "family": "amb_oil",
+        "query_id": "Q131",
+        "text": "oil",
+        "v1": "test",
+        "v2": "dev"
+      },
+      {
+        "family": "amb_wood",
+        "query_id": "Q137",
+        "text": "wood",
+        "v1": "dev",
+        "v2": "test"
+      },
+      {
+        "family": "amb_oil",
+        "query_id": "Q140",
+        "text": "زيت",
+        "v1": "test",
+        "v2": "dev"
+      }
+    ]
+  },
+  "parent_fingerprint": "sha256:831647439977f2fe545b43d536c3fcd92eb9d1347f352ff72cb477642794fbe7",
+  "separation": {
+    "checks": {
+      "grade_equals_semantic_grade_iff_eligible_or_not_applicable": true,
+      "independent_canonical_audit_passes": true,
+      "ineligible_rows_keep_positive_semantic_grade": true,
+      "no_free_text_unsupported_requirement_ever_appears_as_a_violation": true,
+      "unsupported_only_queries_are_judged_on_semantics_alone": true,
+      "unverifiable_flag_only_on_positive_rows_of_queries_with_unsupported_requirements": true,
+      "violated_constraints_only_name_supported_keys": true
+    },
+    "example_partially_supported": [
+      {
+        "applied": {
+          "lt_moq": 13,
+          "lt_unit_price_usd": "5.0",
+          "unit": "L"
+        },
+        "eligibility": {
+          "eligible": 2,
+          "ineligible": 7,
+          "not_applicable": 50,
+          "out_of_scope_inactive": 1
+        },
+        "query_id": "Q121",
+        "text": "reliable supplier of olive oil or other vegetable oil, minimum order under 13 litres and below 5.00 USD per litre",
+        "unverifiable": [
+          "supplier reliability / reputation"
+        ]
+      },
+      {
+        "applied": {
+          "status_scope": "active_only"
+        },
+        "eligibility": {
+          "eligible": 6,
+          "not_applicable": 10
+        },
+        "query_id": "Q124",
+        "text": "cheapest cotton t-shirts in stock",
+        "unverifiable": [
+          "sort order: cheapest first"
+        ]
+      }
+    ],
+    "example_unsupported_only": {
+      "eligibility": {
+        "eligible": 6,
+        "not_applicable": 7
+      },
+      "positives": 3,
+      "query_id": "Q122",
+      "text": "halal certified frozen chicken supplier",
+      "unsupported": [
+        "halal certification"
+      ]
+    },
+    "queries_by_constraint_support": {
+      "fully_supported": 31,
+      "none_requested": 133,
+      "partially_supported": 2,
+      "unsupported_only": 3
+    },
+    "rows_by_eligibility": {
+      "eligible": 264,
+      "ineligible": 155,
+      "not_applicable": 764,
+      "out_of_scope_inactive": 17
+    },
+    "rows_by_kind": {
+      "explicit_irrelevant_hard_negative": 204,
+      "explicit_irrelevant_pool_review": 188,
+      "marginal": 181,
+      "out_of_scope_inactive_listing": 17,
+      "relevant": 455,
+      "relevant_but_ineligible": 155
+    }
+  }
+}

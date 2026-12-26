@@ -4,32 +4,34 @@ def md(t): CELLS.append(("md", t))
 def code(t): CELLS.append(("code", t))
 
 md(r"""
-# Notebook 03 — Lexical Search Benchmark
-**Wave 1 · depends on Notebooks 01–02** · non-neural baselines only (no embeddings, no LLMs, no model downloads)
+# Notebook 03 — Lexical Search Benchmark (final English-first run)
+**Depends on Notebooks 01–02 (dataset v2, owner-approved fingerprint)** · non-neural baselines only (no embeddings, no LLMs, no model downloads)
 
-> ⚠️ **Evaluation status: DEVELOPMENT / PROVISIONAL.** The qrels are *generated and not yet approved by the owner*. Every metric below is a **development-split, provisional** measurement.
-> The held-out test split is **not scored** in this notebook: the code path is guarded and refuses to run without an owner-signed `approval.json` whose fingerprint matches the dataset (demonstrated in §11).
+> **Evaluation status: DEVELOPMENT SPLIT ONLY.** The owner approved the NB02 v2 fingerprint (`approval.json`), but this notebook scores **no held-out query**. It selects configurations on **development queries only**, **English scope only**, and freezes them *before* any authorised held-out evaluation (§11).
+> Excluded by design: the 24 Arabic / mixed queries (`deferred_non_english`) and the two `held_out_excluded` queries (Q011, Q137 — contaminated by the Wave-1 run; they live in the test split anyway).
+> The Wave-1 results (computed on dataset v1) are kept as `artifacts/lexical/baseline_v1_provisional/` and compared in §7.5.
 
 ## Research question
-> How strong is a simple non-neural retrieval baseline on this marketplace corpus — and where exactly does it fail?
+> How strong is a simple non-neural retrieval baseline on this English-first marketplace corpus — and where exactly does it fail?
 
-## Hypotheses (stated before running)
+## Hypotheses (stated before running; Arabic hypothesis H4 of Wave 1 is deferred with the Arabic scope)
 | # | Hypothesis |
 |---|---|
 | H1 | Adding the reference description (B) improves every lexical method over name-only (A); the templated specification text (C) gives no gain over B (and C_lite ≈ B). |
 | H2 | BM25 ≥ word TF-IDF ≥ overlap count on keyword-style queries; differences are small on this tiny corpus. |
-| H3 | Character n-gram TF-IDF is the only model that recovers typos; word-level models fail them. |
-| H4 | Arabic queries score ≈ 0 for **every** lexical variant (the catalog has no Arabic text); Arabic normalization cannot help. |
+| H3 | Character n-gram TF-IDF recovers typos; word-level models need spelling correction. |
 | H5 | Exact code/name matching solves identifier queries perfectly but nothing else; a "dropped leading zero" code is an unavoidable exact miss. |
 | H6 | Without explicit filters, constrained queries return constraint violations; with filters, violations are zero by construction. |
-| H7 | Listing grain cannot be distinguished by text within a product (Notebook 01) so listing results are many near-equal-score ties broken by canonical ID. |
+| H7 | Listing grain cannot be distinguished by text within a product (Notebook 01): listing results are near-equal-score ties broken by canonical ID. |
+| H8 | Representation D (structured semantic text) is not better than B for *lexical* matching (its labels are tokens in almost every document). **Bounded comparison only: D never enters the selection grid.** |
 
 ## Protocol (what is allowed to influence what)
-1. Parameters, field boosts, tokenization and normalization are chosen **on development queries only**; the selection rule is fixed in advance: *highest dev nDCG@10; ties → smaller label (deterministic)*.
+1. Parameters, field boosts, tokenization and normalization are chosen **on English development queries only**; the selection rule is fixed in advance: *highest dev nDCG@10; ties → smaller label (deterministic)*. The grid is the Wave-1 grid (unchanged; no new methods, no extra tuning).
 2. Because the same dev queries are used for selection and reporting, a **leave-families-out cross-validation** over the dev split estimates the optimism of that selection (§6.4).
-3. Identical candidate scope for every method: product = all 279; listing = catalog-visible only (inactive never indexed); company = all 500. Explicit *supported* constraints (market, unit, max price, min stock, max MOQ, status scope, role, business type) are applied as a pre-ranking mask; **unsupported** constraints are listed separately, never silently applied.
-4. This is **not** complete commercial filtering (that is Notebook 07): increments, maximum order, unit conversion and FX are out of scope.
-5. Deterministic ordering: score descending, then canonical entity ID ascending.
+3. Identical candidate scope for every method: product = all 279; listing = catalog-visible only (inactive never indexed); company = all 500. Explicit *supported* constraints are applied as a pre-ranking mask; **unsupported** constraints are listed and never applied.
+4. **Two grade modes are reported separately (§7.4):** *semantic* (gain = `semantic_grade`, filters off — the benchmark NB04 embedding models will be compared on) and *commercial* (gain = final `grade`, filters on — end-to-end with constraints). Selection uses the Wave-1 rule (commercial, filters on) so the grid is comparable with Wave 1.
+5. This is **not** complete commercial filtering (Notebook 07). Deterministic ordering: score descending, then canonical entity ID ascending.
+6. No-match and ambiguous queries are evaluated **separately** (§8) and never averaged into ranking metrics.
 """)
 
 code(r"""
@@ -64,18 +66,27 @@ MAN = json.loads((EVAL_DIR / "evaluation_manifest.json").read_text(encoding="utf
 assert REPORT["all_passed"] and REPORT["research_release_fingerprint"] == MAN["release_fingerprint"], "release changed since Notebook 02"
 T = loader.load_release_tables(DATA_ROOT, C)
 PRO = proj.build_all_projections(T, C["documented_release_id"])
-QUERIES_DEV = cfgmod.read_jsonl(EVAL_DIR / "queries_dev.jsonl"); QRELS_DEV = cfgmod.read_jsonl(EVAL_DIR / "qrels_dev.jsonl")
-QUERIES_TEST_TEXT_ONLY = cfgmod.read_jsonl(EVAL_DIR / "queries_test.jsonl")        # query TEXT only (for the guard demo); test qrels are never opened here
-assert all(q["split"] == "dev" for q in QUERIES_DEV) and all(r["split"] == "dev" for r in QRELS_DEV)
+PM = json.loads((cfgmod.artifact_dir("projections") / "projection_manifest.json").read_text(encoding="utf-8"))
+for g, m_ in PM["projections"].items(): assert hashlib.sha256((cfgmod.artifact_dir("projections") / m_["file"]).read_bytes()).hexdigest() == m_["sha256"], f"projection {g} changed since Notebook 01"
+assert PM["projections"]["company"]["sha256"] == MAN["company_projection_sha256"], "NB02 was built on a different NB01 projection"
+assert len(PM["encoding_repairs"]) == 2, "expected the NB01 final-checks projections (encoding repair recorded)"
+print("latest NB01 projections verified (company sha256", PM["projections"]["company"]["sha256"][:16] + ")")
+ALL_DEV_Q = cfgmod.read_jsonl(EVAL_DIR / "queries_dev.jsonl"); ALL_DEV_R = cfgmod.read_jsonl(EVAL_DIR / "qrels_dev.jsonl")        # test queries / qrels are never parsed here
+QUERIES_DEV = [q for q in ALL_DEV_Q if q["eval_scope"] == "english_core" and not q.get("held_out_excluded")]     # English-only, no contaminated query
+_keep = {q["query_id"] for q in QUERIES_DEV}; QRELS_DEV = [r for r in ALL_DEV_R if r["query_id"] in _keep]
+DEFERRED_DEV = [q["query_id"] for q in ALL_DEV_Q if q["eval_scope"] != "english_core"]
+assert all(q["split"] == "dev" for q in QUERIES_DEV) and all(r["split"] == "dev" for r in QRELS_DEV) and not any(q.get("held_out_excluded") for q in QUERIES_DEV)
+assert all(q["language"] == "en" for q in QUERIES_DEV) and len(QUERIES_DEV) == 100 and not set(DEFERRED_DEV) & _keep
 # integrity: every evaluation file must hash to the manifest written by Notebook 02 (test qrels are hashed as bytes, never parsed)
 for fname, digest in MAN["files"].items():
     assert hashlib.sha256((EVAL_DIR / fname).read_bytes()).hexdigest() == digest, f"{fname} changed since Notebook 02"
 FP = MAN["dataset_fingerprint"]
 APPROVAL = E.approval_state(EVAL_DIR, FP)
 print("release:", REPORT["release_id"][:24], "... verified | dataset fingerprint:", FP[:30], "...")
-print(f"dev queries: {len(QUERIES_DEV)} | dev judgment rows: {len(QRELS_DEV)} | test queries (text only, NOT scored): {len(QUERIES_TEST_TEXT_ONLY)}")
+print(f"English dev queries scored: {len(QUERIES_DEV)} | dev judgment rows: {len(QRELS_DEV)} | deferred non-English dev queries excluded: {len(DEFERRED_DEV)} | test queries in the manifest (NOT scored): {MAN['n_test']}")
+assert APPROVAL["approved"] and APPROVAL["approval"]["dataset_fingerprint"] == FP, "NB03 final run requires the owner's approval of exactly this fingerprint"
 print("owner approval:", APPROVAL)
-MODE = "FINAL-ELIGIBLE" if APPROVAL["approved"] else "DEVELOPMENT / PROVISIONAL ONLY (held-out run pending owner approval)"
+MODE = "DEV-ONLY, owner-approved dataset (held-out NOT scored)" if APPROVAL["approved"] else "DEVELOPMENT / PROVISIONAL ONLY (held-out run pending owner approval)"
 display(Markdown(f"### Run mode: **{MODE}**"))
 Q = pd.DataFrame(QUERIES_DEV)
 print(Q.groupby("query_type").size().to_dict())
@@ -130,7 +141,7 @@ show("frozen tuna"); show("392330", cfg=RunConfig("exact")); show("lithium-ion b
 """)
 
 md(r"""
-## 4. Experiment 1 — methods × representations (default parameters, filters on)
+## 4. Experiment 1 — methods × representations (default parameters, filters on; representation D is a bounded extra column)
 Each cell is the **macro-average over eligible dev queries** (expected behaviour `results` and ≥ 1 relevant item in scope). Queries with `no_match` / `clarification` expectations and queries without relevant items are *reported separately* (§8), never averaged in as zeros.
 """)
 code(r"""
@@ -139,17 +150,17 @@ def run_cfg(cfg, queries=QUERIES_DEV, qrels=QRELS_DEV, threshold=2):
 rows, PQ = [], {}
 METHODS = ["exact", "overlap", "word_tfidf", "bm25", "char_tfidf", "exact_then_bm25"]
 for m in METHODS:
-    for rep in (["B"] if m == "exact" else ["A", "B", "C", "C_lite"]):
+    for rep in (["B"] if m == "exact" else ["A", "B", "C", "C_lite", "D"]):
         cfg = RunConfig(m, rep); run, pq = run_cfg(cfg); PQ[cfg.label()] = pq
         s = summarize(pq).iloc[0]; rows.append({"method": m, "rep": rep, **{k: s[k] for k in METRIC_KEYS}, "n_eligible": int(s["n"])})
 EXP1 = pd.DataFrame(rows); display(EXP1.round(3))
 """)
 code(r"""
-piv = EXP1[EXP1.method != "exact"].pivot(index="method", columns="rep", values="ndcg@10").loc[["overlap", "word_tfidf", "bm25", "char_tfidf", "exact_then_bm25"], ["A", "B", "C", "C_lite"]]
-fig, ax = plt.subplots(figsize=(8.5, 3.6)); w = 0.2; x = np.arange(len(piv))
+piv = EXP1[EXP1.method != "exact"].pivot(index="method", columns="rep", values="ndcg@10").loc[["overlap", "word_tfidf", "bm25", "char_tfidf", "exact_then_bm25"], ["A", "B", "C", "C_lite", "D"]]
+fig, ax = plt.subplots(figsize=(9, 3.6)); w = 0.16; x = np.arange(len(piv))
 for j, rep in enumerate(piv.columns):
-    ax.bar(x + (j - 1.5) * w, piv[rep], width=w * 0.92, color=plotstyle.color_for(rep), label=f"rep {rep}", edgecolor=plotstyle.SURFACE, linewidth=1.5)
-ax.set_xticks(x); ax.set_xticklabels(piv.index); ax.set_ylabel("nDCG@10 (dev, provisional)"); ax.set_title("Representation effect by method (default parameters)"); ax.legend(ncol=4); ax.grid(axis="x", visible=False)
+    ax.bar(x + (j - 2) * w, piv[rep], width=w * 0.92, color=plotstyle.color_for(rep), label=f"rep {rep}", edgecolor=plotstyle.SURFACE, linewidth=1.5)
+ax.set_xticks(x); ax.set_xticklabels(piv.index); ax.set_ylabel("nDCG@10 (dev, provisional)"); ax.set_title("Representation effect by method (default parameters)"); ax.legend(ncol=5); ax.grid(axis="x", visible=False)
 plotstyle.save(fig, FIG / "nb03_exp1_reps.png"); plt.show()
 display(piv.round(3))
 """)
@@ -169,19 +180,14 @@ for m in ("bm25", "char_tfidf"):
         cfg = RunConfig(m, "B", norm=norm, spell=spell); run, pq = run_cfg(cfg); e = eligible(pq)
         by = e.groupby("query_type")["ndcg@10"].mean()
         rows.append({"method": m, "normalization": norm + ("+spell" if spell else ""), "ndcg@10_all": e["ndcg@10"].mean(), "typo": by.get("typo"), "keyword": by.get("keyword"), "paraphrase": by.get("paraphrase"),
-                     "exact_code": by.get("exact_code"), "arabic": by.get("arabic"), "n": len(e)})
+                     "exact_code": by.get("exact_code"), "n": len(e)})
 EXP2 = pd.DataFrame(rows); display(EXP2.round(3))
 """)
-code(r"""
-# Arabic orthographic variants: two handbag queries differing only in ta-marbuta; plus the folding itself
-ar_pairs = [q for q in QUERIES_DEV if q["language"] == "ar" and q["target_grain"] == "product"][:3]
-print("Arabic folding examples:", {s: textnorm.normalize_arabic(s) for s in ["إسمنت", "مكتبى", "ٱلمنيوم"]})
-print("Arabic tokens in the INDEXED vocabulary (any grain, rep C):", sum(textnorm.has_arabic(t) for g in PRO.values() for text in g["text_C"] for t in textnorm.tokenize(text)))
-for q in ar_pairs: print(q["query_id"], q["text"], "->", len(RET.search(q, RunConfig("bm25", "C"))), "results")
+md(r"""
+Arabic orthographic folding (`N1` and above) is still implemented, but **Arabic / mixed queries are deferred** (24 queries, `eval_scope = deferred_non_english`): they are neither scored nor tuned here. The corpus still contains zero Arabic tokens, so a future Arabic phase starts from a vocabulary gap, not a ranking problem.
 """)
 md(r"""
-**Reading Experiment 2.** Compare the `typo` and `arabic` columns across normalizations. Stemming/stop-words move the English slices only slightly; spelling correction changes the typo slice for the word-level
-model; the Arabic slice stays at 0 for every variant because there are **zero Arabic tokens in the index** — folding Arabic variants has nothing to match.
+**Reading Experiment 2.** Compare the `typo` column across normalizations: stemming/stop-words move the English slices only slightly; spelling correction changes the typo slice for the word-level model.
 """)
 
 md(r"""
@@ -299,13 +305,13 @@ print("best base method on dev:", BASE_BEST)
 overall = pd.DataFrame({n: summarize(pq).iloc[0][METRIC_KEYS] for n, pq in FPQ.items()}).T; overall["n"] = int(summarize(FPQ["bm25"]).iloc[0]["n"]); display(overall.round(3))
 """)
 code(r"""
-TYPES = ["exact_code", "exact_name", "keyword", "paraphrase", "typo", "arabic", "structured", "complex"]
+TYPES = ["exact_code", "exact_name", "keyword", "paraphrase", "typo", "structured", "complex", "negation"]
 def slice_table(col, order=None, metric="ndcg@10"):
     t = pd.DataFrame({n: eligible(pq).groupby(col)[metric].mean() for n, pq in FPQ.items()})
     t["n"] = eligible(FPQ["bm25"]).groupby(col).size()
     return t.reindex(order) if order else t
 ST = slice_table("query_type", TYPES); display(ST.round(3))
-display(slice_table("language").round(3)); display(slice_table("grain").round(3))
+display(slice_table("grain").round(3))
 """)
 code(r"""
 names = [n for n in FPQ]; mat = ST[names].values.astype(float)
@@ -315,7 +321,7 @@ for i in range(mat.shape[0]):
     for j in range(mat.shape[1]): ax.text(j, i, "–" if np.isnan(mat[i, j]) else f"{mat[i, j]:.2f}", ha="center", va="center", fontsize=8, color="white" if mat[i, j] > 0.55 else plotstyle.INK)
 ax.set_title("nDCG@10 by query type and method (dev, provisional)"); ax.grid(False); fig.colorbar(im, ax=ax, fraction=0.03); plotstyle.save(fig, FIG / "nb03_slices.png"); plt.show()
 """)
-md(r"### 7.1 Sensitivity to the relevance threshold (grade ≥ 1 vs ≥ 2) and cutoff")
+md(r"### 7.1 Sensitivity to the relevance threshold (grade ≥ 1 vs ≥ 2 vs 3) and cutoff")
 code(r"""
 rows = []
 for n, cfg in FINAL.items():
@@ -344,16 +350,98 @@ md(r"""
 code(r"""
 rows = []
 for m in ("bm25", "word_tfidf", "char_tfidf"):
-    for rep in ("A", "B", "C", "C_lite"):
+    for rep in ("A", "B", "C", "C_lite", "D"):
         b = BEST[m]; cfg = RunConfig(m, rep, b.norm, b.spell, b.weights, b.params); _, pq = run_cfg(cfg); s = summarize(pq).iloc[0]
         rows.append({"method": m, "rep": rep, "ndcg@10": s["ndcg@10"], "r@10": s["r@10"], "mrr": s["mrr"]})
-REP_TUNED = pd.DataFrame(rows); display(REP_TUNED.pivot(index="method", columns="rep", values="ndcg@10")[["A", "B", "C", "C_lite"]].round(3))
+REP_TUNED = pd.DataFrame(rows); display(REP_TUNED.pivot(index="method", columns="rep", values="ndcg@10")[["A", "B", "C", "C_lite", "D"]].round(3))
 for g in ("product", "listing", "company"):
     cfg = FINAL["bm25"]; qs = [q for q in QUERIES_DEV if q["target_grain"] == g]
     out = {}
-    for rep in ("A", "B", "C", "C_lite"):
+    for rep in ("A", "B", "C", "C_lite", "D"):
         c2 = RunConfig("bm25", rep, cfg.norm, cfg.spell, cfg.weights, cfg.params); pq = evaluate_run(run_split(RET, qs, c2), qs, QRELS_DEV, RET, c2); out[rep] = summarize(pq).iloc[0]["ndcg@10"]
     print(f"BM25 nDCG@10 by representation at {g} grain (n={int(summarize(pq).iloc[0]['n'])}):", {k: round(v, 3) for k, v in out.items()})
+""")
+
+md(r"""
+### 7.3b Representation D — bounded comparison
+D (structured semantic text from NB01: `Label: value` lines) is **not** in the selection grid. It is swapped into each method's *already selected* configuration and compared with that configuration's own representation, with a paired family-cluster bootstrap. Its labels (`Product`, `Description`, …) are tokens in almost every document, so a lexical ranker gains nothing from them; whether D helps an *embedding* model is a Notebook 04 question.
+""")
+code(r"""
+def paired_frames(fa, fb, metric="ndcg@10", reps=4000):
+    pa, pb = eligible(fa).set_index("query_id"), eligible(fb).set_index("query_id"); ids = pa.index.intersection(pb.index)
+    d = pa.loc[ids, metric] - pb.loc[ids, metric]; fam = pa.loc[ids, "family"]
+    groups = {f: d[fam == f].values for f in fam.unique()}; fl = list(groups); rng = np.random.RandomState(SEED); means = []
+    for _ in range(reps):
+        pick = rng.choice(len(fl), len(fl)); means.append(np.concatenate([groups[fl[i]] for i in pick]).mean())
+    lo, hi = np.percentile(means, [2.5, 97.5]); return d.mean(), lo, hi, len(ids)
+D_ROWS, D_PAIRS, D_BY_TYPE = [], [], []
+for m in ("overlap", "word_tfidf", "bm25", "char_tfidf"):
+    sel = BEST[m]; frames = {}
+    for rep_ in (sel.representation, "D"):
+        cfg = RunConfig(m, rep_, sel.norm, sel.spell, sel.weights, sel.params); _, pq = run_cfg(cfg); frames[rep_] = pq; e = eligible(pq)
+        D_ROWS.append({"method": m, "rep": rep_ + (" (selected)" if rep_ == sel.representation else " (bounded extra)"), "ndcg@10": e["ndcg@10"].mean(), "mrr": e["mrr"].mean(), "r@10": e["r@10"].mean(), "p@10": e["p@10"].mean(), "n": len(e)})
+        D_BY_TYPE.append(eligible(pq).groupby("query_type")["ndcg@10"].mean().rename(f"{m}|{rep_}"))
+    diff, lo, hi, n_ = paired_frames(frames["D"], frames[sel.representation])
+    D_PAIRS.append({"method": m, "D minus selected": diff, "selected_representation": sel.representation, "ci95_lo": lo, "ci95_hi": hi, "n_queries": n_, "CI excludes 0": bool(lo > 0 or hi < 0)})
+D_TAB = pd.DataFrame(D_ROWS); display(D_TAB.round(4)); D_PAIR = pd.DataFrame(D_PAIRS); display(D_PAIR.round(4))
+display(pd.concat(D_BY_TYPE, axis=1).round(3).T.loc[lambda d: d.index.str.contains("bm25|char")])
+D_TAB.round(5).to_csv(OUT / "dev_metrics_representation_D.csv", index=False)
+""")
+
+md(r"""
+### 7.4 Semantic relevance and commercial eligibility, reported separately
+* **Semantic benchmark** — gain = `semantic_grade` (topic only); filters **off**; this is what a pure semantic-search model (NB04) is compared on.
+* **Commercial benchmark** — gain = final `grade` (0 for ineligible rows); filters **on**; end-to-end quality with explicit constraints. A third row, *commercial grades without filters*, shows what ignoring constraints costs.
+* **Denominators** are explicit: only queries with expected behaviour `results` and ≥ 1 relevant item *in that mode* are averaged; no-match / clarification queries are reported in §8.
+""")
+code(r"""
+def off(cfg): return RunConfig(cfg.method, cfg.representation, cfg.norm, cfg.spell, cfg.weights, cfg.params, apply_filters=False)
+SEMCOM, SEM_PQ = [], {}
+cq_ids = {q["query_id"] for q in QUERIES_DEV if any(k in q["constraints"] for k in ("market_code", "exclude_market_code", "unit", "max_unit_price_usd", "lt_unit_price_usd", "min_stock", "max_moq", "lt_moq", "status_scope", "role", "business_type"))}
+for name, cfg in FINAL.items():
+    run_off = run_split(RET, QUERIES_DEV, off(cfg))
+    sem = evaluate_run(run_off, QUERIES_DEV, QRELS_DEV, RET, off(cfg), grade_mode="semantic"); SEM_PQ[name] = sem
+    com_off = evaluate_run(run_off, QUERIES_DEV, QRELS_DEV, RET, off(cfg), grade_mode="commercial")
+    for label, pq_ in (("semantic (filters off, semantic grades)", sem), ("commercial (filters on, final grades)", FPQ[name]), ("commercial grades, filters off", com_off)):
+        e = eligible(pq_); ec = e[e.query_id.isin(cq_ids)]
+        SEMCOM.append({"method": name, "mode": label, "n_eligible (denominator)": len(e), "ndcg@10": e["ndcg@10"].mean(), "p@10": e["p@10"].mean(), "r@10": e["r@10"].mean(), "mrr": e["mrr"].mean(),
+                       "n_constrained": len(ec), "ndcg@10 constrained only": ec["ndcg@10"].mean() if len(ec) else np.nan, "mean relevant items per query": e["n_relevant_in_scope"].mean()})
+SEMCOM = pd.DataFrame(SEMCOM); display(SEMCOM.round(3).set_index(["method", "mode"]))
+SEMCOM.round(5).to_csv(OUT / "dev_metrics_semantic_vs_commercial.csv", index=False)
+nm_sem = [q["query_id"] for q in QUERIES_DEV if q["expected_behavior"] == "no_match" and any(r["semantic_grade"] >= 2 for r in QRELS_DEV if r["query_id"] == q["query_id"])]
+print("constraint no-match queries that DO have semantically relevant items (relevant but commercially impossible):", nm_sem, [qmap_["text"] for qmap_ in QUERIES_DEV if qmap_["query_id"] in nm_sem])
+""")
+
+md(r"""
+### 7.5 Comparison with the Wave-1 (v1) provisional baseline
+Four steps separate the old numbers from the new ones, each changing one thing (all with the **Wave-1 frozen configurations**, so the retrieval code is held fixed):
+**S1** Wave-1 queries and labels, all languages (must reproduce the stored Wave-1 numbers — a regression check of the pipeline) → **S2** the same, English queries only → **S3** the English queries that exist in both versions, scored with the **v2 labels** (isolates label / definition changes) → **S4** the final v2 English dev set (adds new queries, drops queries that moved to test) → **S4b** = S4 with the *re-selected* v2 configurations.
+""")
+code(r"""
+V1DIR = OUT / "baseline_v1_provisional"; V1E = EVAL_DIR / "baseline_v1"
+v1_frozen = json.loads((V1DIR / "frozen_lexical_config.json").read_text(encoding="utf-8")); v1_rep = pd.read_csv(V1DIR / "dev_metrics_final_configs.csv", index_col=0, encoding="utf-8-sig")
+v1_q = [q for n in ("queries_dev",) for q in cfgmod.read_jsonl(V1E / f"{n}.jsonl")]; v1_r = cfgmod.read_jsonl(V1E / "qrels_dev.jsonl")
+def to_cfg(d):
+    return RunConfig(d["method"], d["representation"], d["norm"], d["spell"], tuple(d["weights"].items()), tuple((k, tuple(v) if isinstance(v, list) else v) for k, v in d["params"].items()), d["apply_filters"])
+V1CFG = {n: to_cfg(c) for n, c in v1_frozen["configs"].items()}
+def ndcg_n(cfg, qs, rs, english_only=True):
+    pq = evaluate_run(run_split(RET, qs, cfg), qs, rs, RET, cfg); e = eligible(pq, english_only=english_only); return e["ndcg@10"].mean(), len(e)
+common = {q["query_id"] for q in v1_q if q["language"] == "en"} & {q["query_id"] for q in QUERIES_DEV}
+qs_common = [q for q in QUERIES_DEV if q["query_id"] in common]; rs_common = [r for r in QRELS_DEV if r["query_id"] in common]
+rows = []
+for n, cfg in V1CFG.items():
+    s1, n1 = ndcg_n(cfg, v1_q, v1_r, english_only=False); s2, n2 = ndcg_n(cfg, v1_q, v1_r); s3, n3 = ndcg_n(cfg, qs_common, rs_common); s4, n4 = ndcg_n(cfg, QUERIES_DEV, QRELS_DEV)
+    new = FINAL.get(n) or (FINAL.get(f"exact_then_{BASE_BEST}") if n.startswith("exact_then_") else None)      # the v2 composite sits on the v2 best base method
+    s5, n5 = ndcg_n(new, QUERIES_DEV, QRELS_DEV) if new is not None else (np.nan, 0)
+    rows.append({"method": n, "v1 reported (stored)": v1_rep.loc[n, "ndcg@10"], "S1 v1 all-lang, v1 labels (reproduced)": s1, "S2 v1 English": s2, "S3 common English, v2 labels": s3, "S4 final v2 English dev (v1 config)": s4, "S4b final v2 English dev (re-selected config)": s5,
+                 "n S1": n1, "n S2": n2, "n S3": n3, "n S4": n4})
+V1CMP = pd.DataFrame(rows).set_index("method"); display(V1CMP.round(3))
+assert np.allclose(V1CMP["v1 reported (stored)"], V1CMP["S1 v1 all-lang, v1 labels (reproduced)"], atol=1e-9), "the Wave-1 numbers must be reproduced exactly before they are compared"
+V1CMP.round(5).to_csv(OUT / "dev_vs_baseline_v1.csv")
+sel_diff = pd.DataFrame({"v1 selected": {n: v1_frozen["configs"][n]["representation"] + "|" + v1_frozen["configs"][n]["norm"] + f"|spell={int(v1_frozen['configs'][n]['spell'])}|" + json.dumps(v1_frozen['configs'][n]['params']) + json.dumps(v1_frozen['configs'][n]['weights']) for n in v1_frozen["configs"]},
+                         "v2 selected": {n: (FINAL[n].representation + "|" + FINAL[n].norm + f"|spell={int(FINAL[n].spell)}|" + json.dumps(dict(FINAL[n].params)) + json.dumps(dict(FINAL[n].weights))) if n in FINAL else "-" for n in v1_frozen["configs"]}})
+sel_diff["same"] = sel_diff["v1 selected"] == sel_diff["v2 selected"]; display(sel_diff)
+print("v1 best base:", v1_frozen["best_base_method"], "| v2 best base:", BASE_BEST, "| v1 primary composite:", v1_frozen["primary_composite"], "| v2:", f"exact_then_{BASE_BEST}")
 """)
 
 md(r"""
@@ -438,7 +526,6 @@ def cause(row):
     if row.expected_behavior == "no_match": return "no-match false positive" if row.returned_any else None
     if row.expected_behavior == "clarification": return "ambiguous query answered without clarification" if row.returned_any else None
     if row["ndcg@10"] >= 0.5 or not row.has_relevant: return None
-    if q["language"] in ("ar", "mixed") and oov >= 0.99: return "Arabic vocabulary gap (no Arabic in corpus)"
     if q["query_type"] == "exact_code": return "exact-code miss (code damaged / unmatched)"
     if q["query_type"] == "typo": return "typo not recovered"
     if q["query_type"] == "paraphrase": return "paraphrase: no shared vocabulary"
@@ -469,19 +556,22 @@ code(r"""
 print("1) exact-code misses:"); show("20230", cfg=RunConfig("exact")); show("020230", cfg=RunConfig("exact")); show("0203.29", cfg=RunConfig("exact"))
 print("\n2) typos (word-level vs character n-grams):"); show("chokolate bars", cfg=BEST["bm25"], k=3); show("chokolate bars", cfg=BEST["char_tfidf"], k=3)
 print("\n3) generic titles at listing grain: the same product's listings tie on text; order = canonical id:"); show("frozen tuna", grain="listing", cfg=BEST["bm25"], k=7)
-print("\n4) Arabic:"); show("زيت الزيتون", cfg=BEST["bm25"]); show("زيت الزيتون", cfg=BEST["char_tfidf"])
-print("\n5) unsupported filter shown honestly (halal is not a field):"); show("halal certified frozen chicken supplier", grain="listing", cfg=BEST["bm25"], k=3)
+print("\n4) unsupported filter shown honestly (halal is not a field):"); show("halal certified frozen chicken supplier", grain="listing", cfg=BEST["bm25"], k=3)
 """)
 
 md(r"""
 ## 11. Frozen configuration, outputs, and the held-out gate
-The tuned configurations are **frozen now** (before any held-out result exists) and written with the dataset fingerprint. The held-out entry point is then *attempted* to show that it refuses to run.
+The tuned configurations are **frozen now** — before any held-out query is scored — and written with the approved dataset fingerprint. Freezing means: *if* the owner later authorises a held-out evaluation, it must use exactly these configurations (and the recommended NB04 baselines below). The notebook then shows that the gate is bound to the fingerprint and that nothing was scored.
 """)
 code(r"""
-FROZEN = {"status": "frozen_before_held_out_evaluation", "dataset_fingerprint": FP, "release_fingerprint": REPORT["research_release_fingerprint"], "seed": SEED,
-          "selection_rule": "highest dev nDCG@10; ties -> smallest config label", "tuned_on": "dev split only (provisional qrels)", "qrels_approved_by_owner": APPROVAL["approved"],
+REC = {"lexical_floor": "bm25", "primary_lexical_baseline": PRIMARY, "typo_aware_alternative": "char_tfidf", "identifier_lookup": "exact"}
+FROZEN = {"status": "frozen_before_held_out_evaluation", "dataset_version": MAN["dataset_version"], "dataset_fingerprint": FP, "release_fingerprint": REPORT["research_release_fingerprint"], "seed": SEED,
+          "projection_company_sha256": PM["projections"]["company"]["sha256"], "english_only": True, "deferred_non_english_queries_excluded": MAN["n_deferred_non_english_queries"], "deferred_non_english_dev_queries": len(DEFERRED_DEV), "held_out_excluded_queries": ["Q011", "Q137"],
+          "selection_rule": "highest dev nDCG@10 (commercial grades, filters on); ties -> smallest config label", "selection_grid": "Wave-1 grid unchanged (representations B and C_lite); D evaluated outside the grid",
+          "tuned_on": "English dev split only", "qrels_approved_by_owner": APPROVAL["approved"], "approval_fingerprint": APPROVAL["approval"]["dataset_fingerprint"],
           "configs": {n: c.as_dict() for n, c in FINAL.items()}, "best_base_method": BASE_BEST, "primary_composite": PRIMARY,
-          "cv_optimism": CV.round(5).to_dict("index"), "held_out_status": "PENDING owner approval of qrels (not scored)"}
+          "cv_optimism": CV.round(5).to_dict("index"), "representation_D": D_TAB.round(5).to_dict("records"),
+          "recommended_baselines_for_nb04": REC, "held_out_status": "NOT SCORED in NB03; owner approval is on file for this fingerprint, a held-out run must use these frozen configurations only"}
 cfgmod.write_json(OUT / "frozen_lexical_config.json", FROZEN)
 EXP1.round(5).to_csv(OUT / "dev_metrics_experiment1.csv", index=False); overall.round(5).to_csv(OUT / "dev_metrics_final_configs.csv"); ST.round(5).to_csv(OUT / "dev_metrics_by_query_type.csv")
 cfgmod.write_json(OUT / "dev_metrics_final_configs.json", {"mode": MODE, "n_eligible": int(overall["n"].iloc[0]), "metrics": overall.drop(columns="n").round(5).to_dict("index")})
@@ -490,15 +580,21 @@ recs = []
 for n, cfg in FINAL.items(): recs += [{**r, "method": n} for r in run_to_records(RUNS[n], QUERIES_DEV, cfg, RET.corpora, top=10)]
 cfgmod.write_jsonl(OUT / "dev_ranked_results_top10.jsonl", recs)
 EXP2.round(5).to_csv(OUT / "dev_metrics_normalization.csv", index=False); PAIRED.round(5).to_csv(OUT / "dev_paired_bootstrap.csv", index=False)
-print("written:", sorted(p.name for p in OUT.iterdir()))
+print("written:", sorted(p.name for p in OUT.iterdir() if p.is_file()))
 """)
 code(r"""
+# the held-out gate: bound to the exact approved fingerprint; NOTHING is scored in this notebook
 try:
-    score_held_out(RET, [], [], FINAL["bm25"], EVAL_DIR, FP)
-    print("!! held-out evaluation executed (approval present)")
+    E.require_test_approval(EVAL_DIR, "sha256:" + "0" * 64); print("!! gate accepted a wrong fingerprint")
 except E.HeldOutNotApproved as err:
-    print("HELD-OUT BLOCKED (expected):", err)
-HELD_OUT = {"scored": False, "reason": "owner approval absent"}
+    print("gate refuses a mismatching fingerprint (expected):", err)
+print("gate for the approved fingerprint authorises a LATER explicit held-out run:", E.require_test_approval(EVAL_DIR, FP)["approved"], "| scored in this notebook: no")
+for qs_, label in (([q for q in cfgmod.read_jsonl(EVAL_DIR / "queries_test.jsonl")][:3], "test queries"), ([{"query_id": "Q011", "split": "dev", "held_out_excluded": True}], "held_out_excluded")):
+    try:
+        tune_on_dev(RET, qs_, [], []); print("!! tuning accepted", label)
+    except AssertionError as err: print(f"tune_on_dev refuses {label}:", err)
+assert not list(OUT.glob("*test*metrics*")), "no held-out metrics may exist"
+HELD_OUT = {"scored": False, "reason": "NB03 is development-only; owner approval is on file but a held-out run is a separate, explicit step"}
 """)
 code(r"""
 # reproducibility: rebuilt indexes and a repeated run must give identical rankings; source repository must be unchanged
@@ -507,53 +603,57 @@ print("deterministic rerun with fresh indices identical:", again == RUNS["bm25"]
 sha = lambda run: hashlib.sha256(json.dumps(run, sort_keys=True).encode()).hexdigest()[:16]
 print("run hash (bm25 tuned, dev):", sha(RUNS["bm25"]), "| exact_first:", sha(RUNS[PRIMARY]))
 DIFF = release.diff_hashes(BEFORE, release.repo_file_hashes(DATA_ROOT)); print("data repository diff:", DIFF); assert not (DIFF["added"] or DIFF["removed"] or DIFF["modified"])
+RUN_RECORD = {"notebook": "03_lexical_search_benchmark", "mode": MODE, "dataset_version": MAN["dataset_version"], "dataset_fingerprint": FP, "parent_dataset_fingerprint": MAN["parent_dataset_fingerprint"],
+              "approval_fingerprint": APPROVAL["approval"]["dataset_fingerprint"], "release_fingerprint": REPORT["research_release_fingerprint"], "release_id": REPORT["release_id"],
+              "projection_sha256": {g: m_["sha256"] for g, m_ in PM["projections"].items()}, "frozen_config_sha256": hashlib.sha256((OUT / "frozen_lexical_config.json").read_bytes()).hexdigest(),
+              "english_dev_queries": len(QUERIES_DEV), "metric_eligible_queries": int(overall["n"].iloc[0]), "no_match_queries": sum(q["expected_behavior"] == "no_match" for q in QUERIES_DEV),
+              "ambiguous_queries": sum(q["expected_behavior"] == "clarification" for q in QUERIES_DEV), "deferred_non_english_dev_queries_excluded": len(DEFERRED_DEV),
+              "held_out_excluded": ["Q011", "Q137"], "held_out_scored": False, "grid_configurations": int(len(TUNE)), "run_hash_bm25_dev": sha(RUNS["bm25"]), "run_hash_primary_dev": sha(RUNS[PRIMARY]),
+              "baseline_v1_provisional": "artifacts/lexical/baseline_v1_provisional/"}
+cfgmod.write_json(OUT / "nb03_run_record.json", RUN_RECORD); print(json.dumps({k: RUN_RECORD[k] for k in ("dataset_fingerprint", "frozen_config_sha256", "metric_eligible_queries", "grid_configurations")}))
 """)
 
 md(r"## 12. Summary of measured results (generated from this execution)")
 code(r"""
 o = overall; best_m = o["ndcg@10"].drop("exact").idxmax()
-lines = [f"**Mode:** {MODE}. Dev queries scored: {int(o['n'].iloc[0])} eligible of {len(QUERIES_DEV)}.",
-         "**Overall dev nDCG@10 (tuned):** " + ", ".join(f"{n} = {o.loc[n, 'ndcg@10']:.3f}" for n in o.index) + ".",
+sc = SEMCOM.set_index(["method", "mode"])
+lines = [f"**Mode:** {MODE}. English dev queries: {len(QUERIES_DEV)}; metric-eligible (expected results, >= 1 relevant): {int(o['n'].iloc[0])}; no-match {sum(q['expected_behavior']=='no_match' for q in QUERIES_DEV)} and ambiguous {sum(q['expected_behavior']=='clarification' for q in QUERIES_DEV)} are scored separately (§8).",
+         "**Overall dev nDCG@10, commercial / filters on (tuned):** " + ", ".join(f"{n} = {o.loc[n, 'ndcg@10']:.3f}" for n in o.index) + ".",
+         "**Semantic benchmark (semantic grades, filters off), nDCG@10:** " + ", ".join(f"{n} = {sc.loc[(n, 'semantic (filters off, semantic grades)'), 'ndcg@10']:.3f}" for n in o.index) + f" (n = {int(sc.loc[(PRIMARY, 'semantic (filters off, semantic grades)'), 'n_eligible (denominator)'])}).",
+         "**Commercial grades without filters, nDCG@10:** " + ", ".join(f"{n} = {sc.loc[(n, 'commercial grades, filters off'), 'ndcg@10']:.3f}" for n in o.index) + ".",
          f"**Best non-exact method on dev:** {best_m} (nDCG@10 {o.loc[best_m, 'ndcg@10']:.3f}; MRR {o.loc[best_m, 'mrr']:.3f}; Recall@10 {o.loc[best_m, 'r@10']:.3f}).",
          "**Cross-validated optimism of tuning:** " + ", ".join(f"{m} {CV.loc[m, 'optimism']:+.3f}" for m in CV.index) + ".",
          "**Paired differences (95 % family-cluster CI):** " + "; ".join(f"{r.A} − {r.B} = {r['mean_diff(A-B)']:+.3f} [{r.ci95_lo:+.3f}, {r.ci95_hi:+.3f}]" for _, r in PAIRED.iterrows()) + ".",
+         "**Representation D vs each method's selected representation (paired):** " + "; ".join(f"{r['method']} {r['D minus selected']:+.3f} vs {r['selected_representation']} [{r.ci95_lo:+.3f}, {r.ci95_hi:+.3f}]" for _, r in D_PAIR.iterrows()) + ".",
          "**Slices (nDCG@10, " + PRIMARY + "):** " + ", ".join(f"{t} = {ST.loc[t, PRIMARY]:.2f} (n={int(ST.loc[t, 'n'])})" for t in TYPES if t in ST.index and not np.isnan(ST.loc[t, PRIMARY])) + ".",
          "**No-match false-positive rate:** " + ", ".join(f"{n} {no_match_report(pq_)['no_match_false_positive_rate']:.2f}" for n, pq_ in FPQ.items()) + "."]
 display(Markdown("\n\n".join("- " + l for l in lines)))
 """)
 md(r"""
-## 13. Conclusions, limitations, and what is *not* claimed
-(The conclusions below were written after inspecting the numbers above; each hypothesis is stated with the evidence used.)
-
+## 13. Findings, limitations, and what is *not* claimed
+""")
+code(r"""
+rt = REP_TUNED.pivot(index="method", columns="rep", values="ndcg@10")
+sig = PAIRED[PAIRED["CI excludes 0"]]
+f = [f"**H1 (representations).** Tuned nDCG@10, A -> B: " + ", ".join(f"{m} {rt.loc[m, 'A']:.2f} -> {rt.loc[m, 'B']:.2f}" for m in rt.index) + f"; C vs B: " + ", ".join(f"{m} {rt.loc[m, 'C'] - rt.loc[m, 'B']:+.3f}" for m in rt.index) + f"; C_lite vs B: " + ", ".join(f"{m} {rt.loc[m, 'C_lite'] - rt.loc[m, 'B']:+.3f}" for m in rt.index) + ".",
+     "**H2 (method ordering).** Pairs whose 95 % family-cluster interval excludes 0: " + (", ".join(f"{r.A} vs {r.B} ({r['mean_diff(A-B)']:+.3f})" for _, r in sig.iterrows()) or "none") + ". All other pairwise differences are not distinguishable on this dev set.",
+     "**H3 (typos).** Typo-slice nDCG@10 for the tuned methods: " + ", ".join(f"{n} {ST.loc['typo', n]:.2f}" for n in ST.columns if n != "n") + f" (n = {int(ST.loc['typo', 'n'])}).",
+     "**H5 (exact lookup).** exact_code slice: " + ", ".join(f"{n} {ST.loc['exact_code', n]:.2f}" for n in ST.columns if n != "n") + "; exact-first composite vs its base text method: " + f"{PAIRED.iloc[-1]['mean_diff(A-B)']:+.3f} [{PAIRED.iloc[-1].ci95_lo:+.3f}, {PAIRED.iloc[-1].ci95_hi:+.3f}].",
+     "**H8 (representation D, bounded).** D minus the selected representation: " + "; ".join(f"{r['method']} {r['D minus selected']:+.3f} (CI [{r.ci95_lo:+.3f}, {r.ci95_hi:+.3f}])" for _, r in D_PAIR.iterrows()) + ". " + ("No interval excludes 0, so D is not distinguishable from the selected representation for any lexical method" if not D_PAIR["CI excludes 0"].any() else "An interval excludes 0: " + ", ".join(D_PAIR[D_PAIR["CI excludes 0"]].method)) + "; D stays outside the selection grid and its value for embeddings is a Notebook 04 question."]
+display(Markdown("\n\n".join("- " + x for x in f)))
 """)
 md(r"""
-### Evidence for each hypothesis (dev split, provisional qrels, nDCG@10 unless stated)
-* **H1 — representations (supported for A→B; C not reliably better than B).** Name-only is far worse than name + reference description for every method (default parameters: BM25 0.271 → 0.569, word TF-IDF 0.262 → 0.539, char n-gram 0.424 → 0.646; tuned BM25 by grain: product 0.415 → 0.622, listing 0.533 → 0.822, company 0.208 → 0.764). Adding the specification text (C) changes results by at most ±0.02 and C_lite is equal to B within noise, i.e. the templated specification words give no *reliable* benefit (differences were not tested for significance and are smaller than the tuning noise).
-* **H2 — BM25 ≥ TF-IDF ≥ overlap (partly refuted).** BM25 beats word TF-IDF by +0.025 (95 % family-cluster CI [0.007, 0.048], the only pair whose interval excludes 0). BM25 vs the simple overlap baseline (+0.022, [−0.008, 0.058]) and TF-IDF vs overlap (−0.003) are **not distinguishable** on this dev set: on a 279-product corpus whose queries are mostly short, idf weighting and length normalisation add little beyond counting shared words.
-* **H3 — typos (nuanced).** With the *same* normalization and no spelling correction, BM25's typo-slice nDCG@10 is 0.356 versus 0.848 for char n-grams (Experiment 2), so character n-grams do recover typos. But simple vocabulary spelling correction brings word-level BM25 to 0.82–0.92, matching/exceeding char n-grams in the tuned comparison (BM25 0.920 vs char 0.862, only 9 typo queries from few families — not a significant difference). Typo robustness is therefore achievable by either mechanism on this corpus.
-* **H4 — Arabic (confirmed).** Every lexical variant scores exactly 0 on all 14 eligible Arabic queries; there are 0 Arabic tokens in the index, so Arabic orthographic normalization has nothing to match. Because Arabic queries are 14 of 91 eligible dev queries (≈15 %), they cap every macro-average; English-only nDCG@10 is ≈0.77–0.85 for the tuned methods (overlap 0.77, TF-IDF 0.77, BM25 0.80, char 0.80, exact-first 0.85). Arabic needs query translation or a multilingual semantic model (Wave 2), not better lexical tuning.
-* **H5 — exact matching (confirmed with a caveat).** The exact matcher solves identifier lookups it can parse (6-digit, dotted, heading prefix, display code) but nothing else; `20230` (code typed without its leading zero) is a deliberate miss because codes are strings. Putting exact lookup *in front of* a text ranker improves the best text ranker by +0.046 nDCG@10 ([0.014, 0.088], excludes 0).
-* **H6 — filters (confirmed).** On the 19 constrained dev queries, with filters off 132 of 180 evaluated top-10 results (17/17 eligible queries) violate an explicit constraint and nDCG@10 is 0.447; with filters on, violations are 0 and nDCG@10 is 0.874. (Zero violations is guaranteed by construction because the mask is applied before ranking; the informative number is how much quality filters recover.)
-* **H7 — listing grain (confirmed).** All listings of one product have identical text, so their order is decided by deterministic ID tie-breaking (shown in §10.1); text cannot rank listings within a product.
-
-### What the numbers say overall
-* Tuned dev nDCG@10 is **≈0.65–0.67 for overlap, word TF-IDF, BM25 and char n-grams** (four methods within about 0.03 of one another, mostly indistinguishable) and **0.72 for the exact-first composite** built on the best base method (char n-grams by the pre-declared rule — its lead over tuned BM25, 0.674 vs 0.672, is not meaningful).
-* The largest single gains came from **choices that are not the ranking function**: using the reference description (A→B, +0.22 to +0.30 depending on method), light stemming and vocabulary spelling correction (default BM25 0.569 → tuned 0.672), and exact identifier lookup (+0.046). Leave-families-out CV shows the optimism of dev selection is small (≤ 0.021 for any method), but the *tuned* configs of overlap/word/BM25 still beat their defaults by about 0.09–0.10 even in the cross-validated held-out estimate (char n-grams only +0.03), so those gains are mostly real *on this dev distribution*.
-* **Failure modes (38 of 110 dev queries flagged for the exact-first composite):** 14 Arabic vocabulary gaps, 10 no-match false positives (lexical systems answer 67–83 % of no-match queries with *something* because a single shared word suffices; the top score separates real answers from no-match only weakly, AUC ≈ 0.59), 7 ambiguous queries answered without clarification, 4 paraphrases with no shared vocabulary (e.g. "diapers for infants" → none of the catalog's words), 1 damaged exact code, 1 generic-word top result, 1 unsupported-constraint query.
-
 ### Limitations — read before quoting any number
-1. **Provisional qrels.** No owner approval exists, so none of these figures is a final benchmark claim. If the owner changes labels, every number must be regenerated.
-2. **Development split only; held-out NOT scored.** Configurations are frozen in `frozen_lexical_config.json` and the guard blocks the test run (§11).
-3. **Possible lexical bias.** Concept maps were authored from the same descriptions the lexical systems index; keyword-style queries therefore favour lexical methods. Paraphrase and Arabic slices are the counter-evidence, not a proof of fairness.
-4. **Small slices.** 91 eligible queries from 39 families; several slices have 7–14 queries. Intervals are wide; most pairwise comparisons are inconclusive.
-5. **Synthetic, template-generated corpus**: vocabulary 1,181–1,224 types; real catalogs are noisier and larger. Latency figures are for a tiny corpus and a pure-Python implementation.
-6. **Candidate scope/filters are a research subset**, not complete commercial filtering (no increments, maximum order, unit conversion, FX — Notebook 07). Unsupported constraints are reported, never applied.
-7. **Grain asymmetry:** 67 of 91 eligible queries are product grain; listing (14) and company (10) results are indicative only.
-8. **No threshold** for "no result" was selected (the plan forbids arbitrary thresholds before review).
-
-### Conclusion (honest, bounded)
-A simple non-neural stack — reference-description text, light stemming, vocabulary spelling correction, exact identifier lookup and structured filters — reaches roughly **0.7 nDCG@10 on provisional dev judgments**, and is sufficient for identifier lookups, plain English keywords, exact names and constrained listing search. It **cannot** serve Arabic, cannot bridge paraphrases without shared words, cannot refuse no-match queries, and cannot order listings of one product. Those four gaps — not further lexical tuning — are the evidence-based motivation for Wave 2 (semantic retrieval, query understanding) **if the owner approves the labels and authorises it**. No claim of superiority over any untested approach is made, and no quality threshold is proposed.
+1. **Labels are the owner-approved v2 dataset, but still synthetic, author-generated and template-based.** Approval fixes the fingerprint, not the real-world validity of the judgments; any later change to a label voids the approval and every number here.
+2. **Development split only; the held-out split is not scored** and the configurations are frozen here. Held-out results will be the first unbiased numbers.
+3. **Possible lexical bias.** Concept maps were authored from the same descriptions the lexical systems index; keyword queries therefore favour lexical methods. Paraphrase and (later) cross-lingual slices are the counter-evidence.
+4. **Small slices.** 81 eligible English dev queries from few families; several slices have < 10 queries; most pairwise comparisons are inconclusive. Precision@k ceilings are below 1 for most queries (few relevant items per query).
+5. **Semantic and commercial numbers are not interchangeable**: constraint-aware (commercial) quality depends on structured filters, which are a research subset (no increments, maximum order, unit conversion, FX — Notebook 07).
+6. **English scope only.** Arabic / mixed queries (24) are deferred; the corpus has no Arabic text.
+7. **Grain asymmetry:** product grain dominates; listing and company results are indicative only. Listing text cannot order listings of one product (ties by canonical id).
+8. **No threshold** for "no result" was selected; lexical systems answer most no-match queries with something.
+9. **Wave-1 comparison (§7.5)** changes one factor at a time but cannot separate interaction effects.
 
 ### Reproducibility
-Seeded; the full run (including the 312-configuration grid) is deterministic — a rerun on fresh indices produced identical rankings (§11). Environment, hardware and fingerprints are recorded in `artifacts/`.
+Seeded and deterministic (fresh-index rerun identical, §11). The run binds to the dataset fingerprint above, the NB01 projection hashes and the release fingerprint; environment and hardware are in `artifacts/lexical/environment_nb03.json`.
 """)

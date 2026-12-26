@@ -1,8 +1,217 @@
 {
+  "canonical_audit": [
+    {
+      "check": "product_rows_exist_in_canonical_products_with_matching_code",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "product_grades_equal_concept_map",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "listing_rows_exist_with_matching_display_code_and_product",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "listing_eligibility_recomputed_from_canonical_equals_stored",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "listing_violated_constraints_recomputed_equal_stored",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "listing_semantic_grade_equals_canonical_product_grade",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "every_canonical_listing_of_a_graded_product_has_a_judgment",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "company_rows_exist_with_matching_display_code",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "company_semantic_grade_and_eligibility_recomputed_from_canonical_equal_stored",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "structural_unit_queries_match_canonical_product_unit",
+      "detail": "",
+      "passed": true
+    }
+  ],
+  "constraint_support": {
+    "fully_supported": 31,
+    "none_requested": 133,
+    "partially_supported": 2,
+    "unsupported_only": 3
+  },
+  "english_dev_reconciliation": {
+    "denominators": {
+      "mrr": 81,
+      "ndcg@k (k=5,10)": 81,
+      "precision@k (k=5,10)": 81,
+      "recall@k (k=5,10)": 81
+    },
+    "eligible": 81,
+    "eligible_by_grain": {
+      "company": 9,
+      "listing": 16,
+      "product": 56
+    },
+    "eligible_by_type": {
+      "complex": 7,
+      "exact_code": 7,
+      "exact_name": 9,
+      "keyword": 21,
+      "negation": 2,
+      "paraphrase": 15,
+      "structured": 10,
+      "typo": 10
+    },
+    "eligible_with_fewer_relevant_than_10": 77,
+    "eligible_with_fewer_relevant_than_5": 72,
+    "english_queries": 100,
+    "reasons": {
+      "ambiguous / clarification (scored separately)": 7,
+      "metric-eligible": 81,
+      "no_match (scored separately: false-positive rate, judged_distractor@k)": 12
+    },
+    "split": "dev"
+  },
+  "english_first": {
+    "by_grain": {
+      "company": 14,
+      "listing": 33,
+      "product": 98
+    },
+    "by_split": {
+      "dev": 100,
+      "test": 45
+    },
+    "by_split_independent": {
+      "dev": 100,
+      "test": 43
+    },
+    "by_type": {
+      "ambiguous": 9,
+      "complex": 10,
+      "exact_code": 13,
+      "exact_name": 13,
+      "keyword": 30,
+      "negation": 3,
+      "no_match": 10,
+      "paraphrase": 21,
+      "structured": 19,
+      "typo": 17
+    },
+    "by_type_grain_split": {
+      "ambiguous|product|dev": 7,
+      "ambiguous|product|test": 2,
+      "complex|company|dev": 1,
+      "complex|company|test": 1,
+      "complex|listing|dev": 5,
+      "complex|listing|test": 2,
+      "complex|product|dev": 1,
+      "exact_code|company|dev": 1,
+      "exact_code|listing|dev": 1,
+      "exact_code|listing|test": 2,
+      "exact_code|product|dev": 7,
+      "exact_code|product|test": 2,
+      "exact_name|company|dev": 1,
+      "exact_name|listing|dev": 1,
+      "exact_name|product|dev": 7,
+      "exact_name|product|test": 4,
+      "keyword|company|dev": 2,
+      "keyword|company|test": 1,
+      "keyword|listing|dev": 3,
+      "keyword|listing|test": 2,
+      "keyword|product|dev": 16,
+      "keyword|product|test": 6,
+      "negation|listing|dev": 1,
+      "negation|product|dev": 1,
+      "negation|product|test": 1,
+      "no_match|company|dev": 1,
+      "no_match|product|dev": 7,
+      "no_match|product|test": 2,
+      "paraphrase|company|test": 1,
+      "paraphrase|listing|dev": 1,
+      "paraphrase|product|dev": 14,
+      "paraphrase|product|test": 5,
+      "structured|company|dev": 4,
+      "structured|listing|dev": 6,
+      "structured|listing|test": 7,
+      "structured|product|dev": 2,
+      "typo|company|test": 1,
+      "typo|listing|dev": 1,
+      "typo|listing|test": 1,
+      "typo|product|dev": 9,
+      "typo|product|test": 5
+    },
+    "deferred_non_english_queries": 24,
+    "english_queries": 145,
+    "held_out_excluded": [
+      "Q011",
+      "Q137"
+    ]
+  },
+  "english_test_reconciliation_labels_only": {
+    "denominators": {
+      "mrr": 39,
+      "ndcg@k (k=5,10)": 39,
+      "precision@k (k=5,10)": 39,
+      "recall@k (k=5,10)": 39
+    },
+    "eligible": 39,
+    "eligible_by_grain": {
+      "company": 3,
+      "listing": 13,
+      "product": 23
+    },
+    "eligible_by_type": {
+      "complex": 2,
+      "exact_code": 3,
+      "exact_name": 4,
+      "keyword": 9,
+      "negation": 1,
+      "paraphrase": 6,
+      "structured": 7,
+      "typo": 7
+    },
+    "eligible_with_fewer_relevant_than_10": 37,
+    "eligible_with_fewer_relevant_than_5": 31,
+    "english_queries": 45,
+    "reasons": {
+      "ambiguous / clarification (scored separately)": 1,
+      "held_out_excluded": 2,
+      "metric-eligible": 39,
+      "no_match (scored separately: false-positive rate, judged_distractor@k)": 3
+    },
+    "split": "test"
+  },
   "expected_behavior": {
     "clarification": 10,
     "no_match": 16,
-    "results": 133
+    "results": 143
+  },
+  "judgment_kinds": {
+    "explicit_irrelevant_hard_negative": 204,
+    "explicit_irrelevant_pool_review": 188,
+    "marginal": 181,
+    "out_of_scope_inactive_listing": 17,
+    "relevant": 455,
+    "relevant_but_ineligible": 155
   },
   "judgment_rows_by_grain_grade": {
     "company": {
@@ -12,27 +221,28 @@
       "3": 67
     },
     "listing": {
-      "0": 186,
-      "1": 48,
-      "2": 10,
-      "3": 96
+      "0": 340,
+      "1": 61,
+      "2": 9,
+      "3": 122
     },
     "product": {
-      "0": 73,
-      "1": 97,
-      "2": 69,
-      "3": 165
+      "0": 169,
+      "1": 94,
+      "2": 74,
+      "3": 167
     }
   },
-  "pooling_audit_pairs": 239,
+  "pooling_audit_pairs_resolved": 239,
+  "pooling_audit_unresolved": 0,
   "queries_by_grain": {
     "company": 15,
-    "listing": 28,
-    "product": 116
+    "listing": 34,
+    "product": 120
   },
   "queries_by_language": {
     "ar": 23,
-    "en": 135,
+    "en": 145,
     "mixed": 1
   },
   "queries_by_type": {
@@ -42,15 +252,21 @@
     "exact_code": 14,
     "exact_name": 13,
     "keyword": 30,
+    "negation": 3,
     "no_match": 11,
-    "paraphrase": 18,
-    "structured": 17,
-    "typo": 15
+    "paraphrase": 21,
+    "structured": 19,
+    "typo": 17
   },
   "queries_with_unsupported_constraints": 5,
   "split": {
-    "dev": 110,
-    "test": 49
+    "dev": 115,
+    "test": 54
+  },
+  "split_origin": {
+    "corrected_v2": 27,
+    "new_v2": 1,
+    "pinned_v1": 141
   },
   "validation": [
     {
@@ -140,6 +356,81 @@
     },
     {
       "check": "text_has_no_unfilled_placeholders",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "eval_scope_matches_language",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "dataset_and_split_version_present",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "judgment_kind_valid",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "eligibility_values_valid",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "final_grade_is_semantic_grade_only_when_eligible",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "ineligible_rows_name_their_violated_constraints",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "hard_negative_and_pool_rows_are_grade_0",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "unsupported_constraints_flagged_unverifiable_on_every_positive",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "marginal_only_queries_are_declared_no_match",
+      "detail": "['Q128']",
+      "passed": true
+    },
+    {
+      "check": "no_semantic_cluster_spans_both_splits",
+      "detail": "[]",
+      "passed": true
+    },
+    {
+      "check": "every_concept_hard_negative_is_not_also_graded",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "pool_review_covers_all_239_pairs_and_none_is_graded_as_irrelevant",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "held_out_excluded_queries_are_exactly_the_documented_contaminated_test_queries",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "sensitivity_candidates_are_baseline_grade_0_and_not_graded",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "pool_added_marginals_present_in_concepts",
       "detail": "",
       "passed": true
     }

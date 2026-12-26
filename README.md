@@ -1,6 +1,6 @@
 # Globiq — Search & Intelligent Retrieval research workspace
 
-Status: **Wave 1 only (Notebooks 01–03); NB01 conditionally accepted for continued research (see below).** Notebooks 04–08 are not started. Offline research; no production search engine, no API.
+Status: **Wave 1 only (Notebooks 01–03); NB01 conditionally accepted; NB02 hardened to dataset v2 (English-first) and awaiting owner review; NB03 was re-run on the owner-approved v2 dataset (development split only, English only); the Wave-1 NB03 figures are superseded and kept only as `artifacts/lexical/baseline_v1_provisional/`.** Notebooks 04–08 are not started. Offline research; no production search engine, no API.
 All qrels are **provisional (generated, not owner-approved)**; the held-out test split is **not scored** and is technically blocked until the owner records approval.
 
 This workspace is **separate** from the immutable data repository (`../Data_Project_graduation`), which is only ever *read*; notebooks hash every file of it before and after running and assert nothing changed. Nothing here is staged, committed or pushed.
@@ -36,9 +36,12 @@ python -m pip install -r requirements-research.txt          # pinned versions (P
 python -m pytest                                            # automated tests
 python tools/build_notebooks.py 01 --run                    # executes in a fresh kernel and saves outputs
 python tools/build_notebooks.py 02 --run
-python tools/build_notebooks.py 03 --run                    # ~8 min (312-configuration grid on dev)
+python tools/build_notebooks.py 03 --run                    # ~8 min (312-configuration grid on dev); re-run on the approved dataset v2; development split only
 ```
 Notebooks must run in order (02 reads 01's artifacts, 03 reads 02's). Set `PYTHONDONTWRITEBYTECODE=1` to avoid `__pycache__` folders.
+
+## Evaluation dataset v2 (NB02)
+`artifacts/evaluation/` holds dataset `2.0.0-draft` (English-first; Arabic/mixed queries preserved but `eval_scope = deferred_non_english`); the frozen Wave-1 dataset is in `artifacts/evaluation/baseline_v1/`. Independent rebuild: `python -m globiq_search.evalset --out <dir>` (SHA-256-identical to the shipped files). Q011 / Q137 are `held_out_excluded` (never tune or score on them); metrics are English-only by default and `benchmark.effective_grade` offers `commercial` and `semantic` grade modes. Owner summary: `reports/NB02_OWNER_REVIEW.md`; fingerprint awaiting your explicit approval. Owner review inputs: `review_sheet_queries.csv`, `review_sheet_qrels.csv`, `ground_truth_audit_239.csv`, `owner_corrections.template.csv`; compatibility with NB03: `nb03_compatibility.json` (STALE).
 
 ## Owner approval gate
 `artifacts/evaluation/approval.template.json` is a template. After reviewing `review_sheet_queries.csv` / `review_sheet_qrels.csv`, copy it to `approval.json`, set `approved: true`, `approved_by`, and keep the `dataset_fingerprint`. Any later change to a query or judgment changes the fingerprint and voids the approval. Only then can `benchmark.score_held_out` run.

@@ -10,9 +10,15 @@ import pandas as pd
 
 from .commercial import parse_decimal
 
+# Boundary semantics (fixed here, used by every judgment and run):
+#   max_unit_price_usd / max_moq / min_stock  INCLUSIVE  ("at most", "up to", "at least")   price <= X, moq <= X, stock >= X
+#   lt_unit_price_usd / lt_moq                STRICT     ("under", "below", "less than")    price <  X, moq <  X
+#   exclude_market_code                       NEGATION   ("not from X")                      market != X
+# Prices are compared only when the listing is priced in USD and the per-unit price is defined (basis unit == listing unit);
+# otherwise the listing cannot be verified and is treated as NOT satisfying a price constraint (never as satisfying it).
 SUPPORTED_BY_GRAIN = {
     "product": {"unit"},
-    "listing": {"market_code", "unit", "max_unit_price_usd", "min_stock", "max_moq", "status_scope"},
+    "listing": {"market_code", "exclude_market_code", "unit", "max_unit_price_usd", "lt_unit_price_usd", "min_stock", "max_moq", "lt_moq", "status_scope"},
     "company": {"market_code", "role", "business_type"},
 }
 STATUS_SCOPES = ("catalog_visible", "active_only")      # inactive listings are never in the catalog scope
@@ -50,6 +56,16 @@ def row_violations(row: pd.Series, constraints: dict, grain: str) -> list[str]:
             out.append("role")
         elif key == "business_type" and row["business_type"] != wanted:
             out.append("business_type")
+        elif key == "exclude_market_code" and int(row["market_code"]) == int(wanted):
+            out.append("exclude_market_code")
+        elif key == "lt_unit_price_usd":
+            per_unit = _dec(row["price_per_unit"])
+            if row["price_currency"] != "USD" or per_unit is None or per_unit >= _limit(wanted, key):
+                out.append("lt_unit_price_usd")
+        elif key == "lt_moq":
+            moq = _dec(row["moq"])
+            if moq is None or moq >= _limit(wanted, key):
+                out.append("lt_moq")
         elif key == "max_unit_price_usd":
             per_unit = _dec(row["price_per_unit"])
             if row["price_currency"] != "USD" or per_unit is None or per_unit > _limit(wanted, key):

@@ -1,0 +1,7 @@
+method,v1 reported (stored),"S1 v1 all-lang, v1 labels (reproduced)",S2 v1 English,"S3 common English, v2 labels",S4 final v2 English dev (v1 config),S4b final v2 English dev (re-selected config),n S1,n S2,n S3,n S4
+bm25,0.67239,0.67239,0.79464,0.80742,0.79524,0.79627,91,77,76,81
+char_tfidf,0.67428,0.67428,0.79687,0.80988,0.78871,0.78871,91,77,76,81
+exact,0.16639,0.16639,0.19664,0.18607,0.17459,0.17459,91,77,76,81
+exact_then_char_tfidf,0.72026,0.72026,0.85121,0.85178,0.82802,0.84751,91,77,76,81
+overlap,0.6502,0.6502,0.76842,0.78148,0.77327,0.77327,91,77,76,81
+word_tfidf,0.64714,0.64714,0.7648,0.77744,0.7629,0.7629,91,77,76,81

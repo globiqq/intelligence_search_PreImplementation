@@ -25,7 +25,10 @@ import pandas as pd
 import scipy.sparse as sp
 from sklearn.feature_extraction.text import TfidfVectorizer
 
-from .projections import REPRESENTATIONS
+from .projections import REPRESENTATIONS as _WAVE1_REPRESENTATIONS
+
+# Representation D (structured semantic text, NB01) is a single pre-composed field; A/B/C/C_lite stay field compositions.
+REPRESENTATIONS = {**_WAVE1_REPRESENTATIONS, "D": ["text_D"]}
 from .textnorm import N1, NormConfig, VocabSpeller, extract_code_candidates, normalize_text, tokenize
 
 Ranking = list  # [(entity_id, score)]

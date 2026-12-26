@@ -17,13 +17,13 @@ from __future__ import annotations
 # concept_id: (family, label, {product_code: grade}, [hard-negative product codes])
 CONCEPTS: dict[str, tuple[str, str, dict[str, int], list[str]]] = {
     # --- food & agriculture
-    "tuna_frozen": ("fish_tuna", "frozen tuna", {"030342": 3, "030343": 3, "030349": 3, "051191": 1}, ["020230", "020721"]),
+    "tuna_frozen": ("fish_tuna", "frozen tuna", {"030342": 3, "030343": 3, "030349": 3}, ["020230", "020721", "051191"]),   # v2: 051191 (fish by-products unfit for consumption) was wrongly marginal -> hard negative
     "skipjack": ("fish_tuna", "skipjack and other frozen tuna", {"030343": 3, "030342": 2, "030349": 2}, ["020230"]),
     "code_030342": ("fish_tuna", "yellowfin tuna (code 030342)", {"030342": 3, "030343": 1, "030349": 1}, []),
     "beef_frozen": ("meat", "frozen beef", {"020230": 3, "160250": 1}, ["020329", "020721"]),
     "code_020230": ("meat", "frozen boneless beef (code 020230)", {"020230": 3, "160250": 1}, ["020329"]),
     "code_020329": ("meat", "frozen pork (code 020329)", {"020329": 3, "160100": 1}, ["020230"]),
-    "poultry": ("meat", "frozen chicken", {"020721": 3, "160239": 2}, ["020230", "020329"]),
+    "poultry": ("meat", "frozen chicken", {"020721": 3, "160239": 1}, ["020230", "020329"]),   # v2: prepared/preserved poultry is a neighbour (1), as prepared beef is for frozen beef
     "meat_beef_poultry": ("meat", "frozen beef or chicken", {"020230": 3, "020721": 3}, ["020329"]),
     "sausages": ("meat", "sausages", {"160100": 3, "160239": 1, "160250": 1}, []),
     "milk": ("dairy", "milk", {"040120": 3}, ["040690"]),
@@ -32,7 +32,7 @@ CONCEPTS: dict[str, tuple[str, str, dict[str, int], list[str]]] = {
     "tomatoes": ("vegetables", "tomatoes", {"070200": 3, "071290": 1}, []),
     "chickpeas": ("vegetables", "chickpeas", {"071320": 3, "071022": 1}, []),
     "dates": ("fruit", "dates", {"080410": 3, "081340": 1}, []),
-    "dried_fruit": ("fruit", "dried fruit", {"081340": 3, "080410": 2}, []),
+    "dried_fruit": ("fruit", "dried fruit", {"081340": 3, "080410": 2, "200899": 1}, []),   # v2 pool review: preserved fruit = neighbour
     "melons": ("fruit", "melons", {"080710": 3}, []),
     "coffee": ("coffee", "coffee", {"090111": 3, "090121": 3}, ["090210"]),
     "roasted_coffee": ("coffee", "roasted coffee", {"090121": 3, "090111": 1}, ["090210"]),
@@ -70,14 +70,14 @@ CONCEPTS: dict[str, tuple[str, str, dict[str, int], list[str]]] = {
     "fertilizer": ("fertilizer", "fertilizer", {"310210": 3, "310520": 3, "251020": 1}, []),
     "urea": ("fertilizer", "urea fertilizer", {"310210": 3, "310520": 1}, []),
     "paint": ("paint", "paint and varnish", {"320890": 3, "320990": 3, "321490": 1, "381400": 1}, []),
-    "ink": ("paint", "writing and drawing ink", {"321590": 3}, []),
+    "ink": ("paint", "writing and drawing ink", {"321590": 3, "960990": 1}, []),   # v2 pool review: drawing chalks/pastels = related media
     "perfume": ("cosmetics", "perfume", {"330300": 3, "330741": 2, "330499": 1}, []),
     "name_330300": ("cosmetics", "perfumes and toilet waters (name lookup)", {"330300": 3, "330741": 1, "330499": 1}, []),
-    "skincare": ("cosmetics", "skin-care cosmetics", {"330499": 3, "330590": 2, "330300": 1}, []),
+    "skincare": ("cosmetics", "skin-care cosmetics", {"330499": 3, "330590": 1, "330300": 1}, []),   # v2: hair preparations are cosmetics but not skin care
     "perfume_cosmetics": ("cosmetics", "perfumes and cosmetics", {"330300": 3, "330499": 3, "330590": 2, "330741": 2}, []),
     "soap": ("cleaning", "soap", {"340119": 3, "340220": 2, "340290": 2, "340211": 1}, []),
     "detergent": ("cleaning", "detergent and cleaning preparations", {"340220": 3, "340290": 3, "340211": 2, "340119": 1}, []),
-    "lubricant": ("petroleum", "lubricating preparations", {"340399": 3, "271000": 1}, []),
+    "lubricant": ("petroleum", "lubricating preparations", {"340399": 3, "271000": 1}, ["150990", "151490", "151590"]),   # v2: edible oils are the lexical confusers of "oil for lubricating"
     "adhesive": ("adhesives", "glues and adhesives", {"350610": 3, "350691": 3, "350699": 3}, []),
     "solvent": ("paint", "solvents and thinners", {"381400": 3, "320890": 1}, []),
     "antifreeze": ("chemicals_misc", "antifreeze", {"382000": 3}, []),
@@ -119,7 +119,7 @@ CONCEPTS: dict[str, tuple[str, str, dict[str, int], list[str]]] = {
     "socks": ("apparel_knit", "cotton hosiery", {"611592": 3}, []),
     "trousers": ("apparel_woven", "trousers", {"620343": 3, "620462": 3}, []),
     "womens_clothing": ("apparel_women", "women's clothing", {"610442": 3, "620442": 3, "620433": 3, "620462": 3, "620630": 3,
-                                                           "620690": 3, "621050": 3, "610910": 1, "610990": 1, "611030": 1, "611090": 1}, ["620343", "620530"]),
+                                                           "620690": 3, "621050": 3, "610910": 1, "610990": 1, "611030": 1, "611090": 1, "430310": 1}, ["620343", "620530"]),   # v2 pool review: +430310
     "blankets": ("home_textile", "blankets", {"630140": 3}, []),
     "bed_linen": ("home_textile", "bed linen", {"630231": 3, "630140": 1, "630293": 1}, []),
     "used_clothes": ("apparel_other", "used clothing", {"630900": 3}, []),
@@ -139,7 +139,7 @@ CONCEPTS: dict[str, tuple[str, str, dict[str, int], list[str]]] = {
     "aluminium_scrap": ("metal_scrap", "aluminium scrap", {"760200": 3, "720449": 1, "750300": 1}, []),
     "name_aluminium_scrap": ("metal_scrap", "aluminium waste and scrap (name lookup)", {"760200": 3, "720449": 1, "750300": 1}, []),
     "steel_pipes": ("pipes", "steel pipes and tubes", {"730410": 3, "730630": 3, "741220": 1, "830790": 1}, []),
-    "fasteners": ("fasteners", "screws, bolts and nuts", {"731815": 3, "731816": 3, "731822": 3, "731824": 3, "731829": 3}, []),
+    "fasteners": ("fasteners", "screws, bolts and nuts", {"731815": 3, "731816": 3, "731822": 2, "731824": 2, "731829": 2}, []),   # v2: washers/cotters/other non-threaded are fasteners but not screws, bolts or nuts
     "bolts": ("fasteners", "bolts and nuts", {"731815": 3, "731816": 2}, []),
     "titanium": ("metals_misc", "titanium", {"810890": 3}, []),
     "hand_tools": ("tools", "hand tools", {"820551": 3, "820559": 3, "820600": 3, "820740": 2}, []),
@@ -165,7 +165,7 @@ CONCEPTS: dict[str, tuple[str, str, dict[str, int], list[str]]] = {
     "watches": ("watches", "wrist watches", {"910221": 3, "910229": 3, "910299": 3, "911410": 1}, []),
     "violin": ("music", "violins", {"920210": 3, "920290": 1}, []),
     "furniture_bedroom": ("furniture", "bedroom furniture", {"940350": 3}, ["940330"]),
-    "furniture_office": ("furniture", "wooden office furniture", {"940330": 3, "940360": 1}, ["940350"]),
+    "furniture_office": ("furniture", "wooden office furniture", {"940330": 3}, ["940350", "940360"]),   # v2: 940360 is defined as "other than for office use"
     "lamps": ("lighting", "electric lamps", {"940540": 3}, []),
     "toys": ("toys", "toys", {"950390": 3, "950490": 1}, []),
     "sports_equipment": ("sports", "sports and outdoor equipment", {"950691": 3, "950699": 3}, []),
@@ -176,6 +176,9 @@ CONCEPTS: dict[str, tuple[str, str, dict[str, int], list[str]]] = {
     "name_calendars": ("print", "calendars (heading lookup)", {"491000": 3}, []),
     "name_coffee": ("coffee", "coffee (heading lookup)", {"090111": 3, "090121": 3}, []),
     "name_cork_tile": ("wood", "agglomerated cork tile (name lookup)", {"450410": 3, "450490": 1}, []),
+    # --- v2 additions (negation)
+    "coffee_unroasted": ("coffee", "coffee that is not roasted", {"090111": 3}, ["090121"]),
+    "leather_shoes_not_sports": ("footwear", "leather shoes that are not sports shoes", {"640399": 3, "640340": 2}, ["640319", "640411"]),
     # --- ambiguous umbrellas (broad, several readings; grade 2 = plausible reading)
     "amb_oil": ("amb_oil", "oil (several readings)", {"150990": 2, "151490": 2, "151590": 2, "270900": 2, "271000": 2, "340399": 2}, []),
     "amb_bags": ("amb_bags", "bags (several readings)", {"420221": 2, "420222": 2, "420229": 2, "420292": 2, "420299": 2}, []),
@@ -310,16 +313,16 @@ q("arabic", "حقائب يد نسائيه", "handbags", lang="ar", gloss="women'
 # --- structured commercial constraints (AUTO values are resolved from the real listings)
 q("structured", "olive oil from {market}", "olive_oil", "listing", c={"market_code": "AUTO"})
 q("structured", "frozen tuna from {market} under {price} USD per KG", "tuna_frozen", "listing",
-  c={"market_code": "AUTO", "max_unit_price_usd": "AUTO"})
+  c={"market_code": "AUTO", "lt_unit_price_usd": "AUTO"}, note="'under' is STRICT (price < X)")
 q("structured", "roasted coffee in {market} with MOQ at most {moq} kg", "roasted_coffee", "listing",
   c={"market_code": "AUTO", "max_moq": "AUTO", "unit": "KG"})
-q("structured", "cotton t-shirts under {price} USD per piece", "cotton_tshirts", "listing", c={"max_unit_price_usd": "AUTO", "unit": "PCS"})
+q("structured", "cotton t-shirts under {price} USD per piece", "cotton_tshirts", "listing", c={"lt_unit_price_usd": "AUTO", "unit": "PCS"}, note="'under' is STRICT")
 q("structured", "plastic bottles with at least {stock} pieces in stock", "plastic_bottles", "listing",
   c={"min_stock": "AUTO", "unit": "PCS", "status_scope": "active_only"})
 q("structured", "active cement listings only", "cement", "listing", c={"status_scope": "active_only"})
 q("structured", "fertilizer from {market}", "fertilizer", "listing", c={"market_code": "AUTO"})
 q("structured", "wrist watches from {market} with MOQ at most {moq}", "watches", "listing", c={"market_code": "AUTO", "max_moq": "AUTO"})
-q("structured", "chocolate under {price} USD per kg", "chocolate", "listing", c={"max_unit_price_usd": "AUTO", "unit": "KG"})
+q("structured", "chocolate under {price} USD per kg", "chocolate", "listing", c={"lt_unit_price_usd": "AUTO", "unit": "KG"}, note="'under' is STRICT")
 q("structured", "tuna from Sweden", "tuna_frozen", "listing", c={"market_code": "Sweden"}, expected="no_match",
   note="product exists, but not from the requested market: a mandatory constraint with no satisfying candidate")
 q("structured", "olive oil from Japan", "olive_oil", "listing", c={"market_code": "Japan"}, expected="no_match",
@@ -333,7 +336,7 @@ q("structured", "importers in {market}", "attr_importer_market", "company", c={"
 q("complex", "frozen beef or chicken from {market} with MOQ at most {moq} kg", "meat_beef_poultry", "listing",
   c={"market_code": "AUTO", "max_moq": "AUTO"}, note="OR over two products; only one is sold from any single market")
 q("complex", "reliable supplier of olive oil or other vegetable oil, minimum order under {moq} litres and below {price} USD per litre",
-  "veg_oil", "listing", c={"max_moq": "AUTO", "max_unit_price_usd": "AUTO", "unit": "L"},
+  "veg_oil", "listing", c={"lt_moq": "AUTO", "lt_unit_price_usd": "AUTO", "unit": "L"},
   unsupported=["supplier reliability / reputation"])
 q("complex", "halal certified frozen chicken supplier", "poultry", "listing", unsupported=["halal certification"],
   note="certification is not a field in the dataset")
@@ -385,7 +388,25 @@ q("structured", "wholesale distributor in Bahamas", "attr_wholesale_bahamas", "c
   c={"business_type": "wholesale_distributor", "market_code": "Bahamas"})
 q("paraphrase", "company that sells perfumes and cosmetics", "perfume_cosmetics", "company")
 
-INTENT = {"exact_code": "code_lookup", "exact_name": "name_lookup", "keyword": "product_search",
+# =============================================================================== v2 additions (appended: Q001-Q159 keep their ids)
+# English-first coverage gaps found in the audit: no negation, no strict/inclusive boundary pair, no listing-grain typos,
+# no usage-intent paraphrase, no hard-negative paraphrase. Added only where the audit shows a gap.
+q("negation", "coffee that is not roasted", "coffee_unroasted", note="semantic negation: roasted coffee is the hard negative")
+q("negation", "leather shoes that are not sports shoes", "leather_shoes_not_sports", note="semantic negation over footwear")
+q("negation", "vegetable oil not from {market}", "veg_oil", "listing", c={"exclude_market_code": "AUTO"},
+  note="negated market: listings from the excluded market are topically relevant but ineligible (each product is sold from ONE market, so a multi-product concept is needed)")
+q("structured", "chocolate at most {price} USD per kg", "chocolate", "listing", c={"max_unit_price_usd": "MEDIAN_ACTUAL", "unit": "KG"},
+  note="INCLUSIVE boundary placed exactly on an existing listing price (pair with the strict query)")
+q("structured", "chocolate below {price} USD per kg", "chocolate", "listing", c={"lt_unit_price_usd": "MEDIAN_ACTUAL", "unit": "KG"},
+  note="STRICT boundary placed exactly on an existing listing price (pair with the inclusive query)")
+q("typo", "olive oill", "olive_oil", "listing")
+q("typo", "wirst watches", "watches", "listing")
+q("paraphrase", "what to use for washing clothes and dishes", "detergent", note="usage intent without the catalog nouns")
+q("paraphrase", "oil for lubricating engines and machinery", "lubricant", note="hard-negative probe: edible oils share the word 'oil'")
+q("paraphrase", "things you use to brush your teeth", "toothbrush", "listing")
+
+
+INTENT = {"negation": "constrained_search", "exact_code": "code_lookup", "exact_name": "name_lookup", "keyword": "product_search",
           "paraphrase": "product_search", "typo": "product_search", "arabic": "product_search",
           "structured": "constrained_search", "complex": "sourcing_request", "ambiguous": "explore_ambiguous",
           "no_match": "no_match_probe"}

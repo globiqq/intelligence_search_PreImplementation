@@ -1,0 +1,9 @@
+method,rep,ndcg@10,mrr,r@10,p@10,n
+overlap,C_lite (selected),0.77327,0.80741,0.8168,0.20123,81
+overlap,D (bounded extra),0.75829,0.81011,0.79211,0.19259,81
+word_tfidf,C_lite (selected),0.7629,0.79331,0.81814,0.19383,81
+word_tfidf,D (bounded extra),0.79637,0.83467,0.83563,0.2037,81
+bm25,C_lite (selected),0.79627,0.82294,0.83996,0.2037,81
+bm25,D (bounded extra),0.80519,0.83036,0.84736,0.20988,81
+char_tfidf,B (selected),0.78871,0.81831,0.84983,0.20494,81
+char_tfidf,D (bounded extra),0.79793,0.82819,0.82926,0.20123,81

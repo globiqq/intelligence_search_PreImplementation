@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "approved_at": "2026-12-26",
+  "approved_by": "ELMAGIC3636 (owner)",
+  "basis": "explicit approval of this fingerprint given by the owner in the working session, in answer to the approval question before NB03",
+  "dataset_fingerprint": "sha256:4ddc77f3cb18f4bda45598a0341776cbae7e61c121ed6a044e5579bbc44306f3",
+  "dataset_version": "2.0.0-draft",
+  "note": "Approval authorises NB03 development-split work and (separately, later) a held-out run. Q011 and Q137 stay held_out_excluded. Any change to a query or judgment voids this approval.",
+  "scope": "qrels_dev + qrels_test + queries (english_core scope)"
+}

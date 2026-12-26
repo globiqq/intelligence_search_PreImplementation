@@ -1,0 +1,19 @@
+method,mode,n_eligible (denominator),ndcg@10,p@10,r@10,mrr,n_constrained,ndcg@10 constrained only,mean relevant items per query
+exact,"semantic (filters off, semantic grades)",81,0.17459,0.02716,0.18519,0.18519,17,0.0,3.11111
+exact,"commercial (filters on, final grades)",81,0.17459,0.02716,0.18519,0.18519,17,0.0,2.61728
+exact,"commercial grades, filters off",81,0.17459,0.02716,0.18519,0.18519,17,0.0,2.61728
+overlap,"semantic (filters off, semantic grades)",81,0.68906,0.18519,0.7446,0.73172,17,0.4859,3.11111
+overlap,"commercial (filters on, final grades)",81,0.77327,0.20123,0.8168,0.80741,17,0.88716,2.61728
+overlap,"commercial grades, filters off",81,0.68969,0.16543,0.75319,0.71942,17,0.4889,2.61728
+word_tfidf,"semantic (filters off, semantic grades)",81,0.67102,0.1716,0.73162,0.71626,17,0.43279,3.11111
+word_tfidf,"commercial (filters on, final grades)",81,0.7629,0.19383,0.81814,0.79331,17,0.87057,2.61728
+word_tfidf,"commercial grades, filters off",81,0.66958,0.15309,0.73449,0.69825,17,0.42591,2.61728
+bm25,"semantic (filters off, semantic grades)",81,0.72491,0.2,0.77216,0.75453,17,0.55192,3.11111
+bm25,"commercial (filters on, final grades)",81,0.79627,0.2037,0.83996,0.82294,17,0.89189,2.61728
+bm25,"commercial grades, filters off",81,0.70941,0.16173,0.7598,0.73635,17,0.47807,2.61728
+char_tfidf,"semantic (filters off, semantic grades)",81,0.69983,0.18642,0.77783,0.73151,17,0.41888,3.11111
+char_tfidf,"commercial (filters on, final grades)",81,0.78871,0.20494,0.84983,0.81831,17,0.84237,2.61728
+char_tfidf,"commercial grades, filters off",81,0.67107,0.15309,0.76165,0.68551,17,0.28185,2.61728
+exact_then_bm25,"semantic (filters off, semantic grades)",81,0.77616,0.20864,0.82566,0.79774,17,0.55192,3.11111
+exact_then_bm25,"commercial (filters on, final grades)",81,0.84751,0.21235,0.89345,0.86615,17,0.89189,2.61728
+exact_then_bm25,"commercial grades, filters off",81,0.76066,0.17037,0.81329,0.77956,17,0.47807,2.61728

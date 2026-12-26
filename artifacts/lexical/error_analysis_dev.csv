@@ -1,31 +1,16 @@
 ﻿query_id,query_type,language,grain,expected_behavior,ndcg@10,cause,text
 Q009,exact_code,en,product,results,0.0,exact-code miss (code damaged / unmatched),20230
-Q013,exact_code,en,product,no_match,,no-match false positive,851712
-Q014,exact_code,en,listing,no_match,,no-match false positive,LST-999999
-Q056,paraphrase,en,product,results,0.08268058728704288,paraphrase: no shared vocabulary,a drink made by pressing fruit with no alcohol
-Q058,paraphrase,en,product,results,0.3272627378923497,paraphrase: no shared vocabulary,diapers for infants
-Q062,paraphrase,en,product,results,0.38685280723454163,paraphrase: no shared vocabulary,hard hat to protect workers' heads
-Q064,paraphrase,en,product,results,0.3391602052736161,paraphrase: no shared vocabulary,metal screws and bolts to hold things together
-Q086,arabic,ar,product,results,0.0,Arabic vocabulary gap (no Arabic in corpus),تونة مجمدة
-Q087,arabic,ar,product,results,0.0,Arabic vocabulary gap (no Arabic in corpus),زيت الزيتون
-Q089,arabic,ar,product,results,0.0,Arabic vocabulary gap (no Arabic in corpus),شاي أخضر
-Q090,arabic,ar,product,results,0.0,Arabic vocabulary gap (no Arabic in corpus),تمور
-Q092,arabic,ar,product,results,0.0,Arabic vocabulary gap (no Arabic in corpus),سماد اليوريا
-Q094,arabic,ar,product,results,0.0,Arabic vocabulary gap (no Arabic in corpus),حقائب يد نسائية
-Q097,arabic,ar,product,results,0.0,Arabic vocabulary gap (no Arabic in corpus),ملابس نسائية
-Q098,arabic,ar,product,results,0.0,Arabic vocabulary gap (no Arabic in corpus),أحذية رياضية
-Q099,arabic,ar,product,results,0.0,Arabic vocabulary gap (no Arabic in corpus),خردة الألمنيوم
-Q100,arabic,ar,product,results,0.0,Arabic vocabulary gap (no Arabic in corpus),بذور السمسم
-Q101,arabic,ar,product,results,0.0,Arabic vocabulary gap (no Arabic in corpus),مياه معدنية
-Q103,arabic,ar,product,results,0.0,Arabic vocabulary gap (no Arabic in corpus),سماعات الرأس
-Q104,arabic,ar,product,results,0.0,Arabic vocabulary gap (no Arabic in corpus),حقائب يد نسائيه
+Q056,paraphrase,en,product,results,0.0,paraphrase: no shared vocabulary,a drink made by pressing fruit with no alcohol
+Q058,paraphrase,en,product,results,0.0,paraphrase: no shared vocabulary,diapers for infants
+Q059,paraphrase,en,product,results,0.44712221626869164,paraphrase: no shared vocabulary,bags that women carry on the shoulder
+Q062,paraphrase,en,product,results,0.0,paraphrase: no shared vocabulary,hard hat to protect workers' heads
+Q064,paraphrase,en,product,results,0.4554594382818066,paraphrase: no shared vocabulary,metal screws and bolts to hold things together
 Q122,complex,en,listing,results,0.0,unsupported constraint present,halal certified frozen chicken supplier
-Q132,ambiguous,en,product,clarification,0.39808473005454253,ambiguous query answered without clarification,bags
+Q131,ambiguous,en,product,clarification,0.971476156593264,ambiguous query answered without clarification,oil
 Q133,ambiguous,en,product,clarification,1.0,ambiguous query answered without clarification,steel
-Q134,ambiguous,en,product,clarification,0.6689670830051391,ambiguous query answered without clarification,tubes
-Q135,ambiguous,en,product,clarification,0.8041287088212622,ambiguous query answered without clarification,cotton
-Q137,ambiguous,en,product,clarification,0.6448244864271548,ambiguous query answered without clarification,wood
-Q138,ambiguous,en,product,clarification,1.0,ambiguous query answered without clarification,glass
+Q134,ambiguous,en,product,clarification,0.47054637065131494,ambiguous query answered without clarification,tubes
+Q135,ambiguous,en,product,clarification,0.8508957228074242,ambiguous query answered without clarification,cotton
+Q138,ambiguous,en,product,clarification,0.8318724637288825,ambiguous query answered without clarification,glass
 Q139,ambiguous,en,product,clarification,1.0,ambiguous query answered without clarification,paper
 Q142,no_match,en,product,no_match,,no-match false positive,solar panels
 Q144,no_match,en,product,no_match,,no-match false positive,frozen salmon fillets
@@ -35,5 +20,5 @@ Q147,no_match,en,product,no_match,,no-match false positive,live camels
 Q148,no_match,en,product,no_match,,no-match false positive,hospital beds
 Q149,no_match,en,product,no_match,,no-match false positive,cryptocurrency mining machines
 Q151,no_match,en,company,no_match,,no-match false positive,supplier of lithium batteries
-Q155,keyword,en,company,results,0.29173027982588967,irrelevant top result (generic / ambiguous words),cotton t-shirt exporters
-Q156,arabic,ar,company,results,0.0,Arabic vocabulary gap (no Arabic in corpus),موردو زيت الزيتون
+Q161,negation,en,product,results,0.3928407845206848,irrelevant top result (generic / ambiguous words),leather shoes that are not sports shoes
+Q162,negation,en,listing,results,0.30712981332153244,irrelevant top result (generic / ambiguous words),vegetable oil not from Bhutan

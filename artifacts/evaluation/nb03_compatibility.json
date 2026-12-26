@@ -1,0 +1,72 @@
+{
+  "current_dataset_fingerprint": "sha256:4ddc77f3cb18f4bda45598a0341776cbae7e61c121ed6a044e5579bbc44306f3",
+  "dev_change_categories_mutually_exclusive": {
+    "A_moved_out_of_dev": 2,
+    "B_moved_into_dev": 2,
+    "C_new_in_dev": 5,
+    "D_definition_changed": 3,
+    "E_graded_judgments_changed": 8,
+    "F_only_explicit_grade0_rows_added": 13,
+    "G_unchanged": 84
+  },
+  "dev_change_category_ids": {
+    "A_moved_out_of_dev": [
+      "Q011",
+      "Q137"
+    ],
+    "B_moved_into_dev": [
+      "Q131",
+      "Q140"
+    ],
+    "C_new_in_dev": [
+      "Q161",
+      "Q162",
+      "Q165",
+      "Q168",
+      "Q169"
+    ],
+    "D_definition_changed": [
+      "Q106",
+      "Q108",
+      "Q121"
+    ],
+    "E_graded_judgments_changed": [
+      "Q028",
+      "Q050",
+      "Q064",
+      "Q072",
+      "Q086",
+      "Q097",
+      "Q122",
+      "Q130"
+    ]
+  },
+  "dev_queries_union_v1_or_v2": 117,
+  "dev_queries_v1": 110,
+  "dev_queries_v2": 115,
+  "encoding_repair_effect": "none (NB01 final checks: 0 differences in frozen representations)",
+  "frozen_configs_valid_as_configurations": true,
+  "metrics_module_change": "evaluate_ranking returns nDCG=None for queries without a relevant item and adds query_kind / judged_distractor@k; benchmark.eligible / summarize / no_match_report default to english_only=True",
+  "nb03_input_dataset_fingerprint": "sha256:831647439977f2fe545b43d536c3fcd92eb9d1347f352ff72cb477642794fbe7",
+  "note": "Categories partition the union of the v1 and v2 development queries (each counted once). Over the 110 v1 dev queries: A + D + E + F + G; over the 115 v2 dev queries: B + C + D + E + F + G.",
+  "queries_metric_neutral_or_unchanged": 97,
+  "queries_whose_metrics_could_differ_on_a_rerun": 20,
+  "reason": "dev queries and dev judgments changed; NB03's evaluation-file hash assertion would fail and its metrics were computed on the v1 labels",
+  "rerun_requirements": "owner approval of the v2 fingerprint first; the English-only default now applies; regenerate the NB03 frozen config against the v2 dev split only",
+  "stale_artifacts": [
+    "dev_metrics_by_query_type.csv",
+    "dev_metrics_experiment1.csv",
+    "dev_metrics_final_configs.csv",
+    "dev_metrics_final_configs.json",
+    "dev_metrics_normalization.csv",
+    "dev_paired_bootstrap.csv",
+    "dev_per_query_metrics.csv",
+    "dev_ranked_results_top10.jsonl",
+    "environment_nb03.json",
+    "error_analysis_dev.csv",
+    "frozen_lexical_config.json",
+    "timing_report.json",
+    "tuning_grid_results_dev.csv"
+  ],
+  "status": "STALE"
+}

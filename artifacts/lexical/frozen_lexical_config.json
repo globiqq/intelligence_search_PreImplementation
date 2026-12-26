@@ -1,12 +1,13 @@
 {
-  "best_base_method": "char_tfidf",
+  "approval_fingerprint": "sha256:4ddc77f3cb18f4bda45598a0341776cbae7e61c121ed6a044e5579bbc44306f3",
+  "best_base_method": "bm25",
   "configs": {
     "bm25": {
       "apply_filters": true,
       "method": "bm25",
       "norm": "N2_stem",
       "params": {
-        "b": 1.0,
+        "b": 0.3,
         "k1": 0.9
       },
       "representation": "C_lite",
@@ -40,18 +41,16 @@
       "spell": false,
       "weights": {}
     },
-    "exact_then_char_tfidf": {
+    "exact_then_bm25": {
       "apply_filters": true,
-      "method": "exact_then_char_tfidf",
-      "norm": "N1_basic",
+      "method": "exact_then_bm25",
+      "norm": "N2_stem",
       "params": {
-        "ngram_range": [
-          2,
-          4
-        ]
+        "b": 0.3,
+        "k1": 0.9
       },
-      "representation": "B",
-      "spell": false,
+      "representation": "C_lite",
+      "spell": true,
       "weights": {
         "name": 1.0
       }
@@ -86,41 +85,131 @@
   },
   "cv_optimism": {
     "bm25": {
-      "cv held-out mean": 0.66361,
-      "default config": 0.56918,
-      "dev_best (optimistic)": 0.67239,
-      "n_eligible": 91,
-      "optimism": 0.00878
+      "cv held-out mean": 0.78064,
+      "default config": 0.6712,
+      "dev_best (optimistic)": 0.79627,
+      "n_eligible": 81,
+      "optimism": 0.01562
     },
     "char_tfidf": {
-      "cv held-out mean": 0.67428,
-      "default config": 0.64603,
-      "dev_best (optimistic)": 0.67428,
-      "n_eligible": 91,
-      "optimism": 0.0
+      "cv held-out mean": 0.7511,
+      "default config": 0.76119,
+      "dev_best (optimistic)": 0.78871,
+      "n_eligible": 81,
+      "optimism": 0.03761
     },
     "overlap": {
-      "cv held-out mean": 0.62944,
-      "default config": 0.54056,
-      "dev_best (optimistic)": 0.6502,
-      "n_eligible": 91,
-      "optimism": 0.02077
+      "cv held-out mean": 0.75878,
+      "default config": 0.63656,
+      "dev_best (optimistic)": 0.77327,
+      "n_eligible": 81,
+      "optimism": 0.01449
     },
     "word_tfidf": {
-      "cv held-out mean": 0.64423,
-      "default config": 0.5387,
-      "dev_best (optimistic)": 0.64714,
-      "n_eligible": 91,
-      "optimism": 0.00291
+      "cv held-out mean": 0.74711,
+      "default config": 0.62684,
+      "dev_best (optimistic)": 0.7629,
+      "n_eligible": 81,
+      "optimism": 0.01579
     }
   },
-  "dataset_fingerprint": "sha256:831647439977f2fe545b43d536c3fcd92eb9d1347f352ff72cb477642794fbe7",
-  "held_out_status": "PENDING owner approval of qrels (not scored)",
-  "primary_composite": "exact_then_char_tfidf",
-  "qrels_approved_by_owner": false,
+  "dataset_fingerprint": "sha256:4ddc77f3cb18f4bda45598a0341776cbae7e61c121ed6a044e5579bbc44306f3",
+  "dataset_version": "2.0.0-draft",
+  "deferred_non_english_dev_queries": 15,
+  "deferred_non_english_queries_excluded": 24,
+  "english_only": true,
+  "held_out_excluded_queries": [
+    "Q011",
+    "Q137"
+  ],
+  "held_out_status": "NOT SCORED in NB03; owner approval is on file for this fingerprint, a held-out run must use these frozen configurations only",
+  "primary_composite": "exact_then_bm25",
+  "projection_company_sha256": "627e80cdf98b81bc6fac4002c1e46e26058b717cb5027df999d4ecbb760f4a16",
+  "qrels_approved_by_owner": true,
+  "recommended_baselines_for_nb04": {
+    "identifier_lookup": "exact",
+    "lexical_floor": "bm25",
+    "primary_lexical_baseline": "exact_then_bm25",
+    "typo_aware_alternative": "char_tfidf"
+  },
   "release_fingerprint": "sha256:5221fdd66b240ca29aa3352f77142f6fd51fcc9c860bfd812e336128484fbeb0",
+  "representation_D": [
+    {
+      "method": "overlap",
+      "mrr": 0.80741,
+      "n": 81,
+      "ndcg@10": 0.77327,
+      "p@10": 0.20123,
+      "r@10": 0.8168,
+      "rep": "C_lite (selected)"
+    },
+    {
+      "method": "overlap",
+      "mrr": 0.81011,
+      "n": 81,
+      "ndcg@10": 0.75829,
+      "p@10": 0.19259,
+      "r@10": 0.79211,
+      "rep": "D (bounded extra)"
+    },
+    {
+      "method": "word_tfidf",
+      "mrr": 0.79331,
+      "n": 81,
+      "ndcg@10": 0.7629,
+      "p@10": 0.19383,
+      "r@10": 0.81814,
+      "rep": "C_lite (selected)"
+    },
+    {
+      "method": "word_tfidf",
+      "mrr": 0.83467,
+      "n": 81,
+      "ndcg@10": 0.79637,
+      "p@10": 0.2037,
+      "r@10": 0.83563,
+      "rep": "D (bounded extra)"
+    },
+    {
+      "method": "bm25",
+      "mrr": 0.82294,
+      "n": 81,
+      "ndcg@10": 0.79627,
+      "p@10": 0.2037,
+      "r@10": 0.83996,
+      "rep": "C_lite (selected)"
+    },
+    {
+      "method": "bm25",
+      "mrr": 0.83036,
+      "n": 81,
+      "ndcg@10": 0.80519,
+      "p@10": 0.20988,
+      "r@10": 0.84736,
+      "rep": "D (bounded extra)"
+    },
+    {
+      "method": "char_tfidf",
+      "mrr": 0.81831,
+      "n": 81,
+      "ndcg@10": 0.78871,
+      "p@10": 0.20494,
+      "r@10": 0.84983,
+      "rep": "B (selected)"
+    },
+    {
+      "method": "char_tfidf",
+      "mrr": 0.82819,
+      "n": 81,
+      "ndcg@10": 0.79793,
+      "p@10": 0.20123,
+      "r@10": 0.82926,
+      "rep": "D (bounded extra)"
+    }
+  ],
   "seed": 20260101,
-  "selection_rule": "highest dev nDCG@10; ties -> smallest config label",
+  "selection_grid": "Wave-1 grid unchanged (representations B and C_lite); D evaluated outside the grid",
+  "selection_rule": "highest dev nDCG@10 (commercial grades, filters on); ties -> smallest config label",
   "status": "frozen_before_held_out_evaluation",
-  "tuned_on": "dev split only (provisional qrels)"
+  "tuned_on": "English dev split only"
 }
