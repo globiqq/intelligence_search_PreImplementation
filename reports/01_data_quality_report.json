@@ -1,0 +1,1089 @@
+{
+  "acceptance": [
+    {
+      "criterion": "Source dataset unchanged",
+      "evidence": "233 data-repository files hashed before/after",
+      "status": "PASS"
+    },
+    {
+      "criterion": "Official validator status accurately reported",
+      "evidence": "rc=1; causes: mixed CRLF/LF pins, missing git-ignored data/processed",
+      "status": "FAILED (documented, unresolved upstream)"
+    },
+    {
+      "criterion": "Release content validated independently",
+      "evidence": "70 consumer-side checks",
+      "status": "PASS"
+    },
+    {
+      "criterion": "No unexplained orphans / join multiplication",
+      "evidence": "join audit + 21 FK + PK checks",
+      "status": "PASS"
+    },
+    {
+      "criterion": "Canonical IDs and existing representations preserved",
+      "evidence": "legacy digest test + compatibility section",
+      "status": "PASS"
+    },
+    {
+      "criterion": "Representation D implemented and documented",
+      "evidence": "projection_manifest.json -> representations.experimental_D",
+      "status": "PASS"
+    },
+    {
+      "criterion": "Deterministic projection hashes match",
+      "evidence": "two independent processes + shipped files",
+      "status": "PASS"
+    },
+    {
+      "criterion": "NB02/NB03 compatibility assessed",
+      "evidence": "13/13 checks; stale results: none",
+      "status": "PASS"
+    }
+  ],
+  "catalog_visible": 888,
+  "commercially_active": 792,
+  "counts": {
+    "companies": 500,
+    "company_products": 1672,
+    "company_roles": 500,
+    "listings": 932,
+    "markets": 92,
+    "offers": 835,
+    "products": 279,
+    "rfqs": 558
+  },
+  "data_repo_files_hashed": 233,
+  "downstream_compatibility": {
+    "checks": [
+      {
+        "check": "NB02 evaluation manifest binds to the current release fingerprint",
+        "detail": "sha256:5221fdd66b240ca2",
+        "passed": true
+      },
+      {
+        "check": "NB02 manifest release id == current release id",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "NB03 frozen config binds to the same release fingerprint",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "NB03 frozen config binds to the NB02 dataset fingerprint",
+        "detail": "sha256:831647439977f2fe",
+        "passed": true
+      },
+      {
+        "check": "NB02 label/query files unchanged (SHA-256 vs manifest; held-out files hashed only, not read)",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "owner approval was not fabricated (no approval.json)",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "every Wave-1 projection column still exists in every grain (additive-only change)",
+        "detail": "{'product': ['text_D'], 'listing': ['has_positive_stock', 'text_D'], 'company': ['text_D']}",
+        "passed": true
+      },
+      {
+        "check": "text_A/B/C/C_lite columns present for every grain",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "every dev qrel entity id exists in a projection (canonical IDs preserved)",
+        "detail": "611 dev judgments",
+        "passed": true
+      },
+      {
+        "check": "every frozen-config representation exists in the projections",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "projection cardinality unchanged (279 / 932 / 500)",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "frozen configurations round-trip to the stored NB03 run keys",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "re-ranking development queries reproduces the stored NB03 top-10 exactly (all 6 frozen configs x 20 queries)",
+        "detail": "120/120",
+        "passed": true
+      }
+    ],
+    "smoke_retrieval": [
+      {
+        "config": "bm25",
+        "identical_top10": 20,
+        "queries": 20,
+        "run_key": "6a0d9cf362"
+      },
+      {
+        "config": "char_tfidf",
+        "identical_top10": 20,
+        "queries": 20,
+        "run_key": "3901c6beb5"
+      },
+      {
+        "config": "exact",
+        "identical_top10": 20,
+        "queries": 20,
+        "run_key": "f19387de91"
+      },
+      {
+        "config": "exact_then_char_tfidf",
+        "identical_top10": 20,
+        "queries": 20,
+        "run_key": "2aa9d3cb54"
+      },
+      {
+        "config": "overlap",
+        "identical_top10": 20,
+        "queries": 20,
+        "run_key": "072b6c0f64"
+      },
+      {
+        "config": "word_tfidf",
+        "identical_top10": 20,
+        "queries": 20,
+        "run_key": "2449e46833"
+      }
+    ],
+    "stale": []
+  },
+  "duplicate_kind": [
+    {
+      "grain": "product",
+      "groups_across_distinct_entities": 48,
+      "groups_same_parent_legitimate": 0,
+      "records_across_distinct_entities": 119,
+      "records_same_parent": 0,
+      "rep": "A"
+    },
+    {
+      "grain": "product",
+      "groups_across_distinct_entities": 0,
+      "groups_same_parent_legitimate": 0,
+      "records_across_distinct_entities": 0,
+      "records_same_parent": 0,
+      "rep": "B"
+    },
+    {
+      "grain": "product",
+      "groups_across_distinct_entities": 0,
+      "groups_same_parent_legitimate": 0,
+      "records_across_distinct_entities": 0,
+      "records_same_parent": 0,
+      "rep": "C"
+    },
+    {
+      "grain": "product",
+      "groups_across_distinct_entities": 0,
+      "groups_same_parent_legitimate": 0,
+      "records_across_distinct_entities": 0,
+      "records_same_parent": 0,
+      "rep": "C_lite"
+    },
+    {
+      "grain": "product",
+      "groups_across_distinct_entities": 0,
+      "groups_same_parent_legitimate": 0,
+      "records_across_distinct_entities": 0,
+      "records_same_parent": 0,
+      "rep": "D"
+    },
+    {
+      "grain": "listing",
+      "groups_across_distinct_entities": 48,
+      "groups_same_parent_legitimate": 160,
+      "records_across_distinct_entities": 380,
+      "records_same_parent": 508,
+      "rep": "A"
+    },
+    {
+      "grain": "listing",
+      "groups_across_distinct_entities": 0,
+      "groups_same_parent_legitimate": 279,
+      "records_across_distinct_entities": 0,
+      "records_same_parent": 888,
+      "rep": "B"
+    },
+    {
+      "grain": "listing",
+      "groups_across_distinct_entities": 0,
+      "groups_same_parent_legitimate": 279,
+      "records_across_distinct_entities": 0,
+      "records_same_parent": 888,
+      "rep": "C"
+    },
+    {
+      "grain": "listing",
+      "groups_across_distinct_entities": 0,
+      "groups_same_parent_legitimate": 279,
+      "records_across_distinct_entities": 0,
+      "records_same_parent": 888,
+      "rep": "C_lite"
+    },
+    {
+      "grain": "listing",
+      "groups_across_distinct_entities": 0,
+      "groups_same_parent_legitimate": 279,
+      "records_across_distinct_entities": 0,
+      "records_same_parent": 888,
+      "rep": "D"
+    },
+    {
+      "grain": "company",
+      "groups_across_distinct_entities": 0,
+      "groups_same_parent_legitimate": 0,
+      "records_across_distinct_entities": 0,
+      "records_same_parent": 0,
+      "rep": "A"
+    },
+    {
+      "grain": "company",
+      "groups_across_distinct_entities": 0,
+      "groups_same_parent_legitimate": 0,
+      "records_across_distinct_entities": 0,
+      "records_same_parent": 0,
+      "rep": "B"
+    },
+    {
+      "grain": "company",
+      "groups_across_distinct_entities": 0,
+      "groups_same_parent_legitimate": 0,
+      "records_across_distinct_entities": 0,
+      "records_same_parent": 0,
+      "rep": "C"
+    },
+    {
+      "grain": "company",
+      "groups_across_distinct_entities": 0,
+      "groups_same_parent_legitimate": 0,
+      "records_across_distinct_entities": 0,
+      "records_same_parent": 0,
+      "rep": "C_lite"
+    },
+    {
+      "grain": "company",
+      "groups_across_distinct_entities": 0,
+      "groups_same_parent_legitimate": 0,
+      "records_across_distinct_entities": 0,
+      "records_same_parent": 0,
+      "rep": "D"
+    }
+  ],
+  "field_coverage": [
+    {
+      "field": "name",
+      "grain": "product",
+      "missing": 0,
+      "present": 279,
+      "present_pct": 100.0
+    },
+    {
+      "field": "reference description",
+      "grain": "product",
+      "missing": 0,
+      "present": 279,
+      "present_pct": 100.0
+    },
+    {
+      "field": "physical form",
+      "grain": "product",
+      "missing": 0,
+      "present": 279,
+      "present_pct": 100.0
+    },
+    {
+      "field": "tags (from listings)",
+      "grain": "product",
+      "missing": 0,
+      "present": 279,
+      "present_pct": 100.0
+    },
+    {
+      "field": "spec_lite",
+      "grain": "product",
+      "missing": 0,
+      "present": 279,
+      "present_pct": 100.0
+    },
+    {
+      "field": "name",
+      "grain": "listing",
+      "missing": 0,
+      "present": 888,
+      "present_pct": 100.0
+    },
+    {
+      "field": "inherited description",
+      "grain": "listing",
+      "missing": 0,
+      "present": 888,
+      "present_pct": 100.0
+    },
+    {
+      "field": "listing description (after boilerplate)",
+      "grain": "listing",
+      "missing": 0,
+      "present": 888,
+      "present_pct": 100.0
+    },
+    {
+      "field": "tags",
+      "grain": "listing",
+      "missing": 0,
+      "present": 888,
+      "present_pct": 100.0
+    },
+    {
+      "field": "spec_lite",
+      "grain": "listing",
+      "missing": 0,
+      "present": 888,
+      "present_pct": 100.0
+    },
+    {
+      "field": "name",
+      "grain": "company",
+      "missing": 0,
+      "present": 500,
+      "present_pct": 100.0
+    },
+    {
+      "field": "portfolio descriptions",
+      "grain": "company",
+      "missing": 0,
+      "present": 500,
+      "present_pct": 100.0
+    },
+    {
+      "field": "portfolio headings",
+      "grain": "company",
+      "missing": 0,
+      "present": 500,
+      "present_pct": 100.0
+    },
+    {
+      "field": "role",
+      "grain": "company",
+      "missing": 0,
+      "present": 500,
+      "present_pct": 100.0
+    },
+    {
+      "field": "business type",
+      "grain": "company",
+      "missing": 0,
+      "present": 500,
+      "present_pct": 100.0
+    }
+  ],
+  "inactive_with_positive_stock": 22,
+  "joins": {
+    "orphans_total": 0,
+    "row_multiplication_total": 0
+  },
+  "languages": {
+    "arabic_cells_by_table": {
+      "companies": 0,
+      "company_products": 0,
+      "company_roles": 0,
+      "listings": 0,
+      "markets": 0,
+      "offers": 0,
+      "products": 0,
+      "rfqs": 0
+    },
+    "listing": {
+      "en": 932
+    },
+    "scope": [
+      {
+        "string_cells_inspected": 736,
+        "table": "markets"
+      },
+      {
+        "string_cells_inspected": 7063,
+        "table": "products"
+      },
+      {
+        "string_cells_inspected": 9000,
+        "table": "companies"
+      },
+      {
+        "string_cells_inspected": 1500,
+        "table": "company_roles"
+      },
+      {
+        "string_cells_inspected": 11704,
+        "table": "company_products"
+      },
+      {
+        "string_cells_inspected": 34484,
+        "table": "listings"
+      },
+      {
+        "string_cells_inspected": 15670,
+        "table": "rfqs"
+      },
+      {
+        "string_cells_inspected": 27555,
+        "table": "offers"
+      }
+    ]
+  },
+  "nulls": [
+    {
+      "field": "image",
+      "nulls": 932,
+      "table": "listings"
+    },
+    {
+      "field": "maximum_order_quantity",
+      "nulls": 932,
+      "table": "listings"
+    },
+    {
+      "field": "website",
+      "nulls": 500,
+      "table": "companies"
+    },
+    {
+      "field": "phone",
+      "nulls": 500,
+      "table": "companies"
+    },
+    {
+      "field": "street_address",
+      "nulls": 500,
+      "table": "companies"
+    },
+    {
+      "field": "tax_identifier",
+      "nulls": 500,
+      "table": "companies"
+    },
+    {
+      "field": "registration_number",
+      "nulls": 500,
+      "table": "companies"
+    }
+  ],
+  "release": {
+    "consumer_checks": 70,
+    "id": "sm06b-c2416a5cf4dae52c21fa01a1645ac5be2e91647a31c7d3f3b1ce6a9b919f21bc",
+    "independent_verification_passed": true,
+    "official_validator_returncode": 1,
+    "research_release_fingerprint": "sha256:5221fdd66b240ca29aa3352f77142f6fd51fcc9c860bfd812e336128484fbeb0",
+    "validation_layers": [
+      {
+        "evidence": "cannot complete: CRLF pins + missing git-ignored upstream inputs (§1.1)",
+        "status": "FAIL",
+        "validation layer": "1. Official validator (src.synthetic.marketplace_release validate)"
+      },
+      {
+        "evidence": "0/11 artifacts match raw",
+        "status": "FAIL",
+        "validation layer": "2. Raw-byte integrity (working-tree bytes vs manifest SHA-256)"
+      },
+      {
+        "evidence": "11/11 artifacts match hash and size",
+        "status": "PASS",
+        "validation layer": "3. Normalised-content integrity (CRLF folded to LF)"
+      },
+      {
+        "evidence": "70/70 checks",
+        "status": "PASS",
+        "validation layer": "4. Consumer-side validation (schema, counts, PK/FK, cardinality)"
+      }
+    ]
+  },
+  "representation_quality": [
+    {
+      "chars_mean": 24.0,
+      "coverage_%": 100.0,
+      "distinct_ratio": 0.746,
+      "distinct_texts": 208,
+      "duplicate_doc_%": 42.7,
+      "duplicate_groups": 48,
+      "empty_texts": 0,
+      "grain": "product",
+      "hapax_share_of_vocab": 0.603,
+      "largest_duplicate_group": 5,
+      "mean_max_cosine_to_other": 0.612,
+      "nn_cos_mean": 0.6116,
+      "nn_cos_mean_other_parent": null,
+      "nn_cos_median": 0.6195,
+      "nn_cos_min": 0.0,
+      "nn_cos_p90": 1.0,
+      "nn_cos_p95": 1.0,
+      "nn_cos_p95_other_parent": null,
+      "nn_identical_text_%": 42.7,
+      "rep": "A",
+      "singleton_texts": 160,
+      "template_token_share_%": 5.7,
+      "tokens_median": 3.0,
+      "tokens_per_doc": 3.4,
+      "type_token_ratio": 0.47,
+      "vocab": 451
+    },
+    {
+      "chars_mean": 118.0,
+      "coverage_%": 100.0,
+      "distinct_ratio": 1.0,
+      "distinct_texts": 279,
+      "duplicate_doc_%": 0.0,
+      "duplicate_groups": 0,
+      "empty_texts": 0,
+      "grain": "product",
+      "hapax_share_of_vocab": 0.482,
+      "largest_duplicate_group": 1,
+      "mean_max_cosine_to_other": 0.486,
+      "nn_cos_mean": 0.4858,
+      "nn_cos_mean_other_parent": null,
+      "nn_cos_median": 0.4225,
+      "nn_cos_min": 0.0,
+      "nn_cos_p90": 0.8564,
+      "nn_cos_p95": 0.9595,
+      "nn_cos_p95_other_parent": null,
+      "nn_identical_text_%": 0.0,
+      "rep": "B",
+      "singleton_texts": 279,
+      "template_token_share_%": 22.9,
+      "tokens_median": 17.0,
+      "tokens_per_doc": 17.5,
+      "type_token_ratio": 0.242,
+      "vocab": 1181
+    },
+    {
+      "chars_mean": 206.0,
+      "coverage_%": 100.0,
+      "distinct_ratio": 1.0,
+      "distinct_texts": 279,
+      "duplicate_doc_%": 0.0,
+      "duplicate_groups": 0,
+      "empty_texts": 0,
+      "grain": "product",
+      "hapax_share_of_vocab": 0.462,
+      "largest_duplicate_group": 1,
+      "mean_max_cosine_to_other": 0.565,
+      "nn_cos_mean": 0.5651,
+      "nn_cos_mean_other_parent": null,
+      "nn_cos_median": 0.5305,
+      "nn_cos_min": 0.1653,
+      "nn_cos_p90": 0.8795,
+      "nn_cos_p95": 0.9632,
+      "nn_cos_p95_other_parent": null,
+      "nn_identical_text_%": 0.0,
+      "rep": "C",
+      "singleton_texts": 279,
+      "template_token_share_%": 53.0,
+      "tokens_median": 31.0,
+      "tokens_per_doc": 31.8,
+      "type_token_ratio": 0.138,
+      "vocab": 1224
+    },
+    {
+      "chars_mean": 152.6,
+      "coverage_%": 100.0,
+      "distinct_ratio": 1.0,
+      "distinct_texts": 279,
+      "duplicate_doc_%": 0.0,
+      "duplicate_groups": 0,
+      "empty_texts": 0,
+      "grain": "product",
+      "hapax_share_of_vocab": 0.473,
+      "largest_duplicate_group": 1,
+      "mean_max_cosine_to_other": 0.521,
+      "nn_cos_mean": 0.521,
+      "nn_cos_mean_other_parent": null,
+      "nn_cos_median": 0.4674,
+      "nn_cos_min": 0.1094,
+      "nn_cos_p90": 0.8617,
+      "nn_cos_p95": 0.9619,
+      "nn_cos_p95_other_parent": null,
+      "nn_identical_text_%": 0.0,
+      "rep": "C_lite",
+      "singleton_texts": 279,
+      "template_token_share_%": 38.3,
+      "tokens_median": 22.0,
+      "tokens_per_doc": 22.8,
+      "type_token_ratio": 0.189,
+      "vocab": 1202
+    },
+    {
+      "chars_mean": 189.6,
+      "coverage_%": 100.0,
+      "distinct_ratio": 1.0,
+      "distinct_texts": 279,
+      "duplicate_doc_%": 0.0,
+      "duplicate_groups": 0,
+      "empty_texts": 0,
+      "grain": "product",
+      "hapax_share_of_vocab": 0.46,
+      "largest_duplicate_group": 1,
+      "mean_max_cosine_to_other": 0.52,
+      "nn_cos_mean": 0.5203,
+      "nn_cos_mean_other_parent": null,
+      "nn_cos_median": 0.4692,
+      "nn_cos_min": 0.1153,
+      "nn_cos_p90": 0.8672,
+      "nn_cos_p95": 0.9621,
+      "nn_cos_p95_other_parent": null,
+      "nn_identical_text_%": 0.0,
+      "rep": "D",
+      "singleton_texts": 279,
+      "template_token_share_%": 48.4,
+      "tokens_median": 26.0,
+      "tokens_per_doc": 27.0,
+      "type_token_ratio": 0.159,
+      "vocab": 1200
+    },
+    {
+      "chars_mean": 23.9,
+      "coverage_%": 100.0,
+      "distinct_ratio": 0.234,
+      "distinct_texts": 208,
+      "duplicate_doc_%": 100.0,
+      "duplicate_groups": 208,
+      "empty_texts": 0,
+      "grain": "listing",
+      "hapax_share_of_vocab": 0.0,
+      "largest_duplicate_group": 18,
+      "mean_max_cosine_to_other": 1.0,
+      "nn_cos_mean": 1.0,
+      "nn_cos_mean_other_parent": 0.6095,
+      "nn_cos_median": 1.0,
+      "nn_cos_min": 1.0,
+      "nn_cos_p90": 1.0,
+      "nn_cos_p95": 1.0,
+      "nn_cos_p95_other_parent": 1.0,
+      "nn_identical_text_%": 100.0,
+      "rep": "A",
+      "singleton_texts": 0,
+      "template_token_share_%": 5.6,
+      "tokens_median": 2.5,
+      "tokens_per_doc": 3.4,
+      "type_token_ratio": 0.148,
+      "vocab": 451
+    },
+    {
+      "chars_mean": 118.3,
+      "coverage_%": 100.0,
+      "distinct_ratio": 0.314,
+      "distinct_texts": 279,
+      "duplicate_doc_%": 100.0,
+      "duplicate_groups": 279,
+      "empty_texts": 0,
+      "grain": "listing",
+      "hapax_share_of_vocab": 0.0,
+      "largest_duplicate_group": 4,
+      "mean_max_cosine_to_other": 1.0,
+      "nn_cos_mean": 1.0,
+      "nn_cos_mean_other_parent": 0.4815,
+      "nn_cos_median": 1.0,
+      "nn_cos_min": 1.0,
+      "nn_cos_p90": 1.0,
+      "nn_cos_p95": 1.0,
+      "nn_cos_p95_other_parent": 0.9627,
+      "nn_identical_text_%": 100.0,
+      "rep": "B",
+      "singleton_texts": 0,
+      "template_token_share_%": 22.8,
+      "tokens_median": 17.0,
+      "tokens_per_doc": 17.5,
+      "type_token_ratio": 0.076,
+      "vocab": 1181
+    },
+    {
+      "chars_mean": 206.5,
+      "coverage_%": 100.0,
+      "distinct_ratio": 0.314,
+      "distinct_texts": 279,
+      "duplicate_doc_%": 100.0,
+      "duplicate_groups": 279,
+      "empty_texts": 0,
+      "grain": "listing",
+      "hapax_share_of_vocab": 0.0,
+      "largest_duplicate_group": 4,
+      "mean_max_cosine_to_other": 1.0,
+      "nn_cos_mean": 1.0,
+      "nn_cos_mean_other_parent": 0.5576,
+      "nn_cos_median": 1.0,
+      "nn_cos_min": 1.0,
+      "nn_cos_p90": 1.0,
+      "nn_cos_p95": 1.0,
+      "nn_cos_p95_other_parent": 0.9657,
+      "nn_identical_text_%": 100.0,
+      "rep": "C",
+      "singleton_texts": 0,
+      "template_token_share_%": 52.9,
+      "tokens_median": 31.0,
+      "tokens_per_doc": 32.0,
+      "type_token_ratio": 0.043,
+      "vocab": 1224
+    },
+    {
+      "chars_mean": 152.8,
+      "coverage_%": 100.0,
+      "distinct_ratio": 0.314,
+      "distinct_texts": 279,
+      "duplicate_doc_%": 100.0,
+      "duplicate_groups": 279,
+      "empty_texts": 0,
+      "grain": "listing",
+      "hapax_share_of_vocab": 0.0,
+      "largest_duplicate_group": 4,
+      "mean_max_cosine_to_other": 1.0,
+      "nn_cos_mean": 1.0,
+      "nn_cos_mean_other_parent": 0.5151,
+      "nn_cos_median": 1.0,
+      "nn_cos_min": 1.0,
+      "nn_cos_p90": 1.0,
+      "nn_cos_p95": 1.0,
+      "nn_cos_p95_other_parent": 0.9647,
+      "nn_identical_text_%": 100.0,
+      "rep": "C_lite",
+      "singleton_texts": 0,
+      "template_token_share_%": 38.2,
+      "tokens_median": 22.0,
+      "tokens_per_doc": 22.9,
+      "type_token_ratio": 0.059,
+      "vocab": 1202
+    },
+    {
+      "chars_mean": 189.8,
+      "coverage_%": 100.0,
+      "distinct_ratio": 0.314,
+      "distinct_texts": 279,
+      "duplicate_doc_%": 100.0,
+      "duplicate_groups": 279,
+      "empty_texts": 0,
+      "grain": "listing",
+      "hapax_share_of_vocab": 0.0,
+      "largest_duplicate_group": 4,
+      "mean_max_cosine_to_other": 1.0,
+      "nn_cos_mean": 1.0,
+      "nn_cos_mean_other_parent": 0.5144,
+      "nn_cos_median": 1.0,
+      "nn_cos_min": 1.0,
+      "nn_cos_p90": 1.0,
+      "nn_cos_p95": 1.0,
+      "nn_cos_p95_other_parent": 0.9649,
+      "nn_identical_text_%": 100.0,
+      "rep": "D",
+      "singleton_texts": 0,
+      "template_token_share_%": 48.3,
+      "tokens_median": 27.0,
+      "tokens_per_doc": 27.0,
+      "type_token_ratio": 0.05,
+      "vocab": 1200
+    },
+    {
+      "chars_mean": 25.3,
+      "coverage_%": 100.0,
+      "distinct_ratio": 1.0,
+      "distinct_texts": 500,
+      "duplicate_doc_%": 0.0,
+      "duplicate_groups": 0,
+      "empty_texts": 0,
+      "grain": "company",
+      "hapax_share_of_vocab": 0.969,
+      "largest_duplicate_group": 1,
+      "mean_max_cosine_to_other": 0.271,
+      "nn_cos_mean": 0.2714,
+      "nn_cos_mean_other_parent": null,
+      "nn_cos_median": 0.2726,
+      "nn_cos_min": 0.1663,
+      "nn_cos_p90": 0.3691,
+      "nn_cos_p95": 0.4106,
+      "nn_cos_p95_other_parent": null,
+      "nn_identical_text_%": 0.0,
+      "rep": "A",
+      "singleton_texts": 500,
+      "template_token_share_%": 32.7,
+      "tokens_median": 3.0,
+      "tokens_per_doc": 3.0,
+      "type_token_ratio": 0.344,
+      "vocab": 516
+    },
+    {
+      "chars_mean": 346.8,
+      "coverage_%": 100.0,
+      "distinct_ratio": 1.0,
+      "distinct_texts": 500,
+      "duplicate_doc_%": 0.0,
+      "duplicate_groups": 0,
+      "empty_texts": 0,
+      "grain": "company",
+      "hapax_share_of_vocab": 0.306,
+      "largest_duplicate_group": 1,
+      "mean_max_cosine_to_other": 0.877,
+      "nn_cos_mean": 0.8773,
+      "nn_cos_mean_other_parent": null,
+      "nn_cos_median": 0.9126,
+      "nn_cos_min": 0.3669,
+      "nn_cos_p90": 0.9532,
+      "nn_cos_p95": 0.9591,
+      "nn_cos_p95_other_parent": null,
+      "nn_identical_text_%": 0.0,
+      "rep": "B",
+      "singleton_texts": 500,
+      "template_token_share_%": 34.8,
+      "tokens_median": 51.0,
+      "tokens_per_doc": 50.8,
+      "type_token_ratio": 0.064,
+      "vocab": 1636
+    },
+    {
+      "chars_mean": 410.3,
+      "coverage_%": 100.0,
+      "distinct_ratio": 1.0,
+      "distinct_texts": 500,
+      "duplicate_doc_%": 0.0,
+      "duplicate_groups": 0,
+      "empty_texts": 0,
+      "grain": "company",
+      "hapax_share_of_vocab": 0.286,
+      "largest_duplicate_group": 1,
+      "mean_max_cosine_to_other": 0.865,
+      "nn_cos_mean": 0.8646,
+      "nn_cos_mean_other_parent": null,
+      "nn_cos_median": 0.9127,
+      "nn_cos_min": 0.4307,
+      "nn_cos_p90": 0.953,
+      "nn_cos_p95": 0.9593,
+      "nn_cos_p95_other_parent": null,
+      "nn_identical_text_%": 0.0,
+      "rep": "C",
+      "singleton_texts": 500,
+      "template_token_share_%": 39.4,
+      "tokens_median": 57.0,
+      "tokens_per_doc": 57.7,
+      "type_token_ratio": 0.061,
+      "vocab": 1748
+    },
+    {
+      "chars_mean": 380.1,
+      "coverage_%": 100.0,
+      "distinct_ratio": 1.0,
+      "distinct_texts": 500,
+      "duplicate_doc_%": 0.0,
+      "duplicate_groups": 0,
+      "empty_texts": 0,
+      "grain": "company",
+      "hapax_share_of_vocab": 0.305,
+      "largest_duplicate_group": 1,
+      "mean_max_cosine_to_other": 0.873,
+      "nn_cos_mean": 0.8729,
+      "nn_cos_mean_other_parent": null,
+      "nn_cos_median": 0.9115,
+      "nn_cos_min": 0.3766,
+      "nn_cos_p90": 0.9515,
+      "nn_cos_p95": 0.9586,
+      "nn_cos_p95_other_parent": null,
+      "nn_identical_text_%": 0.0,
+      "rep": "C_lite",
+      "singleton_texts": 500,
+      "template_token_share_%": 37.8,
+      "tokens_median": 54.0,
+      "tokens_per_doc": 54.4,
+      "type_token_ratio": 0.06,
+      "vocab": 1641
+    },
+    {
+      "chars_mean": 243.3,
+      "coverage_%": 100.0,
+      "distinct_ratio": 1.0,
+      "distinct_texts": 500,
+      "duplicate_doc_%": 0.0,
+      "duplicate_groups": 0,
+      "empty_texts": 0,
+      "grain": "company",
+      "hapax_share_of_vocab": 0.557,
+      "largest_duplicate_group": 1,
+      "mean_max_cosine_to_other": 0.742,
+      "nn_cos_mean": 0.7417,
+      "nn_cos_mean_other_parent": null,
+      "nn_cos_median": 0.7659,
+      "nn_cos_min": 0.3828,
+      "nn_cos_p90": 0.8756,
+      "nn_cos_p95": 0.9006,
+      "nn_cos_p95_other_parent": null,
+      "nn_identical_text_%": 0.0,
+      "rep": "D",
+      "singleton_texts": 500,
+      "template_token_share_%": 60.7,
+      "tokens_median": 28.0,
+      "tokens_per_doc": 29.3,
+      "type_token_ratio": 0.061,
+      "vocab": 898
+    }
+  ],
+  "reproducibility": {
+    "compared": "separate processes, PYTHONHASHSEED 11 vs 22, SHA-256",
+    "files": {
+      "company_projection.jsonl": {
+        "A == B": true,
+        "A == shipped": true,
+        "run A (hashseed 11)": "a59723455a618f425cfa83e1f753aa18fa2fc66da2ab05f8d1321b1a7b8c3869",
+        "run B (hashseed 22)": "a59723455a618f425cfa83e1f753aa18fa2fc66da2ab05f8d1321b1a7b8c3869",
+        "shipped artifact": "a59723455a618f425cfa83e1f753aa18fa2fc66da2ab05f8d1321b1a7b8c3869"
+      },
+      "listing_projection.jsonl": {
+        "A == B": true,
+        "A == shipped": true,
+        "run A (hashseed 11)": "449097d655611ad04677f9adc7d1e1895faa9539e1736e33efc9c8a27808c20d",
+        "run B (hashseed 22)": "449097d655611ad04677f9adc7d1e1895faa9539e1736e33efc9c8a27808c20d",
+        "shipped artifact": "449097d655611ad04677f9adc7d1e1895faa9539e1736e33efc9c8a27808c20d"
+      },
+      "product_projection.jsonl": {
+        "A == B": true,
+        "A == shipped": true,
+        "run A (hashseed 11)": "774c3d27ea282b7ea7654462a694630021049f3f0b7875d9949442322383e261",
+        "run B (hashseed 22)": "774c3d27ea282b7ea7654462a694630021049f3f0b7875d9949442322383e261",
+        "shipped artifact": "774c3d27ea282b7ea7654462a694630021049f3f0b7875d9949442322383e261"
+      },
+      "projection_manifest.json": {
+        "A == B": true,
+        "A == shipped": true,
+        "run A (hashseed 11)": "ac88d77cb1580640d93983109985739546b053f3abea620487aae81eab408754",
+        "run B (hashseed 22)": "ac88d77cb1580640d93983109985739546b053f3abea620487aae81eab408754",
+        "shipped artifact": "ac88d77cb1580640d93983109985739546b053f3abea620487aae81eab408754"
+      }
+    },
+    "identical": true
+  },
+  "source_defects": {
+    "basis_quantity_string_forms": {
+      "1": 492,
+      "1.000": 437,
+      "1.000000": 3
+    },
+    "cells_with_mojibake": [
+      [
+        "markets",
+        "name",
+        "TÃ¼rkiye"
+      ],
+      [
+        "companies",
+        "description",
+        "Synthetic demo importer in TÃ¼rkiye. Portfolio focus: diversified trading across provisional product groups."
+      ],
+      [
+        "companies",
+        "description",
+        "Synthetic demo importer in TÃ¼rkiye. Portfolio focus: diversified trading across provisional product groups."
+      ]
+    ],
+    "generic_product_names": 233,
+    "maximum_order_quantity_null": 932
+  },
+  "source_unchanged": true,
+  "status": {
+    "active": 792,
+    "inactive": 44,
+    "out_of_stock": 96
+  },
+  "template_tokens": {
+    "company": [
+      "other",
+      "and",
+      "or",
+      "of",
+      "not",
+      "trading",
+      "company",
+      "supply",
+      "nes",
+      "including",
+      "supplier",
+      "in",
+      "for",
+      "diversified",
+      "no",
+      "heading",
+      "trade",
+      "with",
+      "a",
+      "whether",
+      "articles",
+      "distribution",
+      "importer",
+      "the",
+      "than"
+    ],
+    "listing": [
+      "are",
+      "item",
+      "and",
+      "bulk",
+      "or",
+      "of",
+      "saleable",
+      "material",
+      "kg",
+      "net",
+      "separate",
+      "count",
+      "mass",
+      "packaging",
+      "1",
+      "complete",
+      "no",
+      "is",
+      "in",
+      "nes",
+      "one",
+      "articles",
+      "pcs",
+      "small",
+      "standalone",
+      "not",
+      "other"
+    ],
+    "product": [
+      "of",
+      "1",
+      "and",
+      "no",
+      "are",
+      "item",
+      "other",
+      "bulk",
+      "or",
+      "material",
+      "saleable",
+      "not",
+      "kg",
+      "nes",
+      "net",
+      "separate",
+      "count",
+      "mass",
+      "packaging",
+      "in",
+      "is",
+      "small",
+      "articles",
+      "complete",
+      "standalone",
+      "one",
+      "pcs"
+    ]
+  }
+}

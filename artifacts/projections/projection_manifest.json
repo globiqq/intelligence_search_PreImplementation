@@ -1,0 +1,232 @@
+{
+  "projections": {
+    "company": {
+      "columns": [
+        "entity_id",
+        "entity_code",
+        "grain",
+        "name_raw",
+        "name",
+        "brand",
+        "description",
+        "portfolio_headings",
+        "spec_lite",
+        "spec",
+        "role",
+        "business_type",
+        "industry_group",
+        "market_code",
+        "market_name",
+        "portfolio_codes",
+        "portfolio_size",
+        "visible_listing_count",
+        "profile_language",
+        "verification_status",
+        "is_synthetic",
+        "release_id",
+        "text_A",
+        "text_B",
+        "text_C",
+        "text_C_lite",
+        "text_D"
+      ],
+      "file": "company_projection.jsonl",
+      "rows": 500,
+      "sha256": "a59723455a618f425cfa83e1f753aa18fa2fc66da2ab05f8d1321b1a7b8c3869"
+    },
+    "listing": {
+      "columns": [
+        "entity_id",
+        "entity_code",
+        "grain",
+        "product_id",
+        "product_code",
+        "supplier_id",
+        "supplier_name",
+        "market_code",
+        "market_name",
+        "name_raw",
+        "name",
+        "description",
+        "listing_description",
+        "spec_lite",
+        "spec",
+        "tags",
+        "language",
+        "status",
+        "catalog_visible",
+        "commercially_active",
+        "has_positive_stock",
+        "unit",
+        "price_amount",
+        "price_currency",
+        "price_basis_quantity",
+        "price_basis_unit",
+        "price_per_unit",
+        "stock",
+        "moq",
+        "quantity_increment",
+        "maximum_order_quantity",
+        "is_synthetic",
+        "release_id",
+        "text_A",
+        "text_B",
+        "text_C",
+        "text_C_lite",
+        "text_D"
+      ],
+      "file": "listing_projection.jsonl",
+      "rows": 932,
+      "sha256": "449097d655611ad04677f9adc7d1e1895faa9539e1736e33efc9c8a27808c20d"
+    },
+    "product": {
+      "columns": [
+        "entity_id",
+        "entity_code",
+        "grain",
+        "name_raw",
+        "name",
+        "heading",
+        "description",
+        "spec_lite",
+        "spec",
+        "unit",
+        "physical_form",
+        "allowed_uoms",
+        "tags",
+        "listing_count",
+        "visible_listing_count",
+        "active_listing_count",
+        "is_synthetic",
+        "release_id",
+        "text_A",
+        "text_B",
+        "text_C",
+        "text_C_lite",
+        "text_D"
+      ],
+      "file": "product_projection.jsonl",
+      "rows": 279,
+      "sha256": "774c3d27ea282b7ea7654462a694630021049f3f0b7875d9949442322383e261"
+    }
+  },
+  "release_id": "sm06b-c2416a5cf4dae52c21fa01a1645ac5be2e91647a31c7d3f3b1ce6a9b919f21bc",
+  "representations": {
+    "experimental_D": {
+      "excluded": {
+        "absent in release": "material, category taxonomy, certification, lead time, packaging - not present, therefore not fabricated",
+        "all grains": "canonical IDs, display codes, product codes, supplier IDs, markets/countries, prices, currencies, price bases, stock, MOQ, quantity increments, units and status stay STRUCTURED columns and are never serialised into text",
+        "applicability": "product: primary; listing: inherits all text from its product (carries no listing-specific text - ranks products, listings are separated by structured fields); company: portfolio-derived",
+        "boilerplate": "saleable-unit definition sentence, 'Synthetic demo listing/supplier ...' descriptions and the templated display-name prefix"
+      },
+      "fields": {
+        "company": [
+          {
+            "key": "name",
+            "label": "Company",
+            "missing": "line omitted",
+            "source": "companies.name",
+            "transform": "verbatim"
+          },
+          {
+            "key": "role",
+            "label": "Role",
+            "missing": "line omitted",
+            "source": "company_roles.role via companies.external_id",
+            "transform": "verbatim"
+          },
+          {
+            "key": "business_type",
+            "label": "Business type",
+            "missing": "line omitted",
+            "source": "companies.business_type",
+            "transform": "underscores -> spaces"
+          },
+          {
+            "key": "portfolio_focus",
+            "label": "Portfolio focus",
+            "missing": "line omitted",
+            "source": "companies.portfolio_focus (fallback: industry_group)",
+            "transform": "verbatim; industry_group used only when portfolio_focus is absent"
+          },
+          {
+            "key": "portfolio",
+            "label": "Portfolio",
+            "missing": "line omitted",
+            "source": "products.reference_description heading of each company_products.source_product_code",
+            "transform": "headings in product-code order, case-insensitive de-duplication, '; ' separated"
+          }
+        ],
+        "listing": [
+          {
+            "key": "name",
+            "label": "Product",
+            "missing": "line omitted",
+            "source": "listings.title",
+            "transform": "templated prefix removed"
+          },
+          {
+            "key": "description",
+            "label": "Description",
+            "missing": "line omitted",
+            "source": "products.reference_description via listings.product_external_id",
+            "transform": "inherited verbatim from the canonical product"
+          },
+          {
+            "key": "physical_form",
+            "label": "Physical form",
+            "missing": "line omitted",
+            "source": "listings.physical_form",
+            "transform": "underscores -> spaces"
+          },
+          {
+            "key": "tags",
+            "label": "Tags",
+            "missing": "line omitted",
+            "source": "listings.tags",
+            "transform": "sorted, underscores -> spaces, comma separated"
+          }
+        ],
+        "product": [
+          {
+            "key": "name",
+            "label": "Product",
+            "missing": "line omitted",
+            "source": "products.commercial_specification.display_name",
+            "transform": "templated prefix 'Synthetic trade sample for' removed (textnorm.strip_boilerplate)"
+          },
+          {
+            "key": "description",
+            "label": "Description",
+            "missing": "line omitted",
+            "source": "products.reference_description",
+            "transform": "verbatim (whitespace collapsed); contains the HS-style heading as its prefix"
+          },
+          {
+            "key": "physical_form",
+            "label": "Physical form",
+            "missing": "line omitted",
+            "source": "products.commercial_specification.physical_form",
+            "transform": "underscores -> spaces"
+          },
+          {
+            "key": "tags",
+            "label": "Tags",
+            "missing": "line omitted (no listings => no tags)",
+            "source": "listings.tags aggregated over the product's listings (canonical join on product_external_id)",
+            "transform": "union, sorted alphabetically, underscores -> spaces, comma separated"
+          }
+        ]
+      },
+      "serialisation": "one 'Label: value' line per present field, joined by LF, fixed field order per grain, whitespace collapsed, no trailing newline",
+      "status": "experimental, additive; not a selected representation (selection is deferred to NB04)"
+    },
+    "frozen_legacy": {
+      "A": "name (templated prefix stripped)",
+      "B": "name + reference description (listing: inherited from product; company: portfolio descriptions joined with ' ; ')",
+      "C": "B + spec: physical form, unit word, tag words, templated saleable-unit sentence (company: role, business type, industry group, country, cleaned description)",
+      "C_lite": "C without the templated saleable-unit sentence"
+    }
+  },
+  "research_release_fingerprint": "sha256:5221fdd66b240ca29aa3352f77142f6fd51fcc9c860bfd812e336128484fbeb0"
+}
