@@ -50,6 +50,31 @@ def duplicate_kind(df: pd.DataFrame, text_col: str, parent_col: str | None) -> d
             "groups_across_distinct_entities": cross_parent, "records_across_distinct_entities": cross_parent_records}
 
 
+def exact_text_evidence(df: pd.DataFrame, text_col: str, parent_col: str | None) -> dict:
+    """Exact-equality evidence for "identical text" claims (SHA-256 of the UTF-8 text; NO similarity measure involved).
+
+    Reports, per representation: how many records have at least one other record with a byte-identical text (a "twin"),
+    whether every parent (e.g. product) has exactly one text across its children, and how many identical-text groups
+    span more than one parent. Hash equality is cross-checked against plain string equality.
+    """
+    import hashlib
+    texts = df[text_col]
+    hashes = texts.map(lambda t: hashlib.sha256(t.encode("utf-8")).hexdigest())
+    size = hashes.map(hashes.value_counts())
+    out = {"records": int(len(df)), "distinct_texts_by_hash": int(hashes.nunique()), "distinct_texts_by_string": int(texts.nunique()),
+           "hash_equals_string_equality": bool(hashes.nunique() == texts.nunique() and
+                                               pd.concat([hashes, texts], axis=1).drop_duplicates().shape[0] == hashes.nunique()),
+           "records_with_identical_text_twin": int((size > 1).sum()), "records_without_twin": int((size == 1).sum())}
+    if parent_col is not None:
+        per_parent = hashes.groupby(df[parent_col]).nunique()
+        parents_per_hash = df[parent_col].groupby(hashes).nunique()
+        out.update({"parents": int(per_parent.size), "parents_with_a_single_text": int((per_parent == 1).sum()),
+                    "parents_with_several_texts": int((per_parent > 1).sum()),
+                    "hashes_spanning_several_parents": int((parents_per_hash > 1).sum()),
+                    "records_in_cross_parent_hash_groups": int(hashes.map(parents_per_hash).gt(1).sum())})
+    return out
+
+
 def _similarity(texts: pd.Series) -> np.ndarray:
     vec = TfidfVectorizer(tokenizer=str.split, token_pattern=None, lowercase=False, sublinear_tf=True)
     X = vec.fit_transform(texts.map(lambda t: normalize_text(t, N1)))

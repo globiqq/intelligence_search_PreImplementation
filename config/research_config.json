@@ -1,6 +1,7 @@
 {
   "config_version": "1.0.0",
   "data_repo_relative_path": "../Data_Project_graduation",
+  "data_repo_fallback_relative_paths": ["../MarketPlace_searchEngine/Data_Project_graduation"],
   "data_root_env_var": "GLOBIQ_DATA_ROOT",
   "release_pointer": "data/synthetic/marketplace_release.json",
   "documented_release_id": "sm06b-c2416a5cf4dae52c21fa01a1645ac5be2e91647a31c7d3f3b1ce6a9b919f21bc",

@@ -1,6 +1,6 @@
 # Globiq — Search & Intelligent Retrieval research workspace
 
-Status: **Wave 1 only (Notebooks 01–03).** Notebooks 04–08 are not started. Offline research; no production search engine, no API.
+Status: **Wave 1 only (Notebooks 01–03); NB01 conditionally accepted for continued research (see below).** Notebooks 04–08 are not started. Offline research; no production search engine, no API.
 All qrels are **provisional (generated, not owner-approved)**; the held-out test split is **not scored** and is technically blocked until the owner records approval.
 
 This workspace is **separate** from the immutable data repository (`../Data_Project_graduation`), which is only ever *read*; notebooks hash every file of it before and after running and assert nothing changed. Nothing here is staged, committed or pushed.
@@ -18,6 +18,16 @@ search-research/
   reports/                         # WAVE01_REPORT.md, quality report, figures/
 ```
 
+## Locating the data repository
+Resolution order (`globiq_search.config.resolve_data_root`, first hit wins): (1) environment variable `GLOBIQ_DATA_ROOT`; (2) `data_repo_relative_path` in `config/research_config.json`; (3) each entry of the optional `data_repo_fallback_relative_paths`. Configured paths are relative to this workspace; no machine-specific path is stored. If `GLOBIQ_DATA_ROOT` is set but wrong, resolution fails with the list of tried paths (it never silently falls back). Checkouts elsewhere: `$env:GLOBIQ_DATA_ROOT = "<path to Data_Project_graduation>"`.
+
+## NB01 acceptance status (final)
+**Conditionally accepted for continued research on the independently verified dataset.** Consumer-side release verification passes (70/70 checks; normalised-content integrity 11/11), joins have 0 orphans / 0 row multiplication, the source repository is unchanged (SHA-256 before/after), projections regenerate byte-identically, and 128 tests pass.
+**Not claimed: official release validation.** The data repository's own validator FAILS on this checkout and is an **unresolved upstream issue** (CRLF working tree vs LF pins; mixed LF/CRLF pins; git-ignored upstream input `data/processed/analytics/trade_intelligence_release.json` absent). Other upstream limitations: `TÃ¼rkiye` mojibake (3 cells, repaired only inside the search projections, canonical data untouched), duplicated `Synthetic Synthetic`, 233 generic product names, `maximum_order_quantity` always null, no Germany/US/France markets, synthetic template-generated text. Details: `reports/WAVE01_REPORT.md`.
+
+## Line endings
+`.gitattributes` pins LF (`text eol=lf`) for `artifacts/{evaluation,projections,lexical,release}/**` only, because manifests hash these files byte-for-byte; a CRLF checkout (`core.autocrlf=true`) would break those hashes. Other files are not renormalized.
+
 ## Reproduce (PowerShell, from this folder)
 ```powershell
 python -m pip install -r requirements-research.txt          # pinned versions (Python 3.12+; executed on 3.14.6)
@@ -34,4 +44,4 @@ Notebooks must run in order (02 reads 01's artifacts, 03 reads 02's). Set `PYTHO
 `artifacts/evaluation/approval.template.json` is a template. After reviewing `review_sheet_queries.csv` / `review_sheet_qrels.csv`, copy it to `approval.json`, set `approved: true`, `approved_by`, and keep the `dataset_fingerprint`. Any later change to a query or judgment changes the fingerprint and voids the approval. Only then can `benchmark.score_held_out` run.
 
 ## Known environment note
-The data repository's own `python -m src.synthetic.marketplace_release validate` fails on this Windows checkout (CRLF working tree + git-ignored upstream inputs absent). `globiq_search.release.verify_release` performs the equivalent consumer-side checks (pointer, manifest, per-artifact SHA-256/size after CRLF→LF folding, JSON Schemas, counts). Details: Notebook 01 §1 and `reports/WAVE01_REPORT.md`.
+The data repository's own `python -m src.synthetic.marketplace_release validate` **fails** on this Windows checkout (CRLF working tree + git-ignored upstream inputs absent); this is an unresolved upstream issue and official validation is not claimed. `globiq_search.release.verify_release` performs the equivalent consumer-side checks (pointer, manifest, per-artifact SHA-256/size after CRLF→LF folding, JSON Schemas, counts). Details: Notebook 01 §1 and `reports/WAVE01_REPORT.md`.

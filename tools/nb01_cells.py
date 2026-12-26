@@ -243,7 +243,20 @@ display(SCAN)
 print(f"SCOPE: {len(SCAN)} canonical tables ({', '.join(SCAN.table)}), every string value incl. nested objects -> {int(SCAN.string_cells_inspected.sum())} cells inspected.")
 print("cells containing Arabic script in that scope:", int(SCAN.cells_with_arabic.sum()), "| non-Latin letters:", int(SCAN.cells_with_non_latin_letters.sum()))
 moji = [(t, c, v) for t in ("markets", "companies") for c in T[t].columns for v in T[t][c].dropna() if isinstance(v, str) and quality.MOJIBAKE.search(v)]
-print("cells with UTF-8-read-as-Latin-1 markers (source encoding defects):"); [print("  ", t, c, repr(v)[:90]) for t, c, v in moji]
+print("cells with UTF-8-read-as-Latin-1 markers (source encoding defects):"); [print("  ", t, c, ascii(v)[:90]) for t, c, v in moji]
+# Inspect each cell: which record, what the deterministic repair recovers, and whether it is reversible. Canonical data is NOT modified.
+MOJI_ROWS = []
+for t in ("markets", "companies"):
+    for row in T[t].itertuples(index=False):
+        for c in T[t].columns:
+            v = getattr(row, c)
+            if isinstance(v, str) and quality.MOJIBAKE.search(v):
+                fixed, ok = proj.repair_mojibake(v)
+                MOJI_ROWS.append({"table": t, "record": getattr(row, "code", None) if t == "markets" else row.display_code, "column": c, "raw": v, "repaired": fixed,
+                                  "recovered": ok, "reversible": ok and fixed.encode("utf-8").decode("latin-1") == v, "bytes": v.encode("latin-1").hex(" ") if ok else None})
+MOJI_DF = pd.DataFrame(MOJI_ROWS); display(MOJI_DF.drop(columns=["raw", "repaired"]).assign(raw=MOJI_DF.raw.map(ascii).str[:70], repaired=MOJI_DF.repaired.map(ascii).str[:70]))
+assert len(MOJI_DF) == len(moji) == 3 and MOJI_DF.recovered.all() and MOJI_DF.reversible.all(), "every mojibake cell must be recoverable and reversible, else document it instead"
+assert set(MOJI_DF.repaired.map(lambda x: "Türkiye" in x)) == {True}, "intended text is Türkiye in all three cells"
 has_ar = {r.table: int(r.cells_with_arabic) for r in SCAN.itertuples()}
 """)
 code(r"""
@@ -279,7 +292,10 @@ price **structured** rather than embed it in text. The helper `commercial.unit_p
 
 **H4 (scoped).** No Arabic script appears in any string cell of the eight canonical tables inspected above (counts in the scan table); every listing and company profile language tag is `en`.
 This does **not** extend to tables or fields outside that scope (for example a future release or free-text user input). Arabic *queries* cannot succeed by lexical matching against this corpus.
-Two **source encoding defects** are recorded (examples above): market name `TÃ¼rkiye` is mojibake for `Türkiye`, and the same defect appears in the company records listed.
+**Source encoding defects (3 cells).** The market name `TÃ¼rkiye` and the descriptions of two importer companies (CMP-000105, CMP-000106) are mojibake: UTF-8 bytes `C3 BC` read as Latin-1. The intended text `Türkiye` is recovered
+unambiguously (the only valid UTF-8 reading, round-trip identical, no marker left), so the **search projections** apply `projections.repair_mojibake` — deterministic and reversible, recorded in `projection_manifest.json["encoding_repairs"]`.
+**Canonical data and the source repository are never modified**; the defect is still reported upstream. Only the market name reaches a projection (company `market_name`, `spec`, `text_C`); the two company descriptions contribute nothing
+to any projection because their templated first sentence is removed by `strip_boilerplate` (and they are repaired before that step, for completeness). §14 shows which text changes: only `text_C` of those two companies (the spurious tokens `1` and `4rkiye`, which NFKC derives from the stray `¼`, are replaced by `rkiye`); `text_A`, `text_B`, `text_C_lite` and `text_D` are character-identical, so the frozen configurations (which use B or C_lite) cannot move.
 """)
 
 md(r"## 8. Product codes, identifiers and category structure")
@@ -350,13 +366,14 @@ For each grain we measure **coverage**, **duplicate structure** (distinguishing 
 code(r"""
 PRO = {"product": P, "listing": L[L.catalog_visible].reset_index(drop=True), "company": CO}      # listing grain = 888 catalog-visible listings
 PARENT = {"product": None, "listing": "product_id", "company": None}
-rows, DUPKIND = [], []
+rows, DUPKIND, EXACT = [], [], []
 for grain, df in PRO.items():
     for r in proj.ALL_REPRESENTATIONS:
         texts = df[f"text_{r}"]
         ds = quality.duplicate_stats(texts); nn = quality.nn_similarity(texts, df[PARENT[grain]] if PARENT[grain] else None); ts = quality.text_stats(texts)
         k = quality.duplicate_kind(df, f"text_{r}", PARENT[grain])
         DUPKIND.append({"grain": grain, "rep": r, **k})
+        ev = quality.exact_text_evidence(df, f"text_{r}", PARENT[grain]); EXACT.append({"grain": grain, "rep": r, **ev})
         row = {"grain": grain, "rep": r, "coverage_%": round(100 * (texts.str.len() > 0).mean(), 1), "distinct_texts": ds["unique_texts"],
                "distinct_ratio": round(ds["distinct_ratio"], 3), "duplicate_doc_%": ds["records_in_duplicate_groups_pct"], "vocab": ts["vocabulary"],
                "tokens_per_doc": ts["tokens_mean"], "type_token_ratio": round(ts["type_token_ratio"], 3), "mean_max_cosine_to_other": round(nn["nearest_neighbour"]["mean"], 3),
@@ -364,7 +381,8 @@ for grain, df in PRO.items():
                "duplicate_groups": ds["duplicate_groups"], "largest_duplicate_group": ds["largest_duplicate_group"], "singleton_texts": ds["singleton_texts"],
                "empty_texts": ds["empty_texts"], "nn_cos_mean": nn["nearest_neighbour"]["mean"], "nn_cos_median": nn["nearest_neighbour"]["median"],
                "nn_cos_p90": nn["nearest_neighbour"]["p90"], "nn_cos_p95": nn["nearest_neighbour"]["p95"], "nn_cos_min": nn["nearest_neighbour"]["min"],
-               "nn_identical_text_%": nn["nearest_neighbour"]["share_identical_text_neighbour_pct"],
+               "nn_cos_ge_0.9999_%": nn["nearest_neighbour"]["share_identical_text_neighbour_pct"],   # cosine diagnostic only (NOT proof of identical text)
+               "exact_twin_%": round(100 * ev["records_with_identical_text_twin"] / ev["records"], 1),                    # exact SHA-256 / string equality
                "nn_cos_mean_other_parent": nn.get("nearest_neighbour_other_parent", {}).get("mean"), "nn_cos_p95_other_parent": nn.get("nearest_neighbour_other_parent", {}).get("p95"),
                "chars_mean": ts["chars_mean"], "tokens_median": ts["tokens_median"], "hapax_share_of_vocab": ts["hapax_share_of_vocab"],
                "template_token_share_%": ts["template_token_share_of_text_pct"]}
@@ -374,7 +392,7 @@ DUPKIND = pd.DataFrame(DUPKIND)
 LEGACY_COLS = ["grain", "rep", "coverage_%", "distinct_texts", "distinct_ratio", "duplicate_doc_%", "vocab", "tokens_per_doc", "type_token_ratio", "mean_max_cosine_to_other"]
 print("Legacy comparison table (definitions unchanged):"); display(REPCMP[LEGACY_COLS])
 print("Added diagnostics - duplicates and nearest-neighbour distribution (TF-IDF cosine; diagnostic only):")
-display(REPCMP[["grain", "rep", "duplicate_groups", "largest_duplicate_group", "singleton_texts", "nn_cos_mean", "nn_cos_median", "nn_cos_p90", "nn_cos_p95", "nn_cos_min", "nn_identical_text_%"]])
+display(REPCMP[["grain", "rep", "duplicate_groups", "largest_duplicate_group", "singleton_texts", "nn_cos_mean", "nn_cos_median", "nn_cos_p90", "nn_cos_p95", "nn_cos_min", "nn_cos_ge_0.9999_%", "exact_twin_%"]])
 print("Length, vocabulary diversity and template content:"); display(REPCMP[["grain", "rep", "chars_mean", "tokens_median", "vocab", "type_token_ratio", "hapax_share_of_vocab", "template_token_share_%"]])
 """)
 md(r"""
@@ -384,6 +402,12 @@ Listings of one product legitimately inherit one text. The split below separates
 """)
 code(r"""
 display(DUPKIND.pivot(index="grain", columns="rep", values=["groups_same_parent_legitimate", "groups_across_distinct_entities"]))
+EXACT = pd.DataFrame(EXACT)
+LEX_EXACT = EXACT[EXACT.grain == "listing"].set_index("rep")
+print("Listing grain - EXACT evidence (SHA-256 of the text; plain string equality cross-checked; no cosine involved):")
+display(LEX_EXACT[["records", "distinct_texts_by_hash", "distinct_texts_by_string", "hash_equals_string_equality", "records_with_identical_text_twin", "records_without_twin",
+                   "parents", "parents_with_a_single_text", "parents_with_several_texts", "hashes_spanning_several_parents", "records_in_cross_parent_hash_groups"]])
+assert LEX_EXACT.hash_equals_string_equality.all() and (LEX_EXACT.parents_with_several_texts == 0).all() and (LEX_EXACT.records_without_twin == 0).all()
 lst = REPCMP[REPCMP.grain == "listing"].set_index("rep")
 display(lst[["nn_cos_mean", "nn_cos_mean_other_parent", "nn_cos_p95_other_parent"]].rename(columns={"nn_cos_mean": "NN incl. sibling listings", "nn_cos_mean_other_parent": "NN other product (mean)", "nn_cos_p95_other_parent": "NN other product (P95)"}))
 """)
@@ -548,9 +572,11 @@ for g in PRO:
                  f"; nearest-neighbour cosine ({'other product' if g == 'listing' else 'any other document'}) mean " + ", ".join(f"{r}={d.loc[(g, r), nn_col]:.3f}" for r in proj.ALL_REPRESENTATIONS) +
                  f"; template-token share % " + ", ".join(f"{r}={d.loc[(g, r), 'template_token_share_%']:.1f}" for r in proj.ALL_REPRESENTATIONS) + ".")
 display(Markdown("**Measured representation effects (from §9.2; lexical diagnostics only):**\n\n" + "\n".join(lines)))
-min_nn_listing = {r: d.loc[("listing", r), "nn_cos_min"] for r in proj.ALL_REPRESENTATIONS}
-display(Markdown("**Listing grain, exact-duplicate evidence:** minimum nearest-neighbour cosine per representation = " + ", ".join(f"{r}: {v:.3f}" for r, v in min_nn_listing.items()) +
-                 " (a minimum of 1.000 means *every* listing has an identical-text neighbour; a rounded mean alone would not prove that)."))
+ex = EXACT[EXACT.grain == "listing"].set_index("rep")
+display(Markdown("**Listing grain, exact-duplicate evidence (SHA-256 / string equality, not cosine):** " + "; ".join(
+    f"{r}: {int(ex.loc[r, 'distinct_texts_by_hash'])} distinct texts, {int(ex.loc[r, 'records_with_identical_text_twin'])}/{int(ex.loc[r, 'records'])} listings have a byte-identical twin, "
+    f"{int(ex.loc[r, 'parents_with_a_single_text'])}/{int(ex.loc[r, 'parents'])} products have one text across all their listings, {int(ex.loc[r, 'hashes_spanning_several_parents'])} texts span several products"
+    for r in proj.ALL_REPRESENTATIONS) + ". TF-IDF cosine is reported elsewhere only as a lexical diagnostic."))
 """)
 
 
@@ -604,9 +630,20 @@ for name, c in FROZEN["configs"].items():
 SMOKE = pd.DataFrame(smoke); display(SMOKE)
 add("frozen configurations round-trip to the stored NB03 run keys", bool(SMOKE.run_key.notna().all()))
 add("re-ranking development queries reproduces the stored NB03 top-10 exactly (all 6 frozen configs x 20 queries)", bool((SMOKE.queries == SMOKE.identical_top10).all()), f"{int(SMOKE.identical_top10.sum())}/{int(SMOKE.queries.sum())}")
+rawc = {r["entity_id"]: r["raw"] for r in manifest["encoding_repairs"]}
+def _raw_form(row, col): return row[col].replace(next(r["repaired"] for r in manifest["encoding_repairs"] if r["entity_id"] == row["entity_id"]), rawc[row["entity_id"]])
+cmp_rows = PROJ["company"][PROJ["company"].entity_id.isin(rawc)]
+add("encoding repair touches only the documented company rows (2) and their market_name/spec/text_C fields", len(manifest["encoding_repairs"]) == 2 and len(cmp_rows) == 2 and
+    all(not quality.MOJIBAKE.search(str(cmp_rows[c].iloc[0])) for c in ("market_name", "spec", "text_C")))
+add("text_A/B/C_lite/D are character-identical to their unrepaired form (the repair cannot reach them)", all(_raw_form(row, f"text_{r}") == row[f"text_{r}"] for _, row in cmp_rows.iterrows() for r in ("A", "B", "C_lite", "D")))
+# text_C is the ONE changed text: NFKC turns the stray '¼' of the mojibake into '1⁄4', so the raw form tokenizes to the spurious tokens '1' and '4rkiye'; the repaired form gives 'rkiye'.
+tok_delta = {n.name: sorted({t for _, row in cmp_rows.iterrows() for t in set(textnorm.tokenize(_raw_form(row, "text_C"), n)) ^ set(textnorm.tokenize(row["text_C"], n))}) for n in textnorm.NORMALIZATIONS.values()}
+print("token difference raw vs repaired text_C (2 companies), per normalization:", tok_delta)
+add("repair replaces exactly the spurious tokens '1' and '4rkiye' by 'rkiye' in text_C of the 2 companies, under every normalization (N0-N3)", all(v == ["1", "4rkiye", "rkiye"] for v in tok_delta.values()))
+add("frozen A/B/C_lite configurations cannot change: none of the six frozen configs uses text_C (they use B or C_lite)", all(c["representation"] in ("B", "C_lite") for c in FROZEN["configs"].values()))
 COMPAT = pd.DataFrame(compat); display(COMPAT.assign(passed=COMPAT.passed.map({True: "PASS", False: "FAIL"})))
 STALE = [] if COMPAT.passed.all() else COMPAT[~COMPAT.passed].check.tolist()
-print("stale / affected downstream results:", STALE or "none - Representation D and the extra projection columns are additive; no NB02/NB03 input changed.")
+print("stale / affected downstream results:", STALE or "none - Representation D and the extra projection columns are additive; the encoding repair alters only text_C of two companies (spurious tokens 1 / 4rkiye replaced by rkiye); no frozen configuration uses text_C; no NB02/NB03 input changed.")
 """)
 
 
@@ -632,9 +669,10 @@ quality_report = {
   "inactive_with_positive_stock": int(((~L.catalog_visible) & (L.has_positive_stock == True)).sum()),
   "languages": {"listing": T["listings"]["language"].value_counts().to_dict(), "arabic_cells_by_table": has_ar, "scope": SCAN[["table", "string_cells_inspected"]].to_dict("records")},
   "nulls": PROF[PROF.nulls > 0][["table", "field", "nulls"]].to_dict("records"),
-  "source_defects": {"cells_with_mojibake": [[t, c, v] for t, c, v in moji], "basis_quantity_string_forms": L["price_basis_quantity"].value_counts().to_dict(),
+  "source_defects": {"cells_with_mojibake": [[t, c, v] for t, c, v in moji], "mojibake_repair": json.loads(MOJI_DF.to_json(orient="records", force_ascii=False)),
+                     "mojibake_repair_scope": "search projections only; canonical data unchanged", "encoding_repairs_in_projections": manifest["encoding_repairs"], "basis_quantity_string_forms": L["price_basis_quantity"].value_counts().to_dict(),
                      "generic_product_names": int(gen), "maximum_order_quantity_null": int(L.maximum_order_quantity.isna().sum())},
-  "representation_quality": json.loads(REPCMP.to_json(orient="records")), "duplicate_kind": json.loads(DUPKIND.to_json(orient="records")),
+  "representation_quality": json.loads(REPCMP.to_json(orient="records")), "exact_text_evidence": json.loads(EXACT.to_json(orient="records")), "duplicate_kind": json.loads(DUPKIND.to_json(orient="records")),
   "field_coverage": json.loads(COVERAGE.to_json(orient="records")), "template_tokens": TEMPLATE_TOKENS,
   "reproducibility": {"files": json.loads(REPRO.to_json(orient="index")), "identical": True, "compared": "separate processes, PYTHONHASHSEED 11 vs 22, SHA-256"},
   "downstream_compatibility": {"checks": json.loads(COMPAT.to_json(orient="records")), "stale": STALE, "smoke_retrieval": json.loads(SMOKE.to_json(orient="records"))},
@@ -649,14 +687,14 @@ md(r"""
 ### Findings (each tied to the numbers above)
 1. **Release integrity (H1 ✔).** The consumer-side layer passes all of its checks: documented release ID and pointer hash, every artifact's SHA-256 and size after CRLF→LF folding, all ten JSON Schemas, expected counts, primary-key uniqueness, 21 foreign-key references and many-to-one cardinality. The join audit has zero orphans and zero row multiplication, and the semantic agreement checks have zero violations. The raw-byte layer fails for every artifact (`core.autocrlf=true`), the official validator fails (finding 2); content integrity is unaffected.
 2. **The official validator FAILED and the failure is unresolved.** Three independent causes were isolated (§1.1): CRLF working-tree bytes against LF-pinned planning hashes; a source repository whose pins mix LF and CRLF (15 tracked files are committed with CRLF, so a pure-LF checkout fails at the schema pin); and git-ignored upstream inputs (`data/processed/...`) that this clone lacks. Nothing in the data repository was modified to force a pass.
-3. **Listing text cannot separate listings of the same product (H2 ✔).** The 888 catalog-visible listings carry only **279 distinct texts** under B, C, C_lite and D (distinct ratio 0.314) and 208 under A (0.234). The minimum nearest-neighbour cosine is 1.000 for every representation, i.e. *every* listing has an identical-text neighbour (stated from the minimum, not from a rounded mean). Under B–D all 279 duplicate groups are sibling listings of one product (legitimate inheritance). Under A, 48 groups (380 listings) share a title across *different* products, which is a genuine loss of information. Ordering inside a product must therefore come from structured fields, never from text.
+3. **Listing text cannot separate listings of the same product (H2 ✔).** The 888 catalog-visible listings carry only **279 distinct texts** under B, C, C_lite and D (distinct ratio 0.314) and 208 under A (0.234). **Exact string / SHA-256 equality** (not cosine) shows that every one of the 888 listings has at least one byte-identical twin under every representation, and that all listings of one product carry exactly one text (279/279 products). Under B–D each text belongs to exactly one product, so all 279 duplicate groups are sibling listings (legitimate inheritance). Under A, 48 identical-title groups span *different* products (see the exact table above for the listing count), which is a genuine loss of information. Ordering inside a product must therefore come from structured fields, never from text.
 4. **Product grain: the reference description is the load-bearing text; specification text adds repetition (H3 partly refuted).** With A, 48 duplicate groups (largest 5) contain 119 of 279 products (42.7%) that cannot be told apart by name; B, C, C_lite and D make all 279 texts unique. Mean nearest-neighbour cosine is lowest for B (0.486), then D (0.520), C_lite (0.521), C (0.565), A (0.612). The 95th percentile is about 0.96 for B–D, so a minority of products still have a near-twin (sibling HS headings). C raises the share of template-like tokens to 53.0% (B: 22.9%).
 5. **Representation D (H6 ✔, scoped).** D contains no identifier, market, price, stock, MOQ, unit or status content (automated tests, §9.2 exclusion list). On the TF-IDF diagnostic it is less repetitive than C at every grain (product 0.520 vs 0.565; listing, neighbour from another product, 0.514 vs 0.558; company 0.742 vs 0.865), about equal to C_lite at product and listing grain, and **not** better than B at product or listing grain (0.486 and 0.482). At company grain D is shorter (median 28 tokens vs 51 for B; vocabulary 898 vs 1,636) because it carries portfolio *headings*, not full descriptions. Caveat: D's own labels (`Product`, `Description`, …) are tokens in almost every document, so its template-token share (product 48.4%, company 60.7%) overstates boilerplate. **Whether D helps an embedding model is not tested here** and is deferred to Notebook 04.
 6. **Company text.** The company name alone (A) is distinctive (nearest-neighbour 0.271) but carries no product meaning; all descriptive content arrives through the portfolio join. Company descriptions themselves are templated boilerplate (country and role only).
 7. **Arabic (H4 ✔, scoped).** Zero cells with Arabic script in any string cell of the eight inspected canonical tables (counts in the §7 scan table); every language tag is `en`. This statement does not extend beyond those tables and fields. Lexical search cannot serve Arabic queries on this corpus.
 8. **Visibility, activity and eligibility are distinct (H5 ✔).** 888 listings are catalog-visible, 792 are commercially active (status active **and** positive stock, compared with `Decimal`), and 22 inactive listings still hold positive stock. No listing has a missing stock value (a missing value would be kept as unknown, never as zero).
 9. **Structured fields stay structured and exact.** Prices, stock and MOQ are decimal strings parsed with `Decimal`; basis quantity appears in three string forms (`1`, `1.000`, `1.000000`); `maximum_order_quantity` is null for all 932 listings; product codes are strings and 6-digit codes with leading zeros would be corrupted by integer parsing; per-unit prices are returned only when basis unit equals listing unit.
-10. **Coverage and source defects.** No product, listing or company is missing a description, specification word, tag or name, and no representation is empty. Listing "descriptions" are only 23 distinct templated sentences. 233 of 279 product names are generic templates. Mojibake (`TÃ¼rkiye`) appears in one market name and in the descriptions of two importer companies (CMP-000105, CMP-000106); a duplicated word (`Synthetic Synthetic`) appears in one product name and three listing titles. These are source defects to report upstream, not corrected here.
+10. **Coverage and source defects.** No product, listing or company is missing a description, specification word, tag or name, and no representation is empty. Listing "descriptions" are only 23 distinct templated sentences. 233 of 279 product names are generic templates. Mojibake (`TÃ¼rkiye`) appears in one market name and in the descriptions of two importer companies (CMP-000105, CMP-000106). The intended text `Türkiye` is recovered deterministically and reversibly **in the search projections only** (manifest `encoding_repairs`; affects company `market_name`, `spec` and `text_C` for those two companies; the only token effect is that spurious `1` and `4rkiye` become `rkiye` in `text_C`; A, B, C_lite and D are character-identical). The canonical records stay untouched and the defect is still reported upstream. A duplicated word (`Synthetic Synthetic`) appears in one product name and three listing titles; it is a source defect, not corrected here.
 
 ### Candidate representations for the next phase (not a selection)
 * **Product:** B (name + reference description) as the primary candidate; D and C_lite as the competing structured/specification variants; A as a lower bound; C mainly as a boilerplate control. Product codes via a separate exact-match path.

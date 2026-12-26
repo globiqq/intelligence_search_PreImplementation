@@ -19,7 +19,7 @@
     "committed_bytes_export": {
       "files_refolded_to_lf": 169,
       "returncode": 1,
-      "stderr_tail": "{\"code\": \"SM06_EXECUTION_ERROR\", \"detail\": \"[Errno 2] No such file or directory: 'C:\\\\\\\\Users\\\\\\\\NV_User\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Temp\\\\\\\\globiq_index_export_uj324zsn\\\\\\\\data\\\\\\\\processed\\\\\\\\analytics\\\\\\\\trade_intelligence_release.json'\"}",
+      "stderr_tail": "{\"code\": \"SM06_EXECUTION_ERROR\", \"detail\": \"[Errno 2] No such file or directory: 'C:\\\\\\\\Users\\\\\\\\NV_User\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Temp\\\\\\\\globiq_index_export_2i6kolby\\\\\\\\data\\\\\\\\processed\\\\\\\\analytics\\\\\\\\trade_intelligence_release.json'\"}",
       "stdout_tail": ""
     },
     "files_committed_with_crlf": [

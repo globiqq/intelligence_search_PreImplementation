@@ -1,0 +1,7 @@
+# Scoped line-ending rules. Only hash-sensitive research artifacts are pinned to LF; unrelated files are NOT renormalized.
+# Rationale: manifests and fingerprints hash these files byte-for-byte (SHA-256), so a CRLF checkout (core.autocrlf=true)
+# would invalidate them. 'text eol=lf' keeps the working tree LF as well as the repository.
+artifacts/evaluation/**  text eol=lf
+artifacts/projections/** text eol=lf
+artifacts/lexical/**     text eol=lf
+artifacts/release/**     text eol=lf

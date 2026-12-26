@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -193,6 +194,29 @@ def representation_provenance() -> dict:
             "fields": D_SPEC, "excluded": D_EXCLUDED}}
 
 
+# ----------------------------------------------------------------------------- encoding repair (projection layer only)
+_MOJIBAKE = re.compile("Ã|Â|â€")
+
+
+def repair_mojibake(value):
+    """Deterministic, reversible repair of UTF-8 text that was decoded as Latin-1 (``TÃ¼rkiye`` -> ``Türkiye``).
+
+    Applied ONLY while building search projections; canonical records are never modified. Returns ``(text, repaired)``.
+    The repair is accepted only if (a) the text re-encodes to Latin-1 bytes that are valid UTF-8, (b) the result no longer
+    contains a mojibake marker and (c) re-encoding the result to UTF-8 and reading it as Latin-1 reproduces the input
+    exactly (reversibility). Anything else is returned unchanged and is left to be documented, never guessed.
+    """
+    if not isinstance(value, str) or not _MOJIBAKE.search(value):
+        return value, False
+    try:
+        fixed = value.encode("latin-1").decode("utf-8")
+    except UnicodeError:
+        return value, False
+    if _MOJIBAKE.search(fixed) or fixed.encode("utf-8").decode("latin-1") != value:
+        return value, False
+    return fixed, True
+
+
 def _words(value: str) -> str:
     return value.replace("_", " ").strip()
 
@@ -330,14 +354,20 @@ def build_company_projection(tables: dict[str, pd.DataFrame], release_id: str) -
     portfolio = cp.groupby("company_external_id")["source_product_code"].apply(lambda s: sorted(set(s)))
     listings = tables["listings"]
     n_listings = listings[listings["status"].isin(CATALOG_VISIBLE_STATUSES)].groupby("supplier_external_id").size()
-    rows, d_values = [], []
+    rows, d_values, repairs = [], [], []
     for c in companies.itertuples(index=False):
         codes = portfolio.get(c.external_id, [])
         headings = [heading_of(products.loc[code, "reference_description"]) for code in codes]
         descriptions = [products.loc[code, "reference_description"] for code in codes]
         role = roles.loc[c.external_id, "role"]
-        country = markets.loc[c.market_code, "name"]
-        cleaned = strip_boilerplate(c.description)
+        country_raw = markets.loc[c.market_code, "name"]
+        country, fixed_country = repair_mojibake(country_raw)
+        if fixed_country:
+            repairs.append({"grain": "company", "entity_code": c.display_code, "entity_id": c.external_id,
+                            "source": "markets.name", "projection_fields": ["market_name", "spec", "text_C"],
+                            "raw": country_raw, "repaired": country, "rule": "latin-1 -> utf-8 round-trip (reversible)"})
+        description, _ = repair_mojibake(c.description)   # its mojibake sits in the templated sentence removed below
+        cleaned = strip_boilerplate(description)
         lite = " ".join([role, _words(c.business_type)])
         rows.append({
             "entity_id": c.external_id, "entity_code": c.display_code, "grain": "company",
@@ -359,7 +389,9 @@ def build_company_projection(tables: dict[str, pd.DataFrame], release_id: str) -
         focus = getattr(c, "portfolio_focus", None) or _words(getattr(c, "industry_group", "") or "")
         d_values.append({"name": c.name, "role": role, "business_type": _words(c.business_type), "portfolio_focus": focus,
                          "portfolio": "; ".join(ordered)})
-    return _finish(pd.DataFrame(rows), "company", d_values)
+    out = _finish(pd.DataFrame(rows), "company", d_values)
+    out.attrs["encoding_repairs"] = repairs
+    return out
 
 
 def build_all_projections(tables: dict[str, pd.DataFrame], release_id: str) -> dict[str, pd.DataFrame]:
@@ -431,7 +463,8 @@ def write_projections(projections: dict[str, pd.DataFrame], outdir: Path, releas
     canonical-ID row order), so independent runs are byte-identical."""
     outdir = Path(outdir)
     manifest = {"release_id": release_id, "research_release_fingerprint": research_release_fingerprint, "projections": {},
-                "representations": representation_provenance()}
+                "representations": representation_provenance(),
+                "encoding_repairs": [r for g in ("product", "listing", "company") for r in projections[g].attrs.get("encoding_repairs", [])]}
     for grain in ("product", "listing", "company"):
         df = projections[grain]
         rows = json.loads(df.to_json(orient="records", force_ascii=False))

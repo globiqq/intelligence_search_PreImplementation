@@ -152,7 +152,15 @@ def _legacy_digest(df):
 
 
 def test_legacy_representations_and_commercial_fields_reproduce_wave1_outputs(projections):
-    assert {g: _legacy_digest(df) for g, df in projections.items()} == FROZEN_LEGACY_DIGEST
+    """Frozen A/B/C/C_lite outputs reproduce exactly. The ONLY sanctioned difference is the documented, reversible encoding repair
+    of the two company rows (text_C): undoing it with the recorded raw value must give back the Wave-1 digest bit for bit."""
+    company = projections["company"].copy()
+    for rec in company.attrs["encoding_repairs"]:
+        mask = company["entity_id"] == rec["entity_id"]
+        company.loc[mask, "text_C"] = company.loc[mask, "text_C"].str.replace(rec["repaired"], rec["raw"], regex=False)
+    digests = {g: _legacy_digest(df) for g, df in {**projections, "company": company}.items()}
+    assert digests == FROZEN_LEGACY_DIGEST
+    assert _legacy_digest(projections["company"]) != FROZEN_LEGACY_DIGEST["company"]          # the repair is real, not a no-op
 
 
 def test_representation_d_exists_for_every_grain_with_fixed_field_order(projections):

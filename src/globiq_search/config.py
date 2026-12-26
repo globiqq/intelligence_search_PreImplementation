@@ -18,16 +18,29 @@ def load_config(path: Path | None = None) -> dict:
 
 
 def resolve_data_root(config: dict | None = None) -> Path:
-    """Return the data repository root. Environment variable beats the configured relative path."""
+    """Return the data repository root (read-only). Resolution order, first hit wins:
+
+    1. the environment variable named by ``data_root_env_var`` (``GLOBIQ_DATA_ROOT``) - absolute or relative to the CWD;
+    2. ``data_repo_relative_path`` from the configuration, relative to the workspace root;
+    3. each entry of ``data_repo_fallback_relative_paths`` (optional), also relative to the workspace root.
+    No machine-specific absolute path is stored in the repository. If the variable is set but wrong, that is an error
+    (it is never silently ignored in favour of a fallback).
+    """
     config = config or load_config()
+    pointer = config["release_pointer"]
     override = os.environ.get(config["data_root_env_var"])
-    root = Path(override) if override else (WORKSPACE_ROOT / config["data_repo_relative_path"])
-    root = root.resolve()
-    if not (root / config["release_pointer"]).is_file():
-        raise FileNotFoundError(
-            f"Release pointer not found under {root}. Set {config['data_root_env_var']} to the "
-            "Data_Project_graduation checkout.")
-    return root
+    if override:
+        candidates = [Path(override)]
+    else:
+        rel = [config["data_repo_relative_path"], *config.get("data_repo_fallback_relative_paths", [])]
+        candidates = [WORKSPACE_ROOT / r for r in rel]
+    for candidate in candidates:
+        if (candidate.resolve() / pointer).is_file():
+            return candidate.resolve()
+    tried = "; ".join(str(c.resolve()) for c in candidates)
+    raise FileNotFoundError(
+        f"Release pointer '{pointer}' not found. Tried: {tried}. Set {config['data_root_env_var']} to the "
+        "Data_Project_graduation checkout (see README, 'Locating the data repository').")
 
 
 def artifact_dir(*parts: str) -> Path:
