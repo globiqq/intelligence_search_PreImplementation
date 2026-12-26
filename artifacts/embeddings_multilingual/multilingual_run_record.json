@@ -1,0 +1,108 @@
+{
+  "batch_size": 32,
+  "bootstrap_min_families": 8,
+  "bootstrap_min_queries": 10,
+  "bootstrap_replicates": 4000,
+  "bootstrap_seed": 20260101,
+  "catalog_entities": {
+    "company": 500,
+    "listing": 888,
+    "product": 279
+  },
+  "cpu_threads": 4,
+  "dataset_fingerprint": "sha256:4ddc77f3cb18f4bda45598a0341776cbae7e61c121ed6a044e5579bbc44306f3",
+  "depth_exported": 10,
+  "depth_for_metrics": 100,
+  "device": "cpu",
+  "english_baseline_max_metric_delta": 2.220446049250313e-16,
+  "frozen_lexical_sha256": "18bb9e2ed26b735faf366d7707d3bd4d73d9a2ce499ca5bd31994c735dadcb91",
+  "held_out_accessed": false,
+  "input_sha256": {
+    "qrels_dev.jsonl": "3dd258f89b4dac1a55f17d650c308263d4d9fff3ec80b64a49e90b5c2066393e",
+    "queries_dev.jsonl": "87784bb159af7151f6f731e6971edb96d353dad6ec1db4f36312b28e6f3dc6c1"
+  },
+  "judgments": 822,
+  "model_specs": {
+    "e5": {
+      "dimension": 384,
+      "document_prefix": "passage: ",
+      "license": "mit",
+      "license_source": "https://huggingface.co/intfloat/e5-small-v2/blob/ffb93f3bd4047442299a41ebb6fa998a38507c52/README.md",
+      "max_seq_length": 512,
+      "normalized": true,
+      "pooling": "mean",
+      "query_prefix": "query: ",
+      "repository": "intfloat/e5-small-v2",
+      "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+      "weight_file_bytes": 133466304,
+      "weights_sha256": "45bfa60070649aae2244fbc9d508537779b93b6f353c17b0f95ceccb1c5116c1"
+    },
+    "minilm": {
+      "dimension": 384,
+      "document_prefix": "",
+      "license": "apache-2.0",
+      "license_source": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md",
+      "max_seq_length": 256,
+      "normalized": true,
+      "pooling": "mean",
+      "query_prefix": "",
+      "repository": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "weight_file_bytes": 90868376,
+      "weights_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+    },
+    "multilingual-e5-base": {
+      "dimension": 768,
+      "document_prefix": "passage: ",
+      "license": "mit",
+      "license_source": "https://huggingface.co/intfloat/multilingual-e5-base/blob/d128750597153bb5987e10b1c3493a34e5a4502a/README.md",
+      "max_seq_length": 512,
+      "normalized": true,
+      "pooling": "mean",
+      "query_prefix": "query: ",
+      "repository": "intfloat/multilingual-e5-base",
+      "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+      "weight_file_bytes": 1112201288,
+      "weights_sha256": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7"
+    },
+    "multilingual-e5-small": {
+      "dimension": 384,
+      "document_prefix": "passage: ",
+      "license": "mit",
+      "license_source": "https://huggingface.co/intfloat/multilingual-e5-small/blob/614241f622f53c4eeff9890bdc4f31cfecc418b3/README.md",
+      "max_seq_length": 512,
+      "normalized": true,
+      "pooling": "mean",
+      "query_prefix": "query: ",
+      "repository": "intfloat/multilingual-e5-small",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "weight_file_bytes": 470641600,
+      "weights_sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477"
+    }
+  },
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "psutil": "7.2.2",
+    "sentence-transformers": "6.0.1",
+    "torch": "2.12.1",
+    "transformers": "5.5.0"
+  },
+  "projection_sha256": {
+    "company": "627e80cdf98b81bc6fac4002c1e46e26058b717cb5027df999d4ecbb760f4a16",
+    "listing": "449097d655611ad04677f9adc7d1e1895faa9539e1736e33efc9c8a27808c20d",
+    "product": "774c3d27ea282b7ea7654462a694630021049f3f0b7875d9949442322383e261"
+  },
+  "query_counts": {
+    "ar": 15,
+    "en": 100,
+    "mixed": 0
+  },
+  "release_fingerprint": "sha256:5221fdd66b240ca29aa3352f77142f6fd51fcc9c860bfd812e336128484fbeb0",
+  "representations": [
+    "B",
+    "C_lite",
+    "D"
+  ],
+  "split": "dev"
+}

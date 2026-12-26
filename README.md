@@ -1,9 +1,8 @@
 # Globiq — Search & Intelligent Retrieval research workspace
 
-Status: **Wave 1 only (Notebooks 01–03); NB01 conditionally accepted; NB02 hardened to dataset v2 (English-first) and awaiting owner review; NB03 was re-run on the owner-approved v2 dataset (development split only, English only); the Wave-1 NB03 figures are superseded and kept only as `artifacts/lexical/baseline_v1_provisional/`.** Notebooks 04–08 are not started. Offline research; no production search engine, no API.
-All qrels are **provisional (generated, not owner-approved)**; the held-out test split is **not scored** and is technically blocked until the owner records approval.
+Status: **NB01-NB04 are available.** NB01 is conditionally accepted, NB02 has an approved v2 fingerprint, NB03 freezes English lexical baselines, and NB04 contains English and multilingual development results. NB05-NB08 are unstarted. See [the handoff](HANDOFF_CONTEXT.md) to continue.
 
-This workspace is **separate** from the immutable data repository (`../Data_Project_graduation`), which is only ever *read*; notebooks hash every file of it before and after running and assert nothing changed. Nothing here is staged, committed or pushed.
+Generated judgments are approved for the recorded dataset fingerprint. Held-out scoring is a separate owner decision. The canonical data repository is separate and read-only.
 
 ## Layout
 ```text
@@ -13,8 +12,8 @@ search-research/
   src/globiq_search/               # reusable, tested helpers (release check, projections, text normalization, lexical rankers, metrics, evaluation set, benchmark)
   tests/                           # automated tests (pytest)
   tools/                           # notebook sources (nbNN_cells.py) + build_notebooks.py
-  notebooks/                       # 01, 02, 03 (.ipynb, executed, outputs saved)
-  artifacts/{release,projections,evaluation,lexical}/   # versioned outputs, fingerprints, metrics
+  notebooks/                       # 01-04 (.ipynb, executed, outputs saved)
+  artifacts/                        # release, projections, evaluation, lexical and embedding outputs
   reports/                         # WAVE01_REPORT.md, quality report, figures/
 ```
 
@@ -41,10 +40,14 @@ python tools/build_notebooks.py 03 --run                    # ~8 min (312-config
 Notebooks must run in order (02 reads 01's artifacts, 03 reads 02's). Set `PYTHONDONTWRITEBYTECODE=1` to avoid `__pycache__` folders.
 
 ## Evaluation dataset v2 (NB02)
-`artifacts/evaluation/` holds dataset `2.0.0-draft` (English-first; Arabic/mixed queries preserved but `eval_scope = deferred_non_english`); the frozen Wave-1 dataset is in `artifacts/evaluation/baseline_v1/`. Independent rebuild: `python -m globiq_search.evalset --out <dir>` (SHA-256-identical to the shipped files). Q011 / Q137 are `held_out_excluded` (never tune or score on them); metrics are English-only by default and `benchmark.effective_grade` offers `commercial` and `semantic` grade modes. Owner summary: `reports/NB02_OWNER_REVIEW.md`; fingerprint awaiting your explicit approval. Owner review inputs: `review_sheet_queries.csv`, `review_sheet_qrels.csv`, `ground_truth_audit_239.csv`, `owner_corrections.template.csv`; compatibility with NB03: `nb03_compatibility.json` (STALE).
+`artifacts/evaluation/` holds dataset `2.0.0-draft` (English-first; Arabic/mixed queries preserved but `eval_scope = deferred_non_english`); the frozen Wave-1 dataset is in `artifacts/evaluation/baseline_v1/`. Independent rebuild: `python -m globiq_search.evalset --out <dir>` (SHA-256-identical to the shipped files). Q011 / Q137 are `held_out_excluded` (never tune or score on them); metrics are English-only by default and `benchmark.effective_grade` offers `commercial` and `semantic` grade modes. Owner summary: `reports/NB02_OWNER_REVIEW.md`; approval for the recorded fingerprint is in `artifacts/evaluation/approval.json`. Owner review inputs: `review_sheet_queries.csv`, `review_sheet_qrels.csv`, `ground_truth_audit_239.csv`, `owner_corrections.template.csv`; compatibility with NB03: `nb03_compatibility.json` (STALE).
 
 ## Owner approval gate
-`artifacts/evaluation/approval.template.json` is a template. After reviewing `review_sheet_queries.csv` / `review_sheet_qrels.csv`, copy it to `approval.json`, set `approved: true`, `approved_by`, and keep the `dataset_fingerprint`. Any later change to a query or judgment changes the fingerprint and voids the approval. Only then can `benchmark.score_held_out` run.
+`artifacts/evaluation/approval.template.json` is a template. After reviewing `review_sheet_queries.csv` / `review_sheet_qrels.csv`, copy it to `approval.json`, set `approved: true`, `approved_by`, and keep the `dataset_fingerprint`. Any later change to a query or judgment changes the fingerprint and voids the approval. Held-out scoring also requires a separate explicit owner decision and must use frozen configurations.
+
+## NB04 results
+
+Read the [English report](reports/NB04_EMBEDDING_BENCHMARK_REPORT.md) and [multilingual report](reports/NB04_MULTILINGUAL_REPORT.md). To rerun the multilingual section in a fresh kernel, install PyTorch, Sentence Transformers and psutil in the research environment and run `python tools/build_notebooks.py 04 --extension-only`. The run record lists the pinned model revisions, licenses and package versions.
 
 ## Known environment note
 The data repository's own `python -m src.synthetic.marketplace_release validate` **fails** on this Windows checkout (CRLF working tree + git-ignored upstream inputs absent); this is an unresolved upstream issue and official validation is not claimed. `globiq_search.release.verify_release` performs the equivalent consumer-side checks (pointer, manifest, per-artifact SHA-256/size after CRLF→LF folding, JSON Schemas, counts). Details: Notebook 01 §1 and `reports/WAVE01_REPORT.md`.

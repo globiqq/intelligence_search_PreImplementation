@@ -1,0 +1,53 @@
+{
+  "batch_size": 32,
+  "bootstrap_replicates": 4000,
+  "cpu_threads": 4,
+  "dataset_fingerprint": "sha256:4ddc77f3cb18f4bda45598a0341776cbae7e61c121ed6a044e5579bbc44306f3",
+  "device": "cpu",
+  "eligible_queries": 81,
+  "frozen_lexical_sha256": "18bb9e2ed26b735faf366d7707d3bd4d73d9a2ce499ca5bd31994c735dadcb91",
+  "held_out_scored": false,
+  "language": "en",
+  "models": {
+    "e5": {
+      "dimensions": 384,
+      "document_prefix": "passage: ",
+      "elapsed_seconds": 62.14829290000489,
+      "id": "intfloat/e5-small-v2",
+      "max_seq_length": 512,
+      "query_prefix": "query: ",
+      "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52"
+    },
+    "minilm": {
+      "dimensions": 384,
+      "document_prefix": "",
+      "elapsed_seconds": 31.494219599990174,
+      "id": "sentence-transformers/all-MiniLM-L6-v2",
+      "max_seq_length": 256,
+      "query_prefix": "",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+    }
+  },
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "sentence-transformers": "6.0.1",
+    "torch": "2.12.1",
+    "transformers": "5.5.0"
+  },
+  "projection_sha256": {
+    "company": "627e80cdf98b81bc6fac4002c1e46e26058b717cb5027df999d4ecbb760f4a16",
+    "listing": "449097d655611ad04677f9adc7d1e1895faa9539e1736e33efc9c8a27808c20d",
+    "product": "774c3d27ea282b7ea7654462a694630021049f3f0b7875d9949442322383e261"
+  },
+  "queries": 100,
+  "release_fingerprint": "sha256:5221fdd66b240ca29aa3352f77142f6fd51fcc9c860bfd812e336128484fbeb0",
+  "representations": [
+    "B",
+    "C_lite",
+    "D"
+  ],
+  "seed": 20260101,
+  "split": "dev",
+  "top_k": 100
+}
