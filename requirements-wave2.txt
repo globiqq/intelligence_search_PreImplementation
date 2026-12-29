@@ -1,0 +1,3 @@
+# Python 3.14.6. Offline ranking replay and commercial development experiments.
+-r requirements-research.txt
+psutil==7.2.2

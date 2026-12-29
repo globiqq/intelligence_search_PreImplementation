@@ -1,0 +1,9 @@
+{
+  "reference": "multilingual-e5-small/C_lite",
+  "k": 60,
+  "depth": 10,
+  "threshold": 0,
+  "margin": 0,
+  "status": "diagnostic only, no selection",
+  "exact_priority": true
+}

@@ -1,0 +1,1098 @@
+[
+  {
+    "query_id": "Q003",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q004",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q006",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q007",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q008",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q009",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q012",
+    "language": "en",
+    "target_grain": "company",
+    "intent": "code_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q013",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "no_match"
+  },
+  {
+    "query_id": "Q014",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "code_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "no_match"
+  },
+  {
+    "query_id": "Q016",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q017",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q018",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q019",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q020",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q023",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q024",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q026",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "name_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q027",
+    "language": "en",
+    "target_grain": "company",
+    "intent": "name_lookup",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q028",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q029",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q031",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q032",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q034",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q035",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q037",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q038",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q039",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q041",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q042",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q043",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q044",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q047",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q048",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q049",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q050",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q051",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q053",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q055",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q056",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q057",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q058",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q059",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q062",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q063",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q064",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q066",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q067",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q068",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q069",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q070",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q072",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q073",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q077",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q078",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q079",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q081",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q082",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q083",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q084",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q105",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {
+      "market_code": 12
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q106",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {
+      "lt_unit_price_usd": "4.0",
+      "market_code": 90
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q108",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {
+      "lt_unit_price_usd": "9.0",
+      "unit": "PCS"
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q111",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {
+      "market_code": 12
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q114",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {
+      "market_code": 752
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "no_match"
+  },
+  {
+    "query_id": "Q115",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {
+      "market_code": 392
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "no_match"
+  },
+  {
+    "query_id": "Q116",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "constrained_search",
+    "constraints": {
+      "unit": "M"
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q117",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "constrained_search",
+    "constraints": {
+      "unit": "M2"
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q118",
+    "language": "en",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "constraints": {
+      "market_code": 12,
+      "role": "supplier"
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q119",
+    "language": "en",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "constraints": {
+      "market_code": 28,
+      "role": "importer"
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q120",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {
+      "market_code": 72,
+      "max_moq": 10
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q121",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {
+      "lt_moq": 13,
+      "lt_unit_price_usd": "5.0",
+      "unit": "L"
+    },
+    "unsupported_constraints": [
+      "supplier reliability / reputation"
+    ],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q122",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {},
+    "unsupported_constraints": [
+      "halal certification"
+    ],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q123",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {},
+    "unsupported_constraints": [
+      "ISO 9001 certification",
+      "delivery lead time"
+    ],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q124",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {
+      "status_scope": "active_only"
+    },
+    "unsupported_constraints": [
+      "sort order: cheapest first"
+    ],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q129",
+    "language": "en",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "constraints": {
+      "market_code": 504,
+      "role": "importer"
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q130",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "sourcing_request",
+    "constraints": {},
+    "unsupported_constraints": [
+      "packaging: cartons of 20 kg"
+    ],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q131",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "explore_ambiguous",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "clarification"
+  },
+  {
+    "query_id": "Q132",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "explore_ambiguous",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "clarification"
+  },
+  {
+    "query_id": "Q133",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "explore_ambiguous",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "clarification"
+  },
+  {
+    "query_id": "Q134",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "explore_ambiguous",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "clarification"
+  },
+  {
+    "query_id": "Q135",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "explore_ambiguous",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "clarification"
+  },
+  {
+    "query_id": "Q138",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "explore_ambiguous",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "clarification"
+  },
+  {
+    "query_id": "Q139",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "explore_ambiguous",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "clarification"
+  },
+  {
+    "query_id": "Q142",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "no_match_probe",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "no_match"
+  },
+  {
+    "query_id": "Q144",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "no_match_probe",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "no_match"
+  },
+  {
+    "query_id": "Q145",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "no_match_probe",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "no_match"
+  },
+  {
+    "query_id": "Q146",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "no_match_probe",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "no_match"
+  },
+  {
+    "query_id": "Q147",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "no_match_probe",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "no_match"
+  },
+  {
+    "query_id": "Q148",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "no_match_probe",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "no_match"
+  },
+  {
+    "query_id": "Q149",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "no_match_probe",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "no_match"
+  },
+  {
+    "query_id": "Q151",
+    "language": "en",
+    "target_grain": "company",
+    "intent": "no_match_probe",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "no_match"
+  },
+  {
+    "query_id": "Q152",
+    "language": "en",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "constraints": {
+      "role": "supplier"
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q154",
+    "language": "en",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "constraints": {
+      "market_code": 12,
+      "role": "supplier"
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q155",
+    "language": "en",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "constraints": {
+      "role": "supplier"
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q158",
+    "language": "en",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "constraints": {
+      "business_type": "wholesale_distributor",
+      "market_code": 44
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q161",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "constrained_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q162",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "constrained_search",
+    "constraints": {
+      "exclude_market_code": 64
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q165",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q168",
+    "language": "en",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q169",
+    "language": "en",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q086",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q087",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q089",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q090",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q092",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q094",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q097",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q098",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q099",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q100",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q101",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q103",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q104",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "product_search",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  },
+  {
+    "query_id": "Q140",
+    "language": "ar",
+    "target_grain": "product",
+    "intent": "explore_ambiguous",
+    "constraints": {},
+    "unsupported_constraints": [],
+    "expected_behavior": "clarification"
+  },
+  {
+    "query_id": "Q156",
+    "language": "ar",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "constraints": {
+      "role": "supplier"
+    },
+    "unsupported_constraints": [],
+    "expected_behavior": "results"
+  }
+]

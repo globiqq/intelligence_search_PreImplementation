@@ -1,0 +1,50 @@
+query_id,field,missing,extra
+Q009,clarification,[],[]
+Q018,intent,[],[]
+Q019,intent,[],[]
+Q024,intent,[],[]
+Q024,clarification,[],[]
+Q026,grain,[],[]
+Q048,intent,[],[]
+Q050,grain,[],[]
+Q050,intent,[],[]
+Q051,grain,[],[]
+Q051,intent,[],[]
+Q053,grain,[],[]
+Q053,intent,[],[]
+Q066,clarification,[],[]
+Q106,constraints,[],"[('Q106', 'unit', 'KG')]"
+Q116,intent,[],[]
+Q117,intent,[],[]
+Q120,constraints,[],"[('Q120', 'unit', 'KG')]"
+Q121,constraints,[],"[('Q121', 'role', 'supplier')]"
+Q122,grain,[],"[('Q122', 'role', 'supplier')]"
+Q122,intent,[],"[('Q122', 'role', 'supplier')]"
+Q122,constraints,[],"[('Q122', 'role', 'supplier')]"
+Q123,grain,[],[]
+Q123,intent,[],[]
+Q130,intent,[],[]
+Q132,intent,[],[]
+Q132,clarification,[],[]
+Q135,intent,[],[]
+Q135,clarification,[],[]
+Q138,intent,[],[]
+Q138,clarification,[],[]
+Q142,intent,[],[]
+Q144,intent,[],[]
+Q145,intent,[],[]
+Q146,intent,[],[]
+Q147,intent,[],[]
+Q148,intent,[],[]
+Q149,intent,[],[]
+Q151,intent,[],"[('Q151', 'role', 'supplier')]"
+Q151,constraints,[],"[('Q151', 'role', 'supplier')]"
+Q161,intent,[],[]
+Q161,unsupported,[],[]
+Q162,intent,[],[]
+Q165,grain,[],[]
+Q165,intent,[],[]
+Q169,grain,[],[]
+Q169,intent,[],[]
+Q140,intent,[],[]
+Q140,clarification,[],[]

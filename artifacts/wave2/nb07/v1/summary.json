@@ -1,0 +1,35 @@
+{
+  "cohort": {
+    "verified_requests": 558,
+    "latency": {
+      "p50_ms": 0.0288,
+      "p95_ms": 0.08876,
+      "p99_ms": 0.16289
+    },
+    "structural": 1478,
+    "ELIGIBLE": 1204,
+    "INELIGIBLE": 274,
+    "allocated_eligible": 835
+  },
+  "lexical_commercial": {
+    "ar": {
+      "oracle": 0.0,
+      "raw": 0.0
+    },
+    "en": {
+      "oracle": 0.8475080213288628,
+      "raw": 0.6971521996358887
+    }
+  },
+  "first_error": {
+    "decision": 32,
+    "grain": 8,
+    "retrieval": 3,
+    "constraints": 4
+  },
+  "raw_latency": {
+    "p50_ms": 6.801,
+    "p95_ms": 40.12467,
+    "p99_ms": 64.16484
+  }
+}

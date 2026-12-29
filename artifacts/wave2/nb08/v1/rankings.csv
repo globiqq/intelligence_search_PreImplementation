@@ -1,0 +1,1160 @@
+query_id,query,method,rank,entity_id,grain,name,score,grade,semantic_grade
+Q003,HS 030342,oracle,1,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,1000003.0,3.0,3.0
+Q003,HS 030342,raw,1,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,1.0,3.0,3.0
+Q004,0203.29,oracle,1,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,1000003.0,3.0,3.0
+Q004,0203.29,oracle,2,98f63d52-3ff9-5f7d-8ed8-8552c1c9817c,product,Heterocyclic compounds,5.697391439830015,,
+Q004,0203.29,raw,1,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,1.0,3.0,3.0
+Q006,610910,oracle,1,dd6423e0-bf46-5b8b-b4cd-ff5b5f89a836,product,"T-shirts, singlets and other vests",1000003.0,3.0,3.0
+Q006,610910,raw,1,dd6423e0-bf46-5b8b-b4cd-ff5b5f89a836,product,"T-shirts, singlets and other vests",1.0,3.0,3.0
+Q007,6403,oracle,1,2a461e11-378b-5cf3-9b18-5812e0cc3b9a,product,Footwear,1000001.0,3.0,3.0
+Q007,6403,oracle,2,b176b1e5-c205-55a3-9249-52d3a72f09ac,product,Sports footwear,1000001.0,3.0,3.0
+Q007,6403,oracle,3,e928bb4c-be41-5044-94e2-91d1dc8e3e4a,product,Footwear,1000001.0,3.0,3.0
+Q007,6403,raw,1,2a461e11-378b-5cf3-9b18-5812e0cc3b9a,product,Footwear,1.0,3.0,3.0
+Q007,6403,raw,2,b176b1e5-c205-55a3-9249-52d3a72f09ac,product,Sports footwear,1.0,3.0,3.0
+Q007,6403,raw,3,e928bb4c-be41-5044-94e2-91d1dc8e3e4a,product,Footwear,1.0,3.0,3.0
+Q008,8708,oracle,1,05db6e0e-e17f-5382-a3a1-4576481563b6,product,Vehicles,1000001.0,3.0,3.0
+Q008,8708,oracle,2,aeeba0fe-57b8-5431-b470-0686b1b8f3d2,product,Vehicles,1000001.0,3.0,3.0
+Q008,8708,oracle,3,ef63a391-0fd9-5166-9058-25c7daba7442,product,One unbranded vehicle trim clip,1000001.0,3.0,3.0
+Q008,8708,raw,1,05db6e0e-e17f-5382-a3a1-4576481563b6,product,Vehicles,1.0,3.0,3.0
+Q008,8708,raw,2,aeeba0fe-57b8-5431-b470-0686b1b8f3d2,product,Vehicles,1.0,3.0,3.0
+Q008,8708,raw,3,ef63a391-0fd9-5166-9058-25c7daba7442,product,One unbranded vehicle trim clip,1.0,3.0,3.0
+Q012,CMP-000249,oracle,1,83e0ae8e-c0b8-5e59-b16f-fdf6877d72e8,company,Trelrilan Supply Trading,1000002.5,3.0,3.0
+Q012,CMP-000249,raw,1,83e0ae8e-c0b8-5e59-b16f-fdf6877d72e8,company,Trelrilan Supply Trading,1.0,3.0,3.0
+Q016,Liquid refined rapeseed oil,oracle,1,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,1000002.0,3.0,3.0
+Q016,Liquid refined rapeseed oil,oracle,2,c1208671-9194-568b-8c4c-34ae6e85116b,product,Liquid refined fixed vegetable oil,22.42792710593375,1.0,1.0
+Q016,Liquid refined rapeseed oil,oracle,3,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,19.237735381114348,1.0,1.0
+Q016,Liquid refined rapeseed oil,oracle,4,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,11.510274872592637,,
+Q016,Liquid refined rapeseed oil,oracle,5,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",9.048022160289758,,
+Q016,Liquid refined rapeseed oil,oracle,6,6299ba56-be7b-5744-a9c8-a3ebf407e085,product,Oils,8.925044244397881,,
+Q016,Liquid refined rapeseed oil,oracle,7,699bebb0-2d29-51fa-9451-1485f22ac217,product,liquid ink,7.882402475228915,,
+Q016,Liquid refined rapeseed oil,oracle,8,c11b5042-5e4d-5c95-918f-b2898facb865,product,liquid water,7.882402475228915,,
+Q016,Liquid refined rapeseed oil,oracle,9,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,7.349650547791623,,
+Q016,Liquid refined rapeseed oil,oracle,10,4f26db9b-a5f7-5a9d-afb3-b4e7b886f4f4,product,Oil-cake and other solid residues,7.316684873892472,,
+Q016,Liquid refined rapeseed oil,raw,1,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,1000002.0,3.0,3.0
+Q016,Liquid refined rapeseed oil,raw,2,c1208671-9194-568b-8c4c-34ae6e85116b,product,Liquid refined fixed vegetable oil,22.42792710593375,1.0,1.0
+Q016,Liquid refined rapeseed oil,raw,3,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,19.237735381114348,1.0,1.0
+Q016,Liquid refined rapeseed oil,raw,4,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,11.510274872592637,,
+Q016,Liquid refined rapeseed oil,raw,5,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",9.048022160289758,,
+Q016,Liquid refined rapeseed oil,raw,6,6299ba56-be7b-5744-a9c8-a3ebf407e085,product,Oils,8.925044244397881,,
+Q016,Liquid refined rapeseed oil,raw,7,699bebb0-2d29-51fa-9451-1485f22ac217,product,liquid ink,7.882402475228915,,
+Q016,Liquid refined rapeseed oil,raw,8,c11b5042-5e4d-5c95-918f-b2898facb865,product,liquid water,7.882402475228915,,
+Q016,Liquid refined rapeseed oil,raw,9,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,7.349650547791623,,
+Q016,Liquid refined rapeseed oil,raw,10,4f26db9b-a5f7-5a9d-afb3-b4e7b886f4f4,product,Oil-cake and other solid residues,7.316684873892472,,
+Q017,One printed paperback book,oracle,1,122c8836-4c81-52af-b3e8-77d9f77e8d4f,product,One printed paperback book,1000002.0,3.0,3.0
+Q017,One printed paperback book,oracle,2,fe38891f-1267-557e-a80e-74ac78195810,product,One printed illustrated poster,10.45050449656284,,
+Q017,One printed paperback book,oracle,3,28414341-036e-5820-9323-c7d9b212f9f7,product,Printed matter,7.961432622707234,1.0,1.0
+Q017,One printed paperback book,oracle,4,19052ec7-fd3b-5b1c-ae50-2bc732b4ec58,product,Printed matter,7.924193289046876,,
+Q017,One printed paperback book,oracle,5,8fd795a7-0705-5489-ae35-73b6a7c97206,product,Containers,4.943911200430943,,
+Q017,One printed paperback book,oracle,6,784a9063-8e55-523a-b366-7c1441f5389f,product,Circuits,3.8541764218719523,,
+Q017,One printed paperback book,oracle,7,4ec5a5d0-b111-59cf-a7f2-9535225c52f9,product,Paper and paperboard,3.6077984306807345,,
+Q017,One printed paperback book,oracle,8,efeeee2a-a0df-5e4c-a3e0-e28b9420add2,product,Calendars,3.6077984306807345,,
+Q017,One printed paperback book,oracle,9,d4ac07c3-0a1d-528b-bd1a-db4e10b31f83,product,Bed linen,3.5697655896475724,,
+Q017,One printed paperback book,oracle,10,d448d76f-78fa-57f5-aed1-731d9734fe73,product,"Fabrics, woven",3.4603308076941204,,
+Q017,One printed paperback book,raw,1,122c8836-4c81-52af-b3e8-77d9f77e8d4f,product,One printed paperback book,1000002.0,3.0,3.0
+Q017,One printed paperback book,raw,2,fe38891f-1267-557e-a80e-74ac78195810,product,One printed illustrated poster,10.45050449656284,,
+Q017,One printed paperback book,raw,3,28414341-036e-5820-9323-c7d9b212f9f7,product,Printed matter,7.961432622707234,1.0,1.0
+Q017,One printed paperback book,raw,4,19052ec7-fd3b-5b1c-ae50-2bc732b4ec58,product,Printed matter,7.924193289046876,,
+Q017,One printed paperback book,raw,5,8fd795a7-0705-5489-ae35-73b6a7c97206,product,Containers,4.943911200430943,,
+Q017,One printed paperback book,raw,6,784a9063-8e55-523a-b366-7c1441f5389f,product,Circuits,3.8541764218719523,,
+Q017,One printed paperback book,raw,7,4ec5a5d0-b111-59cf-a7f2-9535225c52f9,product,Paper and paperboard,3.6077984306807345,,
+Q017,One printed paperback book,raw,8,efeeee2a-a0df-5e4c-a3e0-e28b9420add2,product,Calendars,3.6077984306807345,,
+Q017,One printed paperback book,raw,9,d4ac07c3-0a1d-528b-bd1a-db4e10b31f83,product,Bed linen,3.5697655896475724,,
+Q017,One printed paperback book,raw,10,d448d76f-78fa-57f5-aed1-731d9734fe73,product,"Fabrics, woven",3.4603308076941204,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",oracle,1,f9c85fea-c0d7-57e2-8581-bdce71723541,product,standalone headphones,1000002.0,3.0,3.0
+Q018,"Headphones, earphones and combined microphone/speaker sets",oracle,2,793e92f5-b0ed-55d0-a437-c93b85104ba7,product,packaged hand-tool assortment,11.437563357330038,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",oracle,3,8a9f1e16-98b0-5683-a9a6-958dcbcd7e70,product,Unreinforced polypropylene sheet,4.815230313537156,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",oracle,4,cbdbedb6-1f34-5463-ba75-09ecbaa15cac,product,Television receivers,4.028688154661808,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",oracle,5,95ee66fa-d656-5c78-b64a-65338931abc4,product,"Wigs, false beards, eyebrows and eyelashes, switches and the like and other articles n.e.s",2.5777232260146996,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",oracle,6,49a10d74-aef0-560b-966d-bcbf39200dbe,product,"Trousers, bib and brace overalls, breeches and shorts",2.446757897178111,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",oracle,7,d13fc3a4-e9c9-51d6-b970-e0c385910984,product,"Trousers, bib and brace overalls, breeches and shorts",2.441332009651118,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",oracle,8,9e2be5bc-d0d3-523f-90c0-75dfaba78580,product,"False beards, eyebrows and eyelashes, switches and the like",2.437486700661899,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",oracle,9,9a6965eb-3d07-5652-960b-efbba7242e74,product,Solvents and thinners,2.256054214977688,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",oracle,10,3cc73367-6405-51e7-8b5f-e9a80747ed73,product,Sauces and preparations therefor,2.2409661768574707,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",raw,1,f9c85fea-c0d7-57e2-8581-bdce71723541,product,standalone headphones,1000002.0,3.0,3.0
+Q018,"Headphones, earphones and combined microphone/speaker sets",raw,2,793e92f5-b0ed-55d0-a437-c93b85104ba7,product,packaged hand-tool assortment,11.437563357330038,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",raw,3,8a9f1e16-98b0-5683-a9a6-958dcbcd7e70,product,Unreinforced polypropylene sheet,4.815230313537156,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",raw,4,cbdbedb6-1f34-5463-ba75-09ecbaa15cac,product,Television receivers,4.028688154661808,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",raw,5,95ee66fa-d656-5c78-b64a-65338931abc4,product,"Wigs, false beards, eyebrows and eyelashes, switches and the like and other articles n.e.s",2.5777232260146996,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",raw,6,49a10d74-aef0-560b-966d-bcbf39200dbe,product,"Trousers, bib and brace overalls, breeches and shorts",2.446757897178111,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",raw,7,d13fc3a4-e9c9-51d6-b970-e0c385910984,product,"Trousers, bib and brace overalls, breeches and shorts",2.441332009651118,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",raw,8,9e2be5bc-d0d3-523f-90c0-75dfaba78580,product,"False beards, eyebrows and eyelashes, switches and the like",2.437486700661899,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",raw,9,9a6965eb-3d07-5652-960b-efbba7242e74,product,Solvents and thinners,2.256054214977688,,
+Q018,"Headphones, earphones and combined microphone/speaker sets",raw,10,3cc73367-6405-51e7-8b5f-e9a80747ed73,product,Sauces and preparations therefor,2.2409661768574707,,
+Q019,Aluminium: waste and scrap,oracle,1,86a03987-b595-5838-938d-2660aca8774d,product,Ferrous waste and scrap,20.764690466414404,1.0,1.0
+Q019,Aluminium: waste and scrap,oracle,2,118c5ae8-4568-5f50-b8d5-39429abd6d76,product,Aluminium,18.097915767231004,3.0,3.0
+Q019,Aluminium: waste and scrap,oracle,3,8ff26747-28be-5463-8ef7-e8a68f3fa632,product,Nickel,9.722217690892784,1.0,1.0
+Q019,Aluminium: waste and scrap,oracle,4,b6a9f989-fe5d-5e46-ba74-c46b0c2ea85d,product,Aluminium,8.654726353238749,,
+Q019,Aluminium: waste and scrap,oracle,5,74fdb941-fb73-59d3-b362-7bfd8145a106,product,"Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",8.612531010033486,,
+Q019,Aluminium: waste and scrap,oracle,6,88150d6f-9ad4-57c7-9d3a-6bc0ca7b79d7,product,Aluminium,8.422862718193024,,
+Q019,Aluminium: waste and scrap,oracle,7,e96bb2e9-7402-5bdb-9e64-b801bd55e2d6,product,Paper or paperboard,8.41169448840379,,
+Q019,Aluminium: waste and scrap,oracle,8,375ccb8e-ca76-5f10-95de-bf5b6484751b,product,Aluminium,8.24029908078261,,
+Q019,Aluminium: waste and scrap,oracle,9,a5b31c50-eefc-5b66-90d9-6e13c5062bb8,product,Aluminium oxide,8.100516813074925,,
+Q019,Aluminium: waste and scrap,oracle,10,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",4.855805240145123,,
+Q019,Aluminium: waste and scrap,raw,1,86a03987-b595-5838-938d-2660aca8774d,product,Ferrous waste and scrap,20.764690466414404,1.0,1.0
+Q019,Aluminium: waste and scrap,raw,2,118c5ae8-4568-5f50-b8d5-39429abd6d76,product,Aluminium,18.097915767231004,3.0,3.0
+Q019,Aluminium: waste and scrap,raw,3,8ff26747-28be-5463-8ef7-e8a68f3fa632,product,Nickel,9.722217690892784,1.0,1.0
+Q019,Aluminium: waste and scrap,raw,4,b6a9f989-fe5d-5e46-ba74-c46b0c2ea85d,product,Aluminium,8.654726353238749,,
+Q019,Aluminium: waste and scrap,raw,5,74fdb941-fb73-59d3-b362-7bfd8145a106,product,"Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",8.612531010033486,,
+Q019,Aluminium: waste and scrap,raw,6,88150d6f-9ad4-57c7-9d3a-6bc0ca7b79d7,product,Aluminium,8.422862718193024,,
+Q019,Aluminium: waste and scrap,raw,7,e96bb2e9-7402-5bdb-9e64-b801bd55e2d6,product,Paper or paperboard,8.41169448840379,,
+Q019,Aluminium: waste and scrap,raw,8,375ccb8e-ca76-5f10-95de-bf5b6484751b,product,Aluminium,8.24029908078261,,
+Q019,Aluminium: waste and scrap,raw,9,a5b31c50-eefc-5b66-90d9-6e13c5062bb8,product,Aluminium oxide,8.100516813074925,,
+Q019,Aluminium: waste and scrap,raw,10,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",4.855805240145123,,
+Q020,Tractors,oracle,1,ec276295-aac2-556c-a9c3-4d3b622176c5,product,Tractors,1000002.0,3.0,3.0
+Q020,Tractors,raw,1,ec276295-aac2-556c-a9c3-4d3b622176c5,product,Tractors,1000002.0,3.0,3.0
+Q023,Calendars,oracle,1,efeeee2a-a0df-5e4c-a3e0-e28b9420add2,product,Calendars,1000002.0,3.0,3.0
+Q023,Calendars,raw,1,efeeee2a-a0df-5e4c-a3e0-e28b9420add2,product,Calendars,1000002.0,3.0,3.0
+Q024,Leather,oracle,1,915b31b8-b925-5748-9fe1-2a2f766c5964,product,Pretanned bovine leather sold by net mass,1000002.0,3.0,3.0
+Q024,Leather,oracle,2,96dab992-d531-5dd3-97bc-2a42e91aea46,product,Bovine full-grain leather sold by net mass,1000002.0,3.0,3.0
+Q024,Leather,oracle,3,e928bb4c-be41-5044-94e2-91d1dc8e3e4a,product,Footwear,5.426377361804296,,
+Q024,Leather,oracle,4,b176b1e5-c205-55a3-9249-52d3a72f09ac,product,Sports footwear,5.225595512295406,,
+Q024,Leather,oracle,5,baf55696-1623-5e9a-8576-ecb602a6310a,product,Cases and containers,5.177700379452869,,
+Q024,Leather,oracle,6,2a461e11-378b-5cf3-9b18-5812e0cc3b9a,product,Footwear,4.721327634680498,,
+Q026,One agglomerated cork tile,oracle,1,85d395ab-54c3-538d-904e-7a5d0fd42da9,listing,One agglomerated cork tile,1000002.0,3.0,3.0
+Q026,One agglomerated cork tile,oracle,2,afb8c33b-b5ad-5534-9899-136605efd5a8,listing,One agglomerated cork tile,1000002.0,3.0,3.0
+Q026,One agglomerated cork tile,oracle,3,c6101808-05f7-5b96-a147-71705d6865dc,listing,One agglomerated cork tile,1000002.0,3.0,3.0
+Q026,One agglomerated cork tile,oracle,4,01ce0ca1-7776-56d7-acc8-4800888298ae,listing,One finished agglomerated cork coaster,22.79117077274659,1.0,1.0
+Q026,One agglomerated cork tile,oracle,5,a6b29703-71b7-559e-9929-7398dac2455b,listing,One finished agglomerated cork coaster,22.79117077274659,1.0,1.0
+Q026,One agglomerated cork tile,oracle,6,fc027d18-66e6-5b3b-bfc6-38ab48ae683a,listing,One finished agglomerated cork coaster,22.79117077274659,1.0,1.0
+Q026,One agglomerated cork tile,oracle,7,2d5ebb8b-bcc6-5108-8f1b-b6ffee225727,listing,Containers,5.239842641143958,,
+Q026,One agglomerated cork tile,oracle,8,f508fa5a-4e65-509c-880c-090d50b6e460,listing,Containers,5.239842641143958,,
+Q026,One agglomerated cork tile,oracle,9,f5929452-4c2a-5a1f-b7ca-430bf18f0216,listing,Containers,5.239842641143958,,
+Q026,One agglomerated cork tile,oracle,10,13fe34e5-319a-5e42-9a8a-f23775c5e6f9,listing,Iron ores and concentrates,4.946609943076859,,
+Q026,One agglomerated cork tile,raw,1,c926640b-8ad2-57f4-ad77-49c2ac5c110c,product,One agglomerated cork tile,1000002.0,,
+Q026,One agglomerated cork tile,raw,2,dc973370-aa6c-53f3-be28-1012a1c5db14,product,One finished agglomerated cork coaster,21.941183876595996,,
+Q026,One agglomerated cork tile,raw,3,8fd795a7-0705-5489-ae35-73b6a7c97206,product,Containers,4.943911200430943,,
+Q026,One agglomerated cork tile,raw,4,63b8ceae-3430-5628-b180-ea9763d50ad1,product,Iron ores and concentrates,4.774253550545148,,
+Q026,One agglomerated cork tile,raw,5,81cb8478-574d-5297-9752-61884c3a7e24,product,"Plaster, or plaster compositions",4.419220262251961,,
+Q026,One agglomerated cork tile,raw,6,122c8836-4c81-52af-b3e8-77d9f77e8d4f,product,One printed paperback book,2.7670554338638937,,
+Q026,One agglomerated cork tile,raw,7,16af68fc-b195-5bf7-86c8-96c581443c27,product,One threaded steel bolt,2.7670554338638937,,
+Q026,One agglomerated cork tile,raw,8,7ca6a99e-83ea-5ac2-9e47-9fc853b5c9a7,product,One replacement valve handle,2.7670554338638937,,
+Q026,One agglomerated cork tile,raw,9,c7cf6a68-ec85-5b41-bf26-2a9197469e12,product,One knitted textile hat,2.7670554338638937,,
+Q026,One agglomerated cork tile,raw,10,cba8d41c-3fde-5bd6-88a8-47ba1df6a296,product,One used textile garment,2.7670554338638937,,
+Q027,Trelrilan Supply Trading,oracle,1,83e0ae8e-c0b8-5e59-b16f-fdf6877d72e8,company,Trelrilan Supply Trading,1000002.0,3.0,3.0
+Q027,Trelrilan Supply Trading,oracle,2,16272409-d387-5cc7-a020-38749fc45b48,company,Xelaquesa Supply Trading,2.753763201043288,,
+Q027,Trelrilan Supply Trading,oracle,3,1d5108a3-a297-5dfa-8e11-57a57fe6e241,company,Irakelis Supply Trading,2.753763201043288,,
+Q027,Trelrilan Supply Trading,oracle,4,29a8f7cf-649e-5a97-a5e8-48b3a2e85e9b,company,Iraaster Trading Supply,2.753763201043288,,
+Q027,Trelrilan Supply Trading,oracle,5,3e55831e-e7f7-53eb-8acb-d46881c8c3f8,company,Avonuvalis Supply Trading,2.753763201043288,,
+Q027,Trelrilan Supply Trading,oracle,6,47f38e89-99a5-563c-93ad-27380be19779,company,Drencerin Supply Trading,2.753763201043288,,
+Q027,Trelrilan Supply Trading,oracle,7,513ae39f-840f-5258-996e-3dccb43b0198,company,Olanbrelan Supply Trading,2.753763201043288,,
+Q027,Trelrilan Supply Trading,oracle,8,586ad1c2-ec61-57c6-ab8f-63cfa2f5050e,company,Helvabicor Trading Supply,2.753763201043288,,
+Q027,Trelrilan Supply Trading,oracle,9,58ed4b54-e296-521b-b218-50738836b16a,company,Xavsalor Trading Supply,2.753763201043288,,
+Q027,Trelrilan Supply Trading,oracle,10,5fd2c28b-bce7-5db3-a070-8753b3c3516d,company,Peravgavel Trading Supply,2.753763201043288,,
+Q027,Trelrilan Supply Trading,raw,1,83e0ae8e-c0b8-5e59-b16f-fdf6877d72e8,company,Trelrilan Supply Trading,1000002.0,3.0,3.0
+Q027,Trelrilan Supply Trading,raw,2,16272409-d387-5cc7-a020-38749fc45b48,company,Xelaquesa Supply Trading,2.753763201043288,,
+Q027,Trelrilan Supply Trading,raw,3,1d5108a3-a297-5dfa-8e11-57a57fe6e241,company,Irakelis Supply Trading,2.753763201043288,,
+Q027,Trelrilan Supply Trading,raw,4,29a8f7cf-649e-5a97-a5e8-48b3a2e85e9b,company,Iraaster Trading Supply,2.753763201043288,,
+Q027,Trelrilan Supply Trading,raw,5,3e55831e-e7f7-53eb-8acb-d46881c8c3f8,company,Avonuvalis Supply Trading,2.753763201043288,,
+Q027,Trelrilan Supply Trading,raw,6,47f38e89-99a5-563c-93ad-27380be19779,company,Drencerin Supply Trading,2.753763201043288,,
+Q027,Trelrilan Supply Trading,raw,7,513ae39f-840f-5258-996e-3dccb43b0198,company,Olanbrelan Supply Trading,2.753763201043288,,
+Q027,Trelrilan Supply Trading,raw,8,586ad1c2-ec61-57c6-ab8f-63cfa2f5050e,company,Helvabicor Trading Supply,2.753763201043288,,
+Q027,Trelrilan Supply Trading,raw,9,58ed4b54-e296-521b-b218-50738836b16a,company,Xavsalor Trading Supply,2.753763201043288,,
+Q027,Trelrilan Supply Trading,raw,10,5fd2c28b-bce7-5db3-a070-8753b3c3516d,company,Peravgavel Trading Supply,2.753763201043288,,
+Q028,frozen tuna,oracle,1,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,7.914476844549629,3.0,3.0
+Q028,frozen tuna,oracle,2,3d65383f-aabb-563a-9a7a-19310e792398,product,Fish,7.69228507731904,3.0,3.0
+Q028,frozen tuna,oracle,3,1dc86e2c-5af4-5a0d-9cd1-764e97296870,product,Meat,3.766526658668152,0.0,0.0
+Q028,frozen tuna,oracle,4,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,3.648650899495443,,
+Q028,frozen tuna,oracle,5,28eb4a9f-7159-5534-847a-b1929f3d1d0b,product,Vegetable preparations,3.5025003730671243,,
+Q028,frozen tuna,oracle,6,3a01518c-509a-5295-8c25-7708a2ec967a,product,Meat and edible offal,3.467774044344806,0.0,0.0
+Q028,frozen tuna,oracle,7,dcaa0ff1-a443-5c28-9680-759c347d5a27,product,Fish,3.3354920942210606,3.0,3.0
+Q028,frozen tuna,oracle,8,ec70d094-c2e1-5400-9a1f-2126b7877999,product,"Vegetables, leguminous",3.3039835971406797,,
+Q028,frozen tuna,raw,1,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,7.914476844549629,3.0,3.0
+Q028,frozen tuna,raw,2,3d65383f-aabb-563a-9a7a-19310e792398,product,Fish,7.69228507731904,3.0,3.0
+Q028,frozen tuna,raw,3,1dc86e2c-5af4-5a0d-9cd1-764e97296870,product,Meat,3.766526658668152,0.0,0.0
+Q028,frozen tuna,raw,4,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,3.648650899495443,,
+Q028,frozen tuna,raw,5,28eb4a9f-7159-5534-847a-b1929f3d1d0b,product,Vegetable preparations,3.5025003730671243,,
+Q028,frozen tuna,raw,6,3a01518c-509a-5295-8c25-7708a2ec967a,product,Meat and edible offal,3.467774044344806,0.0,0.0
+Q028,frozen tuna,raw,7,dcaa0ff1-a443-5c28-9680-759c347d5a27,product,Fish,3.3354920942210606,3.0,3.0
+Q028,frozen tuna,raw,8,ec70d094-c2e1-5400-9a1f-2126b7877999,product,"Vegetables, leguminous",3.3039835971406797,,
+Q029,olive oil,oracle,1,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,17.549873763265847,3.0,3.0
+Q029,olive oil,oracle,2,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",9.048022160289758,,
+Q029,olive oil,oracle,3,6299ba56-be7b-5744-a9c8-a3ebf407e085,product,Oils,8.925044244397881,0.0,0.0
+Q029,olive oil,oracle,4,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,7.657205973053164,1.0,1.0
+Q029,olive oil,oracle,5,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,7.349650547791623,,
+Q029,olive oil,oracle,6,4f26db9b-a5f7-5a9d-afb3-b4e7b886f4f4,product,Oil-cake and other solid residues,7.316684873892472,,
+Q029,olive oil,oracle,7,c1208671-9194-568b-8c4c-34ae6e85116b,product,Liquid refined fixed vegetable oil,6.475368340478163,1.0,1.0
+Q029,olive oil,oracle,8,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,4.0939572876114,0.0,0.0
+Q029,olive oil,oracle,9,5b551003-6ceb-5449-a38c-1a04516185bf,product,Machinery,3.3240076965766296,,
+Q029,olive oil,oracle,10,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,3.1338109530575866,,
+Q029,olive oil,raw,1,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,17.549873763265847,3.0,3.0
+Q029,olive oil,raw,2,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",9.048022160289758,,
+Q029,olive oil,raw,3,6299ba56-be7b-5744-a9c8-a3ebf407e085,product,Oils,8.925044244397881,0.0,0.0
+Q029,olive oil,raw,4,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,7.657205973053164,1.0,1.0
+Q029,olive oil,raw,5,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,7.349650547791623,,
+Q029,olive oil,raw,6,4f26db9b-a5f7-5a9d-afb3-b4e7b886f4f4,product,Oil-cake and other solid residues,7.316684873892472,,
+Q029,olive oil,raw,7,c1208671-9194-568b-8c4c-34ae6e85116b,product,Liquid refined fixed vegetable oil,6.475368340478163,1.0,1.0
+Q029,olive oil,raw,8,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,4.0939572876114,0.0,0.0
+Q029,olive oil,raw,9,5b551003-6ceb-5449-a38c-1a04516185bf,product,Machinery,3.3240076965766296,,
+Q029,olive oil,raw,10,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,3.1338109530575866,,
+Q031,cotton t-shirts,oracle,1,dd6423e0-bf46-5b8b-b4cd-ff5b5f89a836,product,"T-shirts, singlets and other vests",19.968754871211587,3.0,3.0
+Q031,cotton t-shirts,oracle,2,6da359ad-f458-524e-8ad4-871743d4775d,product,"T-shirts, singlets and other vests",19.486949245028935,1.0,1.0
+Q031,cotton t-shirts,oracle,3,6d10a6ec-a78c-5d1d-be0b-46fc65208025,product,"Blouses, shirts and shirt-blouses",13.149289519100865,0.0,0.0
+Q031,cotton t-shirts,oracle,4,038d4438-773c-53ca-9f1e-1d6d31c80001,product,"Blouses, shirts and shirt-blouses",9.87150805939779,0.0,0.0
+Q031,cotton t-shirts,oracle,5,6af23820-0c41-5496-8b0c-3bb3a822b737,product,Cotton,9.23991773438941,,
+Q031,cotton t-shirts,oracle,6,db8cb514-8288-5f42-b102-17acd72e9ec2,product,Shirts,8.349046444901779,0.0,0.0
+Q031,cotton t-shirts,oracle,7,d4ac07c3-0a1d-528b-bd1a-db4e10b31f83,product,Bed linen,3.280220490195626,,
+Q031,cotton t-shirts,oracle,8,f8028209-ab2c-5260-a80b-45aa633361ad,product,Dresses,3.2460016536232237,,
+Q031,cotton t-shirts,oracle,9,ce27a004-c303-50d8-b22e-04be6131a95e,product,Dresses,3.2124893792539138,,
+Q031,cotton t-shirts,oracle,10,49a10d74-aef0-560b-966d-bcbf39200dbe,product,"Trousers, bib and brace overalls, breeches and shorts",2.9959728393493688,,
+Q031,cotton t-shirts,raw,1,dd6423e0-bf46-5b8b-b4cd-ff5b5f89a836,product,"T-shirts, singlets and other vests",19.968754871211587,3.0,3.0
+Q031,cotton t-shirts,raw,2,6da359ad-f458-524e-8ad4-871743d4775d,product,"T-shirts, singlets and other vests",19.486949245028935,1.0,1.0
+Q031,cotton t-shirts,raw,3,6d10a6ec-a78c-5d1d-be0b-46fc65208025,product,"Blouses, shirts and shirt-blouses",13.149289519100865,0.0,0.0
+Q031,cotton t-shirts,raw,4,038d4438-773c-53ca-9f1e-1d6d31c80001,product,"Blouses, shirts and shirt-blouses",9.87150805939779,0.0,0.0
+Q031,cotton t-shirts,raw,5,6af23820-0c41-5496-8b0c-3bb3a822b737,product,Cotton,9.23991773438941,,
+Q031,cotton t-shirts,raw,6,db8cb514-8288-5f42-b102-17acd72e9ec2,product,Shirts,8.349046444901779,0.0,0.0
+Q031,cotton t-shirts,raw,7,d4ac07c3-0a1d-528b-bd1a-db4e10b31f83,product,Bed linen,3.280220490195626,,
+Q031,cotton t-shirts,raw,8,f8028209-ab2c-5260-a80b-45aa633361ad,product,Dresses,3.2460016536232237,,
+Q031,cotton t-shirts,raw,9,ce27a004-c303-50d8-b22e-04be6131a95e,product,Dresses,3.2124893792539138,,
+Q031,cotton t-shirts,raw,10,49a10d74-aef0-560b-966d-bcbf39200dbe,product,"Trousers, bib and brace overalls, breeches and shorts",2.9959728393493688,,
+Q032,sesame seeds,oracle,1,2a3e1ea6-a08b-5535-9392-9764af71bcfa,product,Seed,10.477295478632472,1.0,1.0
+Q032,sesame seeds,oracle,2,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,10.301349696078654,3.0,3.0
+Q032,sesame seeds,oracle,3,ac95a584-24f8-5547-871c-b0939419ba4a,product,"Plants and parts (including seeds and fruits) n.e.s. in heading no. 1211, used primarily in perfumery, pharmacy or for insecticidal, fungicidal purposes",5.98696830138565,0.0,0.0
+Q032,sesame seeds,oracle,4,d5c74ded-9112-57f5-90b0-d52cbca10b82,product,Cereals,4.500444443126833,0.0,0.0
+Q032,sesame seeds,raw,1,2a3e1ea6-a08b-5535-9392-9764af71bcfa,product,Seed,10.477295478632472,1.0,1.0
+Q032,sesame seeds,raw,2,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,10.301349696078654,3.0,3.0
+Q032,sesame seeds,raw,3,ac95a584-24f8-5547-871c-b0939419ba4a,product,"Plants and parts (including seeds and fruits) n.e.s. in heading no. 1211, used primarily in perfumery, pharmacy or for insecticidal, fungicidal purposes",5.98696830138565,0.0,0.0
+Q032,sesame seeds,raw,4,d5c74ded-9112-57f5-90b0-d52cbca10b82,product,Cereals,4.500444443126833,0.0,0.0
+Q034,urea fertilizer,oracle,1,6de23ed8-b037-57e9-abb6-6de4bf766e3b,product,"Fertilizers, mineral or chemical",14.78494183691691,3.0,3.0
+Q034,urea fertilizer,oracle,2,56212440-fa0d-5255-b20d-cbf6bc31d6c3,product,"Fertilizers, mineral or chemical",9.388056114602163,1.0,1.0
+Q034,urea fertilizer,raw,1,6de23ed8-b037-57e9-abb6-6de4bf766e3b,product,"Fertilizers, mineral or chemical",14.78494183691691,3.0,3.0
+Q034,urea fertilizer,raw,2,56212440-fa0d-5255-b20d-cbf6bc31d6c3,product,"Fertilizers, mineral or chemical",9.388056114602163,1.0,1.0
+Q035,crude petroleum oil,oracle,1,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",25.497609657336376,1.0,1.0
+Q035,crude petroleum oil,oracle,2,6299ba56-be7b-5744-a9c8-a3ebf407e085,product,Oils,17.812732430829836,3.0,3.0
+Q035,crude petroleum oil,oracle,3,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,12.592148345676652,0.0,0.0
+Q035,crude petroleum oil,oracle,4,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,11.525920913534435,,
+Q035,crude petroleum oil,oracle,5,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,7.598781780788443,0.0,0.0
+Q035,crude petroleum oil,oracle,6,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,7.349650547791623,,
+Q035,crude petroleum oil,oracle,7,4f26db9b-a5f7-5a9d-afb3-b4e7b886f4f4,product,Oil-cake and other solid residues,7.316684873892472,,
+Q035,crude petroleum oil,oracle,8,c1208671-9194-568b-8c4c-34ae6e85116b,product,Liquid refined fixed vegetable oil,6.475368340478163,,
+Q035,crude petroleum oil,oracle,9,9f8b3b13-fa14-5078-b4dd-e38057fc6b80,product,Granite,4.549976034217001,,
+Q035,crude petroleum oil,oracle,10,5b551003-6ceb-5449-a38c-1a04516185bf,product,Machinery,3.3240076965766296,,
+Q035,crude petroleum oil,raw,1,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",25.497609657336376,1.0,1.0
+Q035,crude petroleum oil,raw,2,6299ba56-be7b-5744-a9c8-a3ebf407e085,product,Oils,17.812732430829836,3.0,3.0
+Q035,crude petroleum oil,raw,3,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,12.592148345676652,0.0,0.0
+Q035,crude petroleum oil,raw,4,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,11.525920913534435,,
+Q035,crude petroleum oil,raw,5,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,7.598781780788443,0.0,0.0
+Q035,crude petroleum oil,raw,6,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,7.349650547791623,,
+Q035,crude petroleum oil,raw,7,4f26db9b-a5f7-5a9d-afb3-b4e7b886f4f4,product,Oil-cake and other solid residues,7.316684873892472,,
+Q035,crude petroleum oil,raw,8,c1208671-9194-568b-8c4c-34ae6e85116b,product,Liquid refined fixed vegetable oil,6.475368340478163,,
+Q035,crude petroleum oil,raw,9,9f8b3b13-fa14-5078-b4dd-e38057fc6b80,product,Granite,4.549976034217001,,
+Q035,crude petroleum oil,raw,10,5b551003-6ceb-5449-a38c-1a04516185bf,product,Machinery,3.3240076965766296,,
+Q037,leather handbags,oracle,1,baf55696-1623-5e9a-8576-ecb602a6310a,product,Cases and containers,9.063603305807245,3.0,3.0
+Q037,leather handbags,oracle,2,915b31b8-b925-5748-9fe1-2a2f766c5964,product,Pretanned bovine leather sold by net mass,8.662926404234035,0.0,0.0
+Q037,leather handbags,oracle,3,96dab992-d531-5dd3-97bc-2a42e91aea46,product,Bovine full-grain leather sold by net mass,8.547534661412909,,
+Q037,leather handbags,oracle,4,e928bb4c-be41-5044-94e2-91d1dc8e3e4a,product,Footwear,5.426377361804296,,
+Q037,leather handbags,oracle,5,b176b1e5-c205-55a3-9249-52d3a72f09ac,product,Sports footwear,5.225595512295406,,
+Q037,leather handbags,oracle,6,2a461e11-378b-5cf3-9b18-5812e0cc3b9a,product,Footwear,4.721327634680498,,
+Q037,leather handbags,oracle,7,27f1036f-cdca-5a67-8d6e-a5cc92cb2d1a,product,Cases and containers,3.9920170720433323,1.0,1.0
+Q037,leather handbags,oracle,8,3b904b34-22a0-5d55-957d-50296a7c6f2f,product,Cases and containers,3.956007563579524,1.0,1.0
+Q037,leather handbags,raw,1,baf55696-1623-5e9a-8576-ecb602a6310a,product,Cases and containers,9.063603305807245,3.0,3.0
+Q037,leather handbags,raw,2,915b31b8-b925-5748-9fe1-2a2f766c5964,product,Pretanned bovine leather sold by net mass,8.662926404234035,0.0,0.0
+Q037,leather handbags,raw,3,96dab992-d531-5dd3-97bc-2a42e91aea46,product,Bovine full-grain leather sold by net mass,8.547534661412909,,
+Q037,leather handbags,raw,4,e928bb4c-be41-5044-94e2-91d1dc8e3e4a,product,Footwear,5.426377361804296,,
+Q037,leather handbags,raw,5,b176b1e5-c205-55a3-9249-52d3a72f09ac,product,Sports footwear,5.225595512295406,,
+Q037,leather handbags,raw,6,2a461e11-378b-5cf3-9b18-5812e0cc3b9a,product,Footwear,4.721327634680498,,
+Q037,leather handbags,raw,7,27f1036f-cdca-5a67-8d6e-a5cc92cb2d1a,product,Cases and containers,3.9920170720433323,1.0,1.0
+Q037,leather handbags,raw,8,3b904b34-22a0-5d55-957d-50296a7c6f2f,product,Cases and containers,3.956007563579524,1.0,1.0
+Q038,hand tools,oracle,1,793e92f5-b0ed-55d0-a437-c93b85104ba7,product,packaged hand-tool assortment,22.37475918548474,3.0,3.0
+Q038,hand tools,oracle,2,9288458f-7def-5c44-8cff-9539a909fd31,product,"Tools, hand",18.390360947224217,3.0,3.0
+Q038,hand tools,oracle,3,8b84457f-c5c8-5844-84bd-82422a1127f3,product,"Tools, hand",17.460588422765284,3.0,3.0
+Q038,hand tools,oracle,4,e95c3d2a-a903-5eb7-86b4-41a8532d8700,product,"Tools, interchangeable",14.009684578058874,2.0,2.0
+Q038,hand tools,oracle,5,5a1ec33c-e95f-5437-ac1a-f6967f6e0f9c,product,One fictional hand-painted artwork,7.42551216850198,,
+Q038,hand tools,oracle,6,a06a268f-fc86-5460-86c4-aab45fe679b0,product,"Brooms, brushes, mops, feather dusters, squeegees, hand operated mechanical floor sweepers",6.453513884864339,,
+Q038,hand tools,raw,1,793e92f5-b0ed-55d0-a437-c93b85104ba7,product,packaged hand-tool assortment,22.37475918548474,3.0,3.0
+Q038,hand tools,raw,2,9288458f-7def-5c44-8cff-9539a909fd31,product,"Tools, hand",18.390360947224217,3.0,3.0
+Q038,hand tools,raw,3,8b84457f-c5c8-5844-84bd-82422a1127f3,product,"Tools, hand",17.460588422765284,3.0,3.0
+Q038,hand tools,raw,4,e95c3d2a-a903-5eb7-86b4-41a8532d8700,product,"Tools, interchangeable",14.009684578058874,2.0,2.0
+Q038,hand tools,raw,5,5a1ec33c-e95f-5437-ac1a-f6967f6e0f9c,product,One fictional hand-painted artwork,7.42551216850198,,
+Q038,hand tools,raw,6,a06a268f-fc86-5460-86c4-aab45fe679b0,product,"Brooms, brushes, mops, feather dusters, squeegees, hand operated mechanical floor sweepers",6.453513884864339,,
+Q039,spark plugs,oracle,1,da09e059-112a-5253-a392-0baafd9d87ab,product,Ignition or starting equipment,11.072759409114532,3.0,3.0
+Q039,spark plugs,oracle,2,550686b9-8710-58cd-9842-47824c4db417,product,Engines,4.5035082041480585,0.0,0.0
+Q039,spark plugs,raw,1,da09e059-112a-5253-a392-0baafd9d87ab,product,Ignition or starting equipment,11.072759409114532,3.0,3.0
+Q039,spark plugs,raw,2,550686b9-8710-58cd-9842-47824c4db417,product,Engines,4.5035082041480585,0.0,0.0
+Q041,baby napkins,oracle,1,b22c574a-3d01-5fa8-a305-00e7b62a45fd,product,Paper articles,11.911446445680177,3.0,3.0
+Q041,baby napkins,raw,1,b22c574a-3d01-5fa8-a305-00e7b62a45fd,product,Paper articles,11.911446445680177,3.0,3.0
+Q042,frozen beef,oracle,1,1dc86e2c-5af4-5a0d-9cd1-764e97296870,product,Meat,3.766526658668152,3.0,3.0
+Q042,frozen beef,oracle,2,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,3.648650899495443,0.0,0.0
+Q042,frozen beef,oracle,3,28eb4a9f-7159-5534-847a-b1929f3d1d0b,product,Vegetable preparations,3.5025003730671243,,
+Q042,frozen beef,oracle,4,3a01518c-509a-5295-8c25-7708a2ec967a,product,Meat and edible offal,3.467774044344806,0.0,0.0
+Q042,frozen beef,oracle,5,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,3.3676073402348385,,
+Q042,frozen beef,oracle,6,dcaa0ff1-a443-5c28-9680-759c347d5a27,product,Fish,3.3354920942210606,,
+Q042,frozen beef,oracle,7,ec70d094-c2e1-5400-9a1f-2126b7877999,product,"Vegetables, leguminous",3.3039835971406797,,
+Q042,frozen beef,oracle,8,3d65383f-aabb-563a-9a7a-19310e792398,product,Fish,3.2730648150670794,,
+Q042,frozen beef,raw,1,1dc86e2c-5af4-5a0d-9cd1-764e97296870,product,Meat,3.766526658668152,3.0,3.0
+Q042,frozen beef,raw,2,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,3.648650899495443,0.0,0.0
+Q042,frozen beef,raw,3,28eb4a9f-7159-5534-847a-b1929f3d1d0b,product,Vegetable preparations,3.5025003730671243,,
+Q042,frozen beef,raw,4,3a01518c-509a-5295-8c25-7708a2ec967a,product,Meat and edible offal,3.467774044344806,0.0,0.0
+Q042,frozen beef,raw,5,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,3.3676073402348385,,
+Q042,frozen beef,raw,6,dcaa0ff1-a443-5c28-9680-759c347d5a27,product,Fish,3.3354920942210606,,
+Q042,frozen beef,raw,7,ec70d094-c2e1-5400-9a1f-2126b7877999,product,"Vegetables, leguminous",3.3039835971406797,,
+Q042,frozen beef,raw,8,3d65383f-aabb-563a-9a7a-19310e792398,product,Fish,3.2730648150670794,,
+Q043,dates,oracle,1,40c4134c-0683-56c5-a8b6-27d2874417e7,product,"Fruit, edible",5.697391439830015,3.0,3.0
+Q043,dates,raw,1,40c4134c-0683-56c5-a8b6-27d2874417e7,product,"Fruit, edible",5.697391439830015,3.0,3.0
+Q044,green tea,oracle,1,1c980011-1e49-572a-a99c-c001cf09d3c6,product,"Tea, green",21.707317611607273,3.0,3.0
+Q044,green tea,raw,1,1c980011-1e49-572a-a99c-c001cf09d3c6,product,"Tea, green",21.707317611607273,3.0,3.0
+Q047,steel pipes,oracle,1,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,14.511395177197222,3.0,3.0
+Q047,steel pipes,oracle,2,0a784c38-179b-5597-b995-d67a607289fd,product,Welded circular steel tube sold by linear length,10.547226691310499,3.0,3.0
+Q047,steel pipes,oracle,3,031a61bc-77cb-58c0-a255-17528b0ca19c,product,Iron or steel,7.285984350594625,,
+Q047,steel pipes,oracle,4,997469a3-1db7-5e45-a5e0-076e2ff7e1a8,product,Iron or steel,7.128829943550038,,
+Q047,steel pipes,oracle,5,c8d28a3e-cff5-5435-ba49-35146cb2004f,product,Iron or steel,7.128829943550038,,
+Q047,steel pipes,oracle,6,d59eec52-a906-5424-8acb-c7c79fa047ce,product,Iron or steel,7.09159060988968,,
+Q047,steel pipes,oracle,7,7e43b65d-f16a-56c3-ac5d-99cb8bc4dd60,product,Iron or steel,7.019395161596586,,
+Q047,steel pipes,oracle,8,16af68fc-b195-5bf7-86c8-96c581443c27,product,One threaded steel bolt,6.584163215733527,,
+Q047,steel pipes,oracle,9,aeeba0fe-57b8-5431-b470-0686b1b8f3d2,product,Vehicles,4.500444443126833,,
+Q047,steel pipes,oracle,10,2fe05f82-3ceb-5d79-a0e1-2ee217498308,product,Copper,4.224513072307702,1.0,1.0
+Q047,steel pipes,raw,1,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,14.511395177197222,3.0,3.0
+Q047,steel pipes,raw,2,0a784c38-179b-5597-b995-d67a607289fd,product,Welded circular steel tube sold by linear length,10.547226691310499,3.0,3.0
+Q047,steel pipes,raw,3,031a61bc-77cb-58c0-a255-17528b0ca19c,product,Iron or steel,7.285984350594625,,
+Q047,steel pipes,raw,4,997469a3-1db7-5e45-a5e0-076e2ff7e1a8,product,Iron or steel,7.128829943550038,,
+Q047,steel pipes,raw,5,c8d28a3e-cff5-5435-ba49-35146cb2004f,product,Iron or steel,7.128829943550038,,
+Q047,steel pipes,raw,6,d59eec52-a906-5424-8acb-c7c79fa047ce,product,Iron or steel,7.09159060988968,,
+Q047,steel pipes,raw,7,7e43b65d-f16a-56c3-ac5d-99cb8bc4dd60,product,Iron or steel,7.019395161596586,,
+Q047,steel pipes,raw,8,16af68fc-b195-5bf7-86c8-96c581443c27,product,One threaded steel bolt,6.584163215733527,,
+Q047,steel pipes,raw,9,aeeba0fe-57b8-5431-b470-0686b1b8f3d2,product,Vehicles,4.500444443126833,,
+Q047,steel pipes,raw,10,2fe05f82-3ceb-5d79-a0e1-2ee217498308,product,Copper,4.224513072307702,1.0,1.0
+Q048,toys,oracle,1,024228de-523f-567d-9134-f031e4d8160c,product,Toys,1000002.0,3.0,3.0
+Q048,toys,raw,1,024228de-523f-567d-9134-f031e4d8160c,product,Toys,1000002.0,3.0,3.0
+Q049,vehicle bumpers,oracle,1,05db6e0e-e17f-5382-a3a1-4576481563b6,product,Vehicles,17.971148702069495,3.0,3.0
+Q049,vehicle bumpers,oracle,2,aeeba0fe-57b8-5431-b470-0686b1b8f3d2,product,Vehicles,11.92387300061589,1.0,1.0
+Q049,vehicle bumpers,oracle,3,aba8bb5e-9e1b-5303-986a-4d63263de186,product,"Trailers, semi-trailers and other vehicles not mechanically propelled",10.44670316448038,,
+Q049,vehicle bumpers,oracle,4,de6f4a79-dba2-5549-b4c9-4f8fc5b63aae,product,Glass,7.73922888135907,,
+Q049,vehicle bumpers,oracle,5,ec7aae6f-ea18-5067-8f3f-af6194579ad8,product,Vehicles,7.639596502973639,,
+Q049,vehicle bumpers,oracle,6,5ef86947-5a76-5a66-b778-9eb23a495c42,product,Vehicles,7.366501922115294,,
+Q049,vehicle bumpers,oracle,7,ef63a391-0fd9-5166-9058-25c7daba7442,product,One unbranded vehicle trim clip,7.353794614647725,1.0,1.0
+Q049,vehicle bumpers,oracle,8,67e686c0-00c1-572a-82d0-3a31d3e4a62e,product,Railway or tramway locomotives or rolling stock,3.795333097402064,,
+Q049,vehicle bumpers,oracle,9,da09e059-112a-5253-a392-0baafd9d87ab,product,Ignition or starting equipment,3.795333097402064,,
+Q049,vehicle bumpers,raw,1,05db6e0e-e17f-5382-a3a1-4576481563b6,product,Vehicles,17.971148702069495,3.0,3.0
+Q049,vehicle bumpers,raw,2,aeeba0fe-57b8-5431-b470-0686b1b8f3d2,product,Vehicles,11.92387300061589,1.0,1.0
+Q049,vehicle bumpers,raw,3,aba8bb5e-9e1b-5303-986a-4d63263de186,product,"Trailers, semi-trailers and other vehicles not mechanically propelled",10.44670316448038,,
+Q049,vehicle bumpers,raw,4,de6f4a79-dba2-5549-b4c9-4f8fc5b63aae,product,Glass,7.73922888135907,,
+Q049,vehicle bumpers,raw,5,ec7aae6f-ea18-5067-8f3f-af6194579ad8,product,Vehicles,7.639596502973639,,
+Q049,vehicle bumpers,raw,6,5ef86947-5a76-5a66-b778-9eb23a495c42,product,Vehicles,7.366501922115294,,
+Q049,vehicle bumpers,raw,7,ef63a391-0fd9-5166-9058-25c7daba7442,product,One unbranded vehicle trim clip,7.353794614647725,1.0,1.0
+Q049,vehicle bumpers,raw,8,67e686c0-00c1-572a-82d0-3a31d3e4a62e,product,Railway or tramway locomotives or rolling stock,3.795333097402064,,
+Q049,vehicle bumpers,raw,9,da09e059-112a-5253-a392-0baafd9d87ab,product,Ignition or starting equipment,3.795333097402064,,
+Q050,frozen tuna,oracle,1,47398203-83af-5ade-b77e-80cd534ebbea,listing,Fish,7.993298722078727,3.0,3.0
+Q050,frozen tuna,oracle,2,ec71bf8b-6dc1-5747-945a-71d7f74286a5,listing,Fish,7.993298722078727,3.0,3.0
+Q050,frozen tuna,oracle,3,f162bd70-3353-5d65-afb6-8dee9445bfcf,listing,Fish,7.993298722078727,3.0,3.0
+Q050,frozen tuna,oracle,4,3a591625-7e22-53e0-bf1b-c86291241f54,listing,Fish,7.769756890467548,3.0,3.0
+Q050,frozen tuna,oracle,5,706662ef-e4f7-5ca5-90e9-c757011cdf79,listing,Fish,7.769756890467548,3.0,3.0
+Q050,frozen tuna,oracle,6,88f2ad27-58b2-59c7-b1c9-fed9cee8852d,listing,Fish,7.769756890467548,3.0,3.0
+Q050,frozen tuna,oracle,7,a00fb8e9-bd8d-561f-b279-ae775f9612e0,listing,Fish,7.769756890467548,3.0,3.0
+Q050,frozen tuna,oracle,8,444c4019-48f6-54d7-b581-395373b35959,listing,Meat,3.787538435698818,0.0,0.0
+Q050,frozen tuna,oracle,9,6f1ea36c-ffd2-5cb9-85db-c2f014f2871f,listing,Meat,3.787538435698818,0.0,0.0
+Q050,frozen tuna,oracle,10,b36e8d71-0ccc-5280-bbbb-3c758f1b18de,listing,Meat,3.787538435698818,0.0,0.0
+Q050,frozen tuna,raw,1,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,7.914476844549629,,
+Q050,frozen tuna,raw,2,3d65383f-aabb-563a-9a7a-19310e792398,product,Fish,7.69228507731904,,
+Q050,frozen tuna,raw,3,1dc86e2c-5af4-5a0d-9cd1-764e97296870,product,Meat,3.766526658668152,,
+Q050,frozen tuna,raw,4,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,3.648650899495443,,
+Q050,frozen tuna,raw,5,28eb4a9f-7159-5534-847a-b1929f3d1d0b,product,Vegetable preparations,3.5025003730671243,,
+Q050,frozen tuna,raw,6,3a01518c-509a-5295-8c25-7708a2ec967a,product,Meat and edible offal,3.467774044344806,,
+Q050,frozen tuna,raw,7,dcaa0ff1-a443-5c28-9680-759c347d5a27,product,Fish,3.3354920942210606,,
+Q050,frozen tuna,raw,8,ec70d094-c2e1-5400-9a1f-2126b7877999,product,"Vegetables, leguminous",3.3039835971406797,,
+Q051,olive oil,oracle,1,093923d9-a7cc-50a4-be42-741e0106fd54,listing,Liquid non-virgin olive oil,18.22915580679436,3.0,3.0
+Q051,olive oil,oracle,2,262e9df0-f50f-5475-94a3-9868d6bcc95b,listing,Liquid non-virgin olive oil,18.22915580679436,3.0,3.0
+Q051,olive oil,oracle,3,fd0b29bd-b603-5edb-988b-f2c9dc927268,listing,Liquid non-virgin olive oil,18.22915580679436,3.0,3.0
+Q051,olive oil,oracle,4,1aab1b4d-fb58-5b00-9919-84084d1ada3e,listing,"Petroleum oils and oils from bituminous minerals, not crude",9.151553871926282,,
+Q051,olive oil,oracle,5,3e22a126-ba19-553f-86bc-c04c473b65fa,listing,"Petroleum oils and oils from bituminous minerals, not crude",9.151553871926282,,
+Q051,olive oil,oracle,6,63b38ba7-a13a-565c-b88d-86359d86cd63,listing,"Petroleum oils and oils from bituminous minerals, not crude",9.151553871926282,,
+Q051,olive oil,oracle,7,0190cd33-e8dd-57e9-8961-84e11f074992,listing,Oils,9.025684553760966,0.0,0.0
+Q051,olive oil,oracle,8,183d2821-623b-55a5-bbad-449930ab3d5c,listing,Oils,9.025684553760966,0.0,0.0
+Q051,olive oil,oracle,9,661b9304-5135-536d-95c2-d977cfa35187,listing,Oils,9.025684553760966,0.0,0.0
+Q051,olive oil,oracle,10,ca86cac2-c0d0-53d0-bbf8-8a2bf49b7322,listing,Oils,9.025684553760966,0.0,0.0
+Q051,olive oil,raw,1,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,17.549873763265847,,
+Q051,olive oil,raw,2,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",9.048022160289758,,
+Q051,olive oil,raw,3,6299ba56-be7b-5744-a9c8-a3ebf407e085,product,Oils,8.925044244397881,,
+Q051,olive oil,raw,4,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,7.657205973053164,,
+Q051,olive oil,raw,5,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,7.349650547791623,,
+Q051,olive oil,raw,6,4f26db9b-a5f7-5a9d-afb3-b4e7b886f4f4,product,Oil-cake and other solid residues,7.316684873892472,,
+Q051,olive oil,raw,7,c1208671-9194-568b-8c4c-34ae6e85116b,product,Liquid refined fixed vegetable oil,6.475368340478163,,
+Q051,olive oil,raw,8,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,4.0939572876114,,
+Q051,olive oil,raw,9,5b551003-6ceb-5449-a38c-1a04516185bf,product,Machinery,3.3240076965766296,,
+Q051,olive oil,raw,10,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,3.1338109530575866,,
+Q053,steel pipes,oracle,1,2dd72786-7f05-5610-9397-e2308cfee6c8,listing,Seamless steel line pipe sold by linear length,14.91099816874029,3.0,3.0
+Q053,steel pipes,oracle,2,aa0c8377-dcab-5afe-9655-f9ba57526e90,listing,Seamless steel line pipe sold by linear length,14.91099816874029,3.0,3.0
+Q053,steel pipes,oracle,3,f8fc3678-67aa-5198-b12d-89a5198fcd95,listing,Seamless steel line pipe sold by linear length,14.91099816874029,3.0,3.0
+Q053,steel pipes,oracle,4,6e9533ea-511a-5340-886c-00f674d266d7,listing,Welded circular steel tube sold by linear length,10.692196771450256,3.0,3.0
+Q053,steel pipes,oracle,5,c00d1c66-6967-5fc6-af4b-2ee51b25d3c8,listing,Welded circular steel tube sold by linear length,10.692196771450256,3.0,3.0
+Q053,steel pipes,oracle,6,fa6ac780-a784-58ae-a32a-3ad51e671803,listing,Welded circular steel tube sold by linear length,10.692196771450256,3.0,3.0
+Q053,steel pipes,oracle,7,14e50e4e-4561-5554-90e0-436ab6bf8bb9,listing,Iron or steel,7.293669139196734,,
+Q053,steel pipes,oracle,8,2cbfcc46-654a-5807-a49e-fc478636ea0e,listing,Iron or steel,7.293669139196734,,
+Q053,steel pipes,oracle,9,8b6cf56d-f451-5b4e-b37a-6c7583f1e94e,listing,Iron or steel,7.293669139196734,,
+Q053,steel pipes,oracle,10,e3c305d2-8adf-5047-b091-c82484a34d1c,listing,Iron or steel,7.293669139196734,,
+Q053,steel pipes,raw,1,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,14.511395177197222,,
+Q053,steel pipes,raw,2,0a784c38-179b-5597-b995-d67a607289fd,product,Welded circular steel tube sold by linear length,10.547226691310499,,
+Q053,steel pipes,raw,3,031a61bc-77cb-58c0-a255-17528b0ca19c,product,Iron or steel,7.285984350594625,,
+Q053,steel pipes,raw,4,997469a3-1db7-5e45-a5e0-076e2ff7e1a8,product,Iron or steel,7.128829943550038,,
+Q053,steel pipes,raw,5,c8d28a3e-cff5-5435-ba49-35146cb2004f,product,Iron or steel,7.128829943550038,,
+Q053,steel pipes,raw,6,d59eec52-a906-5424-8acb-c7c79fa047ce,product,Iron or steel,7.09159060988968,,
+Q053,steel pipes,raw,7,7e43b65d-f16a-56c3-ac5d-99cb8bc4dd60,product,Iron or steel,7.019395161596586,,
+Q053,steel pipes,raw,8,16af68fc-b195-5bf7-86c8-96c581443c27,product,One threaded steel bolt,6.584163215733527,,
+Q053,steel pipes,raw,9,aeeba0fe-57b8-5431-b470-0686b1b8f3d2,product,Vehicles,4.500444443126833,,
+Q053,steel pipes,raw,10,2fe05f82-3ceb-5d79-a0e1-2ee217498308,product,Copper,4.224513072307702,,
+Q055,fish caught at sea and sold frozen such as skipjack,oracle,1,dcaa0ff1-a443-5c28-9680-759c347d5a27,product,Fish,19.086097832549676,3.0,3.0
+Q055,fish caught at sea and sold frozen such as skipjack,oracle,2,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,14.166826288209117,2.0,2.0
+Q055,fish caught at sea and sold frozen such as skipjack,oracle,3,3d65383f-aabb-563a-9a7a-19310e792398,product,Fish,13.95487336923508,2.0,2.0
+Q055,fish caught at sea and sold frozen such as skipjack,oracle,4,3c875ff4-bff4-5a8c-8d4d-1115b1e18877,product,Glues or adhesives,5.67133995007891,,
+Q055,fish caught at sea and sold frozen such as skipjack,oracle,5,3a01518c-509a-5295-8c25-7708a2ec967a,product,Meat and edible offal,5.465130039478293,,
+Q055,fish caught at sea and sold frozen such as skipjack,oracle,6,09b031cb-d5a2-5037-8a08-3c9025f91c7a,product,Lead,4.776834389955321,,
+Q055,fish caught at sea and sold frozen such as skipjack,oracle,7,cb547c16-deda-566a-8d7e-cd54cc03415e,product,Animal products,4.494771669907852,,
+Q055,fish caught at sea and sold frozen such as skipjack,oracle,8,1dc86e2c-5af4-5a0d-9cd1-764e97296870,product,Meat,3.766526658668152,0.0,0.0
+Q055,fish caught at sea and sold frozen such as skipjack,oracle,9,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,3.648650899495443,,
+Q055,fish caught at sea and sold frozen such as skipjack,oracle,10,28eb4a9f-7159-5534-847a-b1929f3d1d0b,product,Vegetable preparations,3.5025003730671243,,
+Q055,fish caught at sea and sold frozen such as skipjack,raw,1,dcaa0ff1-a443-5c28-9680-759c347d5a27,product,Fish,19.086097832549676,3.0,3.0
+Q055,fish caught at sea and sold frozen such as skipjack,raw,2,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,14.166826288209117,2.0,2.0
+Q055,fish caught at sea and sold frozen such as skipjack,raw,3,3d65383f-aabb-563a-9a7a-19310e792398,product,Fish,13.95487336923508,2.0,2.0
+Q055,fish caught at sea and sold frozen such as skipjack,raw,4,3c875ff4-bff4-5a8c-8d4d-1115b1e18877,product,Glues or adhesives,5.67133995007891,,
+Q055,fish caught at sea and sold frozen such as skipjack,raw,5,3a01518c-509a-5295-8c25-7708a2ec967a,product,Meat and edible offal,5.465130039478293,,
+Q055,fish caught at sea and sold frozen such as skipjack,raw,6,09b031cb-d5a2-5037-8a08-3c9025f91c7a,product,Lead,4.776834389955321,,
+Q055,fish caught at sea and sold frozen such as skipjack,raw,7,cb547c16-deda-566a-8d7e-cd54cc03415e,product,Animal products,4.494771669907852,,
+Q055,fish caught at sea and sold frozen such as skipjack,raw,8,1dc86e2c-5af4-5a0d-9cd1-764e97296870,product,Meat,3.766526658668152,0.0,0.0
+Q055,fish caught at sea and sold frozen such as skipjack,raw,9,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,3.648650899495443,,
+Q055,fish caught at sea and sold frozen such as skipjack,raw,10,28eb4a9f-7159-5534-847a-b1929f3d1d0b,product,Vegetable preparations,3.5025003730671243,,
+Q056,a drink made by pressing fruit with no alcohol,oracle,1,0c575a57-9620-5bd2-86f3-95647734ee23,product,Data processing machinery,13.155887953333085,,
+Q056,a drink made by pressing fruit with no alcohol,oracle,2,bace99e3-8711-55b3-a016-63452cb6da86,product,Alcohols,13.05731302452589,,
+Q056,a drink made by pressing fruit with no alcohol,oracle,3,53a080b9-0b3e-5c77-91c5-0eefa269fa19,product,Data processing machinery,10.477722874068855,,
+Q056,a drink made by pressing fruit with no alcohol,oracle,4,39d09e3a-4818-5d46-9577-231ac29143e1,product,"Fruit, edible",10.240252020135985,,
+Q056,a drink made by pressing fruit with no alcohol,oracle,5,b5f54395-7cf1-5808-ab2c-164c1c2f608e,product,One mounting bracket for an automatic data-processing unit,9.275569908699566,,
+Q056,a drink made by pressing fruit with no alcohol,oracle,6,ac95a584-24f8-5547-871c-b0939419ba4a,product,"Plants and parts (including seeds and fruits) n.e.s. in heading no. 1211, used primarily in perfumery, pharmacy or for insecticidal, fungicidal purposes",8.941766943282017,,
+Q056,a drink made by pressing fruit with no alcohol,oracle,7,dab5d323-9dbb-5939-bf05-51e76200ec82,product,One decorative article made with reconstructed stone,8.225457113568932,,
+Q056,a drink made by pressing fruit with no alcohol,oracle,8,40c4134c-0683-56c5-a8b6-27d2874417e7,product,"Fruit, edible",7.944607283581997,0.0,0.0
+Q056,a drink made by pressing fruit with no alcohol,oracle,9,c6c364ac-3e05-541f-853e-50eca060ee38,product,"Fruit, edible",7.944607283581997,,
+Q056,a drink made by pressing fruit with no alcohol,oracle,10,78c5f676-d1dc-5d54-b5bb-0e6ccf4b3354,product,Continuous made-up textile cord sold by length,7.753584602539935,,
+Q056,a drink made by pressing fruit with no alcohol,raw,1,0c575a57-9620-5bd2-86f3-95647734ee23,product,Data processing machinery,13.155887953333085,,
+Q056,a drink made by pressing fruit with no alcohol,raw,2,bace99e3-8711-55b3-a016-63452cb6da86,product,Alcohols,13.05731302452589,,
+Q056,a drink made by pressing fruit with no alcohol,raw,3,53a080b9-0b3e-5c77-91c5-0eefa269fa19,product,Data processing machinery,10.477722874068855,,
+Q056,a drink made by pressing fruit with no alcohol,raw,4,39d09e3a-4818-5d46-9577-231ac29143e1,product,"Fruit, edible",10.240252020135985,,
+Q056,a drink made by pressing fruit with no alcohol,raw,5,b5f54395-7cf1-5808-ab2c-164c1c2f608e,product,One mounting bracket for an automatic data-processing unit,9.275569908699566,,
+Q056,a drink made by pressing fruit with no alcohol,raw,6,ac95a584-24f8-5547-871c-b0939419ba4a,product,"Plants and parts (including seeds and fruits) n.e.s. in heading no. 1211, used primarily in perfumery, pharmacy or for insecticidal, fungicidal purposes",8.941766943282017,,
+Q056,a drink made by pressing fruit with no alcohol,raw,7,dab5d323-9dbb-5939-bf05-51e76200ec82,product,One decorative article made with reconstructed stone,8.225457113568932,,
+Q056,a drink made by pressing fruit with no alcohol,raw,8,40c4134c-0683-56c5-a8b6-27d2874417e7,product,"Fruit, edible",7.944607283581997,0.0,0.0
+Q056,a drink made by pressing fruit with no alcohol,raw,9,c6c364ac-3e05-541f-853e-50eca060ee38,product,"Fruit, edible",7.944607283581997,,
+Q056,a drink made by pressing fruit with no alcohol,raw,10,78c5f676-d1dc-5d54-b5bb-0e6ccf4b3354,product,Continuous made-up textile cord sold by length,7.753584602539935,,
+Q057,things you use to brush your teeth,oracle,1,03ee455f-e008-5476-8010-7c406f4e4ed9,product,Brushes,10.622113745202029,3.0,3.0
+Q057,things you use to brush your teeth,oracle,2,a06a268f-fc86-5460-86c4-aab45fe679b0,product,"Brooms, brushes, mops, feather dusters, squeegees, hand operated mechanical floor sweepers",9.44149044055502,1.0,1.0
+Q057,things you use to brush your teeth,oracle,3,2587ff38-2f86-529a-ab85-2d4828eb1e4c,product,Dry food-use flavouring mixture,4.911977483710243,,
+Q057,things you use to brush your teeth,oracle,4,05db6e0e-e17f-5382-a3a1-4576481563b6,product,Vehicles,3.938787173239827,,
+Q057,things you use to brush your teeth,oracle,5,fea25582-c995-5b4d-9fce-5ef638f51417,product,Wood,3.938787173239827,,
+Q057,things you use to brush your teeth,oracle,6,505f8564-cf0f-5b9e-bc70-a0133a22ff2d,product,Furniture,3.8494349405700827,,
+Q057,things you use to brush your teeth,oracle,7,f7d0eaa9-7bca-5ce5-bffb-3dcf627dbbe7,product,Furniture,3.8494349405700827,,
+Q057,things you use to brush your teeth,oracle,8,793e92f5-b0ed-55d0-a437-c93b85104ba7,product,packaged hand-tool assortment,3.787091272915352,,
+Q057,things you use to brush your teeth,oracle,9,4236ba43-a883-5717-8355-3e008b77359d,product,Furniture,3.648650899495443,,
+Q057,things you use to brush your teeth,oracle,10,8560aba8-acb4-52c6-86f1-03fb96e8e4c3,product,"Basketwork, wickerwork and other articles",3.547964272832609,,
+Q057,things you use to brush your teeth,raw,1,03ee455f-e008-5476-8010-7c406f4e4ed9,product,Brushes,10.622113745202029,3.0,3.0
+Q057,things you use to brush your teeth,raw,2,a06a268f-fc86-5460-86c4-aab45fe679b0,product,"Brooms, brushes, mops, feather dusters, squeegees, hand operated mechanical floor sweepers",9.44149044055502,1.0,1.0
+Q057,things you use to brush your teeth,raw,3,2587ff38-2f86-529a-ab85-2d4828eb1e4c,product,Dry food-use flavouring mixture,4.911977483710243,,
+Q057,things you use to brush your teeth,raw,4,05db6e0e-e17f-5382-a3a1-4576481563b6,product,Vehicles,3.938787173239827,,
+Q057,things you use to brush your teeth,raw,5,fea25582-c995-5b4d-9fce-5ef638f51417,product,Wood,3.938787173239827,,
+Q057,things you use to brush your teeth,raw,6,505f8564-cf0f-5b9e-bc70-a0133a22ff2d,product,Furniture,3.8494349405700827,,
+Q057,things you use to brush your teeth,raw,7,f7d0eaa9-7bca-5ce5-bffb-3dcf627dbbe7,product,Furniture,3.8494349405700827,,
+Q057,things you use to brush your teeth,raw,8,793e92f5-b0ed-55d0-a437-c93b85104ba7,product,packaged hand-tool assortment,3.787091272915352,,
+Q057,things you use to brush your teeth,raw,9,4236ba43-a883-5717-8355-3e008b77359d,product,Furniture,3.648650899495443,,
+Q057,things you use to brush your teeth,raw,10,8560aba8-acb4-52c6-86f1-03fb96e8e4c3,product,"Basketwork, wickerwork and other articles",3.547964272832609,,
+Q058,diapers for infants,oracle,1,cd713813-dc05-53c2-9c1d-385fbdca7970,product,One replacement tripod adapter for surveying equipment,5.330067343578178,,
+Q058,diapers for infants,oracle,2,d36399d5-9e55-5574-84e0-4ad9e60f808f,product,Equipment for outdoor games and recreation n.e.s. in heading no. 9506,4.876486999200802,,
+Q058,diapers for infants,oracle,3,ac95a584-24f8-5547-871c-b0939419ba4a,product,"Plants and parts (including seeds and fruits) n.e.s. in heading no. 1211, used primarily in perfumery, pharmacy or for insecticidal, fungicidal purposes",3.7586094137505244,,
+Q058,diapers for infants,oracle,4,b5f54395-7cf1-5808-ab2c-164c1c2f608e,product,One mounting bracket for an automatic data-processing unit,3.358367041447049,,
+Q058,diapers for infants,oracle,5,2af96761-3e6b-5739-af71-a39c53d29c79,product,"Flowers, cut",2.182374594036991,,
+Q058,diapers for infants,oracle,6,e95c3d2a-a903-5eb7-86b4-41a8532d8700,product,"Tools, interchangeable",2.1543117801012333,,
+Q058,diapers for infants,oracle,7,550686b9-8710-58cd-9842-47824c4db417,product,Engines,2.126961514300204,,
+Q058,diapers for infants,oracle,8,717c6446-41d6-54ca-a59a-4725b9b72220,product,Electrical apparatus,2.113545159612867,,
+Q058,diapers for infants,oracle,9,8fd795a7-0705-5489-ae35-73b6a7c97206,product,Containers,2.113545159612867,,
+Q058,diapers for infants,oracle,10,2f58cd1d-069a-5b69-b313-25a254daf728,product,Games,2.0872138869245345,,
+Q058,diapers for infants,raw,1,cd713813-dc05-53c2-9c1d-385fbdca7970,product,One replacement tripod adapter for surveying equipment,5.330067343578178,,
+Q058,diapers for infants,raw,2,d36399d5-9e55-5574-84e0-4ad9e60f808f,product,Equipment for outdoor games and recreation n.e.s. in heading no. 9506,4.876486999200802,,
+Q058,diapers for infants,raw,3,ac95a584-24f8-5547-871c-b0939419ba4a,product,"Plants and parts (including seeds and fruits) n.e.s. in heading no. 1211, used primarily in perfumery, pharmacy or for insecticidal, fungicidal purposes",3.7586094137505244,,
+Q058,diapers for infants,raw,4,b5f54395-7cf1-5808-ab2c-164c1c2f608e,product,One mounting bracket for an automatic data-processing unit,3.358367041447049,,
+Q058,diapers for infants,raw,5,2af96761-3e6b-5739-af71-a39c53d29c79,product,"Flowers, cut",2.182374594036991,,
+Q058,diapers for infants,raw,6,e95c3d2a-a903-5eb7-86b4-41a8532d8700,product,"Tools, interchangeable",2.1543117801012333,,
+Q058,diapers for infants,raw,7,550686b9-8710-58cd-9842-47824c4db417,product,Engines,2.126961514300204,,
+Q058,diapers for infants,raw,8,717c6446-41d6-54ca-a59a-4725b9b72220,product,Electrical apparatus,2.113545159612867,,
+Q058,diapers for infants,raw,9,8fd795a7-0705-5489-ae35-73b6a7c97206,product,Containers,2.113545159612867,,
+Q058,diapers for infants,raw,10,2f58cd1d-069a-5b69-b313-25a254daf728,product,Games,2.0872138869245345,,
+Q059,bags that women carry on the shoulder,oracle,1,14b93f3b-2c1c-5d40-9350-a8976b6afbb1,product,Artificial parts of the body,6.396835108922705,,
+Q059,bags that women carry on the shoulder,oracle,2,9e2be5bc-d0d3-523f-90c0-75dfaba78580,product,"False beards, eyebrows and eyelashes, switches and the like",5.671500944230122,,
+Q059,bags that women carry on the shoulder,oracle,3,01a27ff7-a35c-5ed5-8b53-f3a34f59b6cf,product,Garments,5.23624639693878,,
+Q059,bags that women carry on the shoulder,oracle,4,4188b073-a23d-54b8-9350-d718a0038e24,product,Precious-metal-clad material sold by net mass,5.138056388166031,,
+Q059,bags that women carry on the shoulder,oracle,5,95ee66fa-d656-5c78-b64a-65338931abc4,product,"Wigs, false beards, eyebrows and eyelashes, switches and the like and other articles n.e.s",4.956688056881596,,
+Q059,bags that women carry on the shoulder,oracle,6,27f1036f-cdca-5a67-8d6e-a5cc92cb2d1a,product,Cases and containers,3.9920170720433323,3.0,3.0
+Q059,bags that women carry on the shoulder,oracle,7,3b904b34-22a0-5d55-957d-50296a7c6f2f,product,Cases and containers,3.956007563579524,3.0,3.0
+Q059,bags that women carry on the shoulder,oracle,8,baf55696-1623-5e9a-8576-ecb602a6310a,product,Cases and containers,3.885902926354377,3.0,3.0
+Q059,bags that women carry on the shoulder,oracle,9,db6a6665-d250-5442-977e-0b1c7fadccbd,product,Adhesives,3.779326937816102,,
+Q059,bags that women carry on the shoulder,oracle,10,f8028209-ab2c-5260-a80b-45aa633361ad,product,Dresses,3.779326937816102,,
+Q059,bags that women carry on the shoulder,raw,1,14b93f3b-2c1c-5d40-9350-a8976b6afbb1,product,Artificial parts of the body,6.396835108922705,,
+Q059,bags that women carry on the shoulder,raw,2,9e2be5bc-d0d3-523f-90c0-75dfaba78580,product,"False beards, eyebrows and eyelashes, switches and the like",5.671500944230122,,
+Q059,bags that women carry on the shoulder,raw,3,01a27ff7-a35c-5ed5-8b53-f3a34f59b6cf,product,Garments,5.23624639693878,,
+Q059,bags that women carry on the shoulder,raw,4,4188b073-a23d-54b8-9350-d718a0038e24,product,Precious-metal-clad material sold by net mass,5.138056388166031,,
+Q059,bags that women carry on the shoulder,raw,5,95ee66fa-d656-5c78-b64a-65338931abc4,product,"Wigs, false beards, eyebrows and eyelashes, switches and the like and other articles n.e.s",4.956688056881596,,
+Q059,bags that women carry on the shoulder,raw,6,27f1036f-cdca-5a67-8d6e-a5cc92cb2d1a,product,Cases and containers,3.9920170720433323,3.0,3.0
+Q059,bags that women carry on the shoulder,raw,7,3b904b34-22a0-5d55-957d-50296a7c6f2f,product,Cases and containers,3.956007563579524,3.0,3.0
+Q059,bags that women carry on the shoulder,raw,8,baf55696-1623-5e9a-8576-ecb602a6310a,product,Cases and containers,3.885902926354377,3.0,3.0
+Q059,bags that women carry on the shoulder,raw,9,db6a6665-d250-5442-977e-0b1c7fadccbd,product,Adhesives,3.779326937816102,,
+Q059,bags that women carry on the shoulder,raw,10,f8028209-ab2c-5260-a80b-45aa633361ad,product,Dresses,3.779326937816102,,
+Q062,hard hat to protect workers' heads,oracle,1,9247ac77-4c51-5118-8b23-2a92461c711c,product,"Head-bands, linings, covers, hat foundations, hat frames, peaks and chinstraps",20.64211867269483,,
+Q062,hard hat to protect workers' heads,oracle,2,c7cf6a68-ec85-5b41-bf26-2a9197469e12,product,One knitted textile hat,8.687157383874542,0.0,0.0
+Q062,hard hat to protect workers' heads,oracle,3,cb547c16-deda-566a-8d7e-cd54cc03415e,product,Animal products,8.406875983736569,,
+Q062,hard hat to protect workers' heads,oracle,4,79214f32-66c5-5d16-9de0-97b77b903f31,product,Soap and organic surface-active products,7.340340058019477,,
+Q062,hard hat to protect workers' heads,oracle,5,88a69a77-5992-556d-9fab-697d34663fac,product,Meat preparations,4.599443154018353,,
+Q062,hard hat to protect workers' heads,oracle,6,50b60ebe-624f-5179-8c3f-bf92e973408b,product,Rubber,4.348234842517801,,
+Q062,hard hat to protect workers' heads,oracle,7,2a214ea9-582c-59f0-99e0-ef44a7fb68cf,product,Rubber,4.30554653180627,,
+Q062,hard hat to protect workers' heads,oracle,8,c1ca5e74-30d8-5ecd-9b58-93c0c5c9c421,product,Continuous noncellular vulcanised rubber profile,4.2636882478603235,,
+Q062,hard hat to protect workers' heads,oracle,9,05db6e0e-e17f-5382-a3a1-4576481563b6,product,Vehicles,3.938787173239827,,
+Q062,hard hat to protect workers' heads,oracle,10,fea25582-c995-5b4d-9fce-5ef638f51417,product,Wood,3.938787173239827,,
+Q062,hard hat to protect workers' heads,raw,1,9247ac77-4c51-5118-8b23-2a92461c711c,product,"Head-bands, linings, covers, hat foundations, hat frames, peaks and chinstraps",20.64211867269483,,
+Q062,hard hat to protect workers' heads,raw,2,c7cf6a68-ec85-5b41-bf26-2a9197469e12,product,One knitted textile hat,8.687157383874542,0.0,0.0
+Q062,hard hat to protect workers' heads,raw,3,cb547c16-deda-566a-8d7e-cd54cc03415e,product,Animal products,8.406875983736569,,
+Q062,hard hat to protect workers' heads,raw,4,79214f32-66c5-5d16-9de0-97b77b903f31,product,Soap and organic surface-active products,7.340340058019477,,
+Q062,hard hat to protect workers' heads,raw,5,88a69a77-5992-556d-9fab-697d34663fac,product,Meat preparations,4.599443154018353,,
+Q062,hard hat to protect workers' heads,raw,6,50b60ebe-624f-5179-8c3f-bf92e973408b,product,Rubber,4.348234842517801,,
+Q062,hard hat to protect workers' heads,raw,7,2a214ea9-582c-59f0-99e0-ef44a7fb68cf,product,Rubber,4.30554653180627,,
+Q062,hard hat to protect workers' heads,raw,8,c1ca5e74-30d8-5ecd-9b58-93c0c5c9c421,product,Continuous noncellular vulcanised rubber profile,4.2636882478603235,,
+Q062,hard hat to protect workers' heads,raw,9,05db6e0e-e17f-5382-a3a1-4576481563b6,product,Vehicles,3.938787173239827,,
+Q062,hard hat to protect workers' heads,raw,10,fea25582-c995-5b4d-9fce-5ef638f51417,product,Wood,3.938787173239827,,
+Q063,food for pet cats and dogs,oracle,1,2adb3f93-4abe-522c-aeef-41c25357965f,product,Dog or cat food,28.269659665128305,3.0,3.0
+Q063,food for pet cats and dogs,oracle,2,ebd9d552-4455-5183-ab05-a5b0ac33ae79,product,Dog or cat food,28.127004218451336,3.0,3.0
+Q063,food for pet cats and dogs,oracle,3,686f19e9-6862-569b-8e92-b10e1175228e,product,Food preparations,9.689514444952497,0.0,0.0
+Q063,food for pet cats and dogs,oracle,4,5cd1fbd7-0db0-5542-a747-cfed9435ac73,product,Chocolate and other food preparations containing cocoa,9.412832686349608,0.0,0.0
+Q063,food for pet cats and dogs,oracle,5,80d6e48c-c397-5905-9e7b-e65d2f1a0b8a,product,Chocolate and other food preparations containing cocoa,9.194099214877532,0.0,0.0
+Q063,food for pet cats and dogs,oracle,6,cd860f77-fa0b-5a33-81cd-921b3a4f850b,product,Chocolate and other food preparations containing cocoa,9.160100682782817,0.0,0.0
+Q063,food for pet cats and dogs,oracle,7,f879d3a5-dc5a-5076-bd9f-b0e21e11b62c,product,Food preparations,8.78023576469192,0.0,0.0
+Q063,food for pet cats and dogs,oracle,8,1ac2d4df-f160-5ce9-b6be-0aa03810a538,product,Food preparations,8.225639497895697,0.0,0.0
+Q063,food for pet cats and dogs,oracle,9,e43fef79-aeda-5f37-802b-74793fba6f28,product,Food preparations,8.19235985852424,0.0,0.0
+Q063,food for pet cats and dogs,oracle,10,6b3f81a3-027e-5ce5-83a3-310aa9651550,product,Homogenised composite food preparations,8.099066447438954,0.0,0.0
+Q063,food for pet cats and dogs,raw,1,2adb3f93-4abe-522c-aeef-41c25357965f,product,Dog or cat food,28.269659665128305,3.0,3.0
+Q063,food for pet cats and dogs,raw,2,ebd9d552-4455-5183-ab05-a5b0ac33ae79,product,Dog or cat food,28.127004218451336,3.0,3.0
+Q063,food for pet cats and dogs,raw,3,686f19e9-6862-569b-8e92-b10e1175228e,product,Food preparations,9.689514444952497,0.0,0.0
+Q063,food for pet cats and dogs,raw,4,5cd1fbd7-0db0-5542-a747-cfed9435ac73,product,Chocolate and other food preparations containing cocoa,9.412832686349608,0.0,0.0
+Q063,food for pet cats and dogs,raw,5,80d6e48c-c397-5905-9e7b-e65d2f1a0b8a,product,Chocolate and other food preparations containing cocoa,9.194099214877532,0.0,0.0
+Q063,food for pet cats and dogs,raw,6,cd860f77-fa0b-5a33-81cd-921b3a4f850b,product,Chocolate and other food preparations containing cocoa,9.160100682782817,0.0,0.0
+Q063,food for pet cats and dogs,raw,7,f879d3a5-dc5a-5076-bd9f-b0e21e11b62c,product,Food preparations,8.78023576469192,0.0,0.0
+Q063,food for pet cats and dogs,raw,8,1ac2d4df-f160-5ce9-b6be-0aa03810a538,product,Food preparations,8.225639497895697,0.0,0.0
+Q063,food for pet cats and dogs,raw,9,e43fef79-aeda-5f37-802b-74793fba6f28,product,Food preparations,8.19235985852424,0.0,0.0
+Q063,food for pet cats and dogs,raw,10,6b3f81a3-027e-5ce5-83a3-310aa9651550,product,Homogenised composite food preparations,8.099066447438954,0.0,0.0
+Q064,metal screws and bolts to hold things together,oracle,1,16af68fc-b195-5bf7-86c8-96c581443c27,product,One threaded steel bolt,15.531782081540133,3.0,3.0
+Q064,metal screws and bolts to hold things together,oracle,2,4188b073-a23d-54b8-9350-d718a0038e24,product,Precious-metal-clad material sold by net mass,11.241250895138403,,
+Q064,metal screws and bolts to hold things together,oracle,3,b5059fed-a12c-59c5-9681-383488ba4aea,product,One fictional unbranded precious-metal pendant,9.075149074983711,,
+Q064,metal screws and bolts to hold things together,oracle,4,e1669450-7dff-51b4-a0a3-c642c6bb3923,product,Continuous flexible base-metal tubing,7.5498283370844455,,
+Q064,metal screws and bolts to hold things together,oracle,5,ae7f43e4-a4fc-511b-92fa-a58f6889c8a4,product,Clasps and frames with clasps,5.628798113751106,,
+Q064,metal screws and bolts to hold things together,oracle,6,7785ec23-28a3-58b5-b7b3-42116adc7b90,product,"Mountings, fittings and similar articles",5.583923611293134,,
+Q064,metal screws and bolts to hold things together,oracle,7,8560aba8-acb4-52c6-86f1-03fb96e8e4c3,product,"Basketwork, wickerwork and other articles",5.433682037716041,,
+Q064,metal screws and bolts to hold things together,oracle,8,03cf1165-c3dd-5db3-ad01-50102576a94c,product,"Basketwork, wickerwork and other articles",5.360114274151646,,
+Q064,metal screws and bolts to hold things together,oracle,9,05db6e0e-e17f-5382-a3a1-4576481563b6,product,Vehicles,4.60872927713087,,
+Q064,metal screws and bolts to hold things together,oracle,10,b0d0640d-6daf-502c-aad2-89389853f9fe,product,Jewellery,4.585964174868982,,
+Q064,metal screws and bolts to hold things together,raw,1,16af68fc-b195-5bf7-86c8-96c581443c27,product,One threaded steel bolt,15.531782081540133,3.0,3.0
+Q064,metal screws and bolts to hold things together,raw,2,4188b073-a23d-54b8-9350-d718a0038e24,product,Precious-metal-clad material sold by net mass,11.241250895138403,,
+Q064,metal screws and bolts to hold things together,raw,3,b5059fed-a12c-59c5-9681-383488ba4aea,product,One fictional unbranded precious-metal pendant,9.075149074983711,,
+Q064,metal screws and bolts to hold things together,raw,4,e1669450-7dff-51b4-a0a3-c642c6bb3923,product,Continuous flexible base-metal tubing,7.5498283370844455,,
+Q064,metal screws and bolts to hold things together,raw,5,ae7f43e4-a4fc-511b-92fa-a58f6889c8a4,product,Clasps and frames with clasps,5.628798113751106,,
+Q064,metal screws and bolts to hold things together,raw,6,7785ec23-28a3-58b5-b7b3-42116adc7b90,product,"Mountings, fittings and similar articles",5.583923611293134,,
+Q064,metal screws and bolts to hold things together,raw,7,8560aba8-acb4-52c6-86f1-03fb96e8e4c3,product,"Basketwork, wickerwork and other articles",5.433682037716041,,
+Q064,metal screws and bolts to hold things together,raw,8,03cf1165-c3dd-5db3-ad01-50102576a94c,product,"Basketwork, wickerwork and other articles",5.360114274151646,,
+Q064,metal screws and bolts to hold things together,raw,9,05db6e0e-e17f-5382-a3a1-4576481563b6,product,Vehicles,4.60872927713087,,
+Q064,metal screws and bolts to hold things together,raw,10,b0d0640d-6daf-502c-aad2-89389853f9fe,product,Jewellery,4.585964174868982,,
+Q066,appliance for squeezing juice from fruit,oracle,1,43b5c891-1fa9-5f02-aa0a-af6982843059,product,Electro-mechanical domestic appliances,15.973716009678657,3.0,3.0
+Q066,appliance for squeezing juice from fruit,oracle,2,5bd0e208-c218-5af4-98b7-21f72628c6fa,product,Unfermented mixed fruit juice,13.051556003575346,,
+Q066,appliance for squeezing juice from fruit,oracle,3,e5ad864d-8a30-59a5-9cc9-d3d6edfff608,product,Optical instruments and appliances,10.21890175969363,,
+Q066,appliance for squeezing juice from fruit,oracle,4,ac95a584-24f8-5547-871c-b0939419ba4a,product,"Plants and parts (including seeds and fruits) n.e.s. in heading no. 1211, used primarily in perfumery, pharmacy or for insecticidal, fungicidal purposes",8.96155532572554,,
+Q066,appliance for squeezing juice from fruit,oracle,5,39d09e3a-4818-5d46-9577-231ac29143e1,product,"Fruit, edible",8.911907376419965,,
+Q066,appliance for squeezing juice from fruit,oracle,6,dc4e3239-f1ab-5d0a-9d3c-fd19e75eb966,product,Machines and mechanical appliances,8.595051554287124,,
+Q066,appliance for squeezing juice from fruit,oracle,7,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",8.37936430044282,,
+Q066,appliance for squeezing juice from fruit,oracle,8,40c4134c-0683-56c5-a8b6-27d2874417e7,product,"Fruit, edible",7.944607283581997,,
+Q066,appliance for squeezing juice from fruit,oracle,9,c6c364ac-3e05-541f-853e-50eca060ee38,product,"Fruit, edible",7.944607283581997,,
+Q066,appliance for squeezing juice from fruit,oracle,10,e3c60d59-70a5-59dd-9c3c-5151a01308de,product,Non-alcoholic beverages,7.637319157205646,,
+Q067,string instrument played with a bow,oracle,1,858b0590-ff96-5e24-9de3-aeb20e1d8515,product,Musical instruments,28.304337487452685,3.0,3.0
+Q067,string instrument played with a bow,oracle,2,7d809d10-dd96-52e0-bb86-e5e8671dbfba,product,Musical instruments,27.336801555984096,1.0,1.0
+Q067,string instrument played with a bow,oracle,3,e5ad864d-8a30-59a5-9cc9-d3d6edfff608,product,Optical instruments and appliances,8.26131172033941,,
+Q067,string instrument played with a bow,oracle,4,59736395-b5c4-5ff6-b8c0-03e9bc12d6af,product,Regulating or controlling instruments and apparatus,7.9595058575934825,,
+Q067,string instrument played with a bow,oracle,5,ae7f43e4-a4fc-511b-92fa-a58f6889c8a4,product,Clasps and frames with clasps,6.61820629702744,,
+Q067,string instrument played with a bow,oracle,6,17707b8b-773e-5965-8aaf-f8861228e4bc,product,Wrist-watches,4.4328505238748885,,
+Q067,string instrument played with a bow,oracle,7,88aac81f-50b5-5465-8cab-80515addf28b,product,Connector-fitted insulated conductor quoted by supplied linear length,4.4328505238748885,,
+Q067,string instrument played with a bow,oracle,8,062d161f-9859-5783-b620-72f9b6be5be3,product,One shaped granite decorative article,4.344949534254617,,
+Q067,string instrument played with a bow,oracle,9,0c575a57-9620-5bd2-86f3-95647734ee23,product,Data processing machinery,4.344949534254617,,
+Q067,string instrument played with a bow,oracle,10,7bf512de-5135-51ac-89a9-02a5617bc785,product,Wrist-watches,4.344949534254617,,
+Q067,string instrument played with a bow,raw,1,858b0590-ff96-5e24-9de3-aeb20e1d8515,product,Musical instruments,28.304337487452685,3.0,3.0
+Q067,string instrument played with a bow,raw,2,7d809d10-dd96-52e0-bb86-e5e8671dbfba,product,Musical instruments,27.336801555984096,1.0,1.0
+Q067,string instrument played with a bow,raw,3,e5ad864d-8a30-59a5-9cc9-d3d6edfff608,product,Optical instruments and appliances,8.26131172033941,,
+Q067,string instrument played with a bow,raw,4,59736395-b5c4-5ff6-b8c0-03e9bc12d6af,product,Regulating or controlling instruments and apparatus,7.9595058575934825,,
+Q067,string instrument played with a bow,raw,5,ae7f43e4-a4fc-511b-92fa-a58f6889c8a4,product,Clasps and frames with clasps,6.61820629702744,,
+Q067,string instrument played with a bow,raw,6,17707b8b-773e-5965-8aaf-f8861228e4bc,product,Wrist-watches,4.4328505238748885,,
+Q067,string instrument played with a bow,raw,7,88aac81f-50b5-5465-8cab-80515addf28b,product,Connector-fitted insulated conductor quoted by supplied linear length,4.4328505238748885,,
+Q067,string instrument played with a bow,raw,8,062d161f-9859-5783-b620-72f9b6be5be3,product,One shaped granite decorative article,4.344949534254617,,
+Q067,string instrument played with a bow,raw,9,0c575a57-9620-5bd2-86f3-95647734ee23,product,Data processing machinery,4.344949534254617,,
+Q067,string instrument played with a bow,raw,10,7bf512de-5135-51ac-89a9-02a5617bc785,product,Wrist-watches,4.344949534254617,,
+Q068,liquid that stops a car engine freezing in winter,oracle,1,2ccb3098-8734-55f5-940c-3c6a3c19663b,product,Anti-freezing preparations and prepared de-icing fluids,13.857121085207945,3.0,3.0
+Q068,liquid that stops a car engine freezing in winter,oracle,2,550686b9-8710-58cd-9842-47824c4db417,product,Engines,10.808817006880599,,
+Q068,liquid that stops a car engine freezing in winter,oracle,3,699bebb0-2d29-51fa-9451-1485f22ac217,product,liquid ink,8.949610357540996,,
+Q068,liquid that stops a car engine freezing in winter,oracle,4,817b914f-8738-5e3a-81d4-c1e2a68add22,product,"Pocket watches and other watches, including stop-watches",8.791218584819344,,
+Q068,liquid that stops a car engine freezing in winter,oracle,5,c1208671-9194-568b-8c4c-34ae6e85116b,product,Liquid refined fixed vegetable oil,8.443577608025503,,
+Q068,liquid that stops a car engine freezing in winter,oracle,6,c11b5042-5e4d-5c95-918f-b2898facb865,product,liquid water,7.882402475228915,,
+Q068,liquid that stops a car engine freezing in winter,oracle,7,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,7.5591252280817045,,
+Q068,liquid that stops a car engine freezing in winter,oracle,8,f54eec12-e49c-5393-92eb-c62ce55e9baf,product,Paints and varnishes,7.45610392130904,,
+Q068,liquid that stops a car engine freezing in winter,oracle,9,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,7.416317584981236,,
+Q068,liquid that stops a car engine freezing in winter,oracle,10,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,7.416317584981236,,
+Q068,liquid that stops a car engine freezing in winter,raw,1,2ccb3098-8734-55f5-940c-3c6a3c19663b,product,Anti-freezing preparations and prepared de-icing fluids,13.857121085207945,3.0,3.0
+Q068,liquid that stops a car engine freezing in winter,raw,2,550686b9-8710-58cd-9842-47824c4db417,product,Engines,10.808817006880599,,
+Q068,liquid that stops a car engine freezing in winter,raw,3,699bebb0-2d29-51fa-9451-1485f22ac217,product,liquid ink,8.949610357540996,,
+Q068,liquid that stops a car engine freezing in winter,raw,4,817b914f-8738-5e3a-81d4-c1e2a68add22,product,"Pocket watches and other watches, including stop-watches",8.791218584819344,,
+Q068,liquid that stops a car engine freezing in winter,raw,5,c1208671-9194-568b-8c4c-34ae6e85116b,product,Liquid refined fixed vegetable oil,8.443577608025503,,
+Q068,liquid that stops a car engine freezing in winter,raw,6,c11b5042-5e4d-5c95-918f-b2898facb865,product,liquid water,7.882402475228915,,
+Q068,liquid that stops a car engine freezing in winter,raw,7,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,7.5591252280817045,,
+Q068,liquid that stops a car engine freezing in winter,raw,8,f54eec12-e49c-5393-92eb-c62ce55e9baf,product,Paints and varnishes,7.45610392130904,,
+Q068,liquid that stops a car engine freezing in winter,raw,9,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,7.416317584981236,,
+Q068,liquid that stops a car engine freezing in winter,raw,10,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,7.416317584981236,,
+Q069,woven floor coverings for a living room,oracle,1,08acedc8-4665-5b8e-a27f-19555665f74b,product,Carpets and other textile floor coverings,17.823413091798926,3.0,3.0
+Q069,woven floor coverings for a living room,oracle,2,fa83b3ac-fe40-581d-bbae-1cbd4ff8ff72,product,Textile floor covering sold by measured surface,15.418450011262161,3.0,3.0
+Q069,woven floor coverings for a living room,oracle,3,27b723d1-c74d-57c5-b080-695f005d262a,product,Knotted textile floor covering sold by measured surface,14.641276813922335,3.0,3.0
+Q069,woven floor coverings for a living room,oracle,4,2af96761-3e6b-5739-af71-a39c53d29c79,product,"Flowers, cut",9.208698195626813,,
+Q069,woven floor coverings for a living room,oracle,5,a06a268f-fc86-5460-86c4-aab45fe679b0,product,"Brooms, brushes, mops, feather dusters, squeegees, hand operated mechanical floor sweepers",8.483458608443538,,
+Q069,woven floor coverings for a living room,oracle,6,d448d76f-78fa-57f5-aed1-731d9734fe73,product,"Fabrics, woven",8.240104972791766,,
+Q069,woven floor coverings for a living room,oracle,7,2ba27156-ed17-5f9f-8bbc-eb26893b6201,product,"Fabrics, woven",8.12563635889219,,
+Q069,woven floor coverings for a living room,oracle,8,e9992681-627c-52f7-8760-b63da00b323f,product,"Fabrics, woven",7.758448513702345,,
+Q069,woven floor coverings for a living room,oracle,9,2f65dbfa-d02a-5011-ad4a-3857f91438ee,product,length-sold narrow woven trim,7.471568699639442,,
+Q069,woven floor coverings for a living room,oracle,10,d9a82afe-236e-5108-bf91-4a0a802d22db,product,Perfumes and deodorizors,6.288892664981595,,
+Q069,woven floor coverings for a living room,raw,1,08acedc8-4665-5b8e-a27f-19555665f74b,product,Carpets and other textile floor coverings,17.823413091798926,3.0,3.0
+Q069,woven floor coverings for a living room,raw,2,fa83b3ac-fe40-581d-bbae-1cbd4ff8ff72,product,Textile floor covering sold by measured surface,15.418450011262161,3.0,3.0
+Q069,woven floor coverings for a living room,raw,3,27b723d1-c74d-57c5-b080-695f005d262a,product,Knotted textile floor covering sold by measured surface,14.641276813922335,3.0,3.0
+Q069,woven floor coverings for a living room,raw,4,2af96761-3e6b-5739-af71-a39c53d29c79,product,"Flowers, cut",9.208698195626813,,
+Q069,woven floor coverings for a living room,raw,5,a06a268f-fc86-5460-86c4-aab45fe679b0,product,"Brooms, brushes, mops, feather dusters, squeegees, hand operated mechanical floor sweepers",8.483458608443538,,
+Q069,woven floor coverings for a living room,raw,6,d448d76f-78fa-57f5-aed1-731d9734fe73,product,"Fabrics, woven",8.240104972791766,,
+Q069,woven floor coverings for a living room,raw,7,2ba27156-ed17-5f9f-8bbc-eb26893b6201,product,"Fabrics, woven",8.12563635889219,,
+Q069,woven floor coverings for a living room,raw,8,e9992681-627c-52f7-8760-b63da00b323f,product,"Fabrics, woven",7.758448513702345,,
+Q069,woven floor coverings for a living room,raw,9,2f65dbfa-d02a-5011-ad4a-3857f91438ee,product,length-sold narrow woven trim,7.471568699639442,,
+Q069,woven floor coverings for a living room,raw,10,d9a82afe-236e-5108-bf91-4a0a802d22db,product,Perfumes and deodorizors,6.288892664981595,,
+Q070,shoes for playing basketball and tennis,oracle,1,7c933095-6698-57fc-b913-78dd85b4d0cb,product,Sports footwear,18.0457243931411,3.0,3.0
+Q070,shoes for playing basketball and tennis,oracle,2,d85c1a4c-7dad-57f1-af90-a19b630653c9,product,Ceramic flags and paving,12.940888382519294,,
+Q070,shoes for playing basketball and tennis,oracle,3,d36399d5-9e55-5574-84e0-4ad9e60f808f,product,Equipment for outdoor games and recreation n.e.s. in heading no. 9506,6.607121367991587,,
+Q070,shoes for playing basketball and tennis,oracle,4,cd713813-dc05-53c2-9c1d-385fbdca7970,product,One replacement tripod adapter for surveying equipment,6.020759236895935,,
+Q070,shoes for playing basketball and tennis,oracle,5,ac95a584-24f8-5547-871c-b0939419ba4a,product,"Plants and parts (including seeds and fruits) n.e.s. in heading no. 1211, used primarily in perfumery, pharmacy or for insecticidal, fungicidal purposes",5.733479206179506,,
+Q070,shoes for playing basketball and tennis,oracle,6,b5f54395-7cf1-5808-ab2c-164c1c2f608e,product,One mounting bracket for an automatic data-processing unit,4.021666853476101,,
+Q070,shoes for playing basketball and tennis,oracle,7,e00b56b3-3e3e-5c33-a181-d437c6703527,product,"Boards, panels, consoles, desks and other bases",3.755401844040435,,
+Q070,shoes for playing basketball and tennis,oracle,8,e54daf5f-000d-5468-9cfc-347b4f3acbc6,product,Glass envelopes (including bulbs and tubes),3.7449070713051382,,
+Q070,shoes for playing basketball and tennis,oracle,9,d9a82afe-236e-5108-bf91-4a0a802d22db,product,Perfumes and deodorizors,3.738426954609312,,
+Q070,shoes for playing basketball and tennis,oracle,10,e5ad864d-8a30-59a5-9cc9-d3d6edfff608,product,Optical instruments and appliances,3.729679478204649,,
+Q070,shoes for playing basketball and tennis,raw,1,7c933095-6698-57fc-b913-78dd85b4d0cb,product,Sports footwear,18.0457243931411,3.0,3.0
+Q070,shoes for playing basketball and tennis,raw,2,d85c1a4c-7dad-57f1-af90-a19b630653c9,product,Ceramic flags and paving,12.940888382519294,,
+Q070,shoes for playing basketball and tennis,raw,3,d36399d5-9e55-5574-84e0-4ad9e60f808f,product,Equipment for outdoor games and recreation n.e.s. in heading no. 9506,6.607121367991587,,
+Q070,shoes for playing basketball and tennis,raw,4,cd713813-dc05-53c2-9c1d-385fbdca7970,product,One replacement tripod adapter for surveying equipment,6.020759236895935,,
+Q070,shoes for playing basketball and tennis,raw,5,ac95a584-24f8-5547-871c-b0939419ba4a,product,"Plants and parts (including seeds and fruits) n.e.s. in heading no. 1211, used primarily in perfumery, pharmacy or for insecticidal, fungicidal purposes",5.733479206179506,,
+Q070,shoes for playing basketball and tennis,raw,6,b5f54395-7cf1-5808-ab2c-164c1c2f608e,product,One mounting bracket for an automatic data-processing unit,4.021666853476101,,
+Q070,shoes for playing basketball and tennis,raw,7,e00b56b3-3e3e-5c33-a181-d437c6703527,product,"Boards, panels, consoles, desks and other bases",3.755401844040435,,
+Q070,shoes for playing basketball and tennis,raw,8,e54daf5f-000d-5468-9cfc-347b4f3acbc6,product,Glass envelopes (including bulbs and tubes),3.7449070713051382,,
+Q070,shoes for playing basketball and tennis,raw,9,d9a82afe-236e-5108-bf91-4a0a802d22db,product,Perfumes and deodorizors,3.738426954609312,,
+Q070,shoes for playing basketball and tennis,raw,10,e5ad864d-8a30-59a5-9cc9-d3d6edfff608,product,Optical instruments and appliances,3.729679478204649,,
+Q072,froen tuna,oracle,1,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,7.914476844549629,3.0,3.0
+Q072,froen tuna,oracle,2,3d65383f-aabb-563a-9a7a-19310e792398,product,Fish,7.69228507731904,3.0,3.0
+Q072,froen tuna,oracle,3,1dc86e2c-5af4-5a0d-9cd1-764e97296870,product,Meat,3.766526658668152,0.0,0.0
+Q072,froen tuna,oracle,4,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,3.648650899495443,,
+Q072,froen tuna,oracle,5,28eb4a9f-7159-5534-847a-b1929f3d1d0b,product,Vegetable preparations,3.5025003730671243,,
+Q072,froen tuna,oracle,6,3a01518c-509a-5295-8c25-7708a2ec967a,product,Meat and edible offal,3.467774044344806,0.0,0.0
+Q072,froen tuna,oracle,7,dcaa0ff1-a443-5c28-9680-759c347d5a27,product,Fish,3.3354920942210606,3.0,3.0
+Q072,froen tuna,oracle,8,ec70d094-c2e1-5400-9a1f-2126b7877999,product,"Vegetables, leguminous",3.3039835971406797,,
+Q072,froen tuna,raw,1,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,7.914476844549629,3.0,3.0
+Q072,froen tuna,raw,2,3d65383f-aabb-563a-9a7a-19310e792398,product,Fish,7.69228507731904,3.0,3.0
+Q072,froen tuna,raw,3,1dc86e2c-5af4-5a0d-9cd1-764e97296870,product,Meat,3.766526658668152,0.0,0.0
+Q072,froen tuna,raw,4,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,3.648650899495443,,
+Q072,froen tuna,raw,5,28eb4a9f-7159-5534-847a-b1929f3d1d0b,product,Vegetable preparations,3.5025003730671243,,
+Q072,froen tuna,raw,6,3a01518c-509a-5295-8c25-7708a2ec967a,product,Meat and edible offal,3.467774044344806,0.0,0.0
+Q072,froen tuna,raw,7,dcaa0ff1-a443-5c28-9680-759c347d5a27,product,Fish,3.3354920942210606,3.0,3.0
+Q072,froen tuna,raw,8,ec70d094-c2e1-5400-9a1f-2126b7877999,product,"Vegetables, leguminous",3.3039835971406797,,
+Q073,oliv oil,oracle,1,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,17.549873763265847,3.0,3.0
+Q073,oliv oil,oracle,2,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",9.048022160289758,,
+Q073,oliv oil,oracle,3,6299ba56-be7b-5744-a9c8-a3ebf407e085,product,Oils,8.925044244397881,0.0,0.0
+Q073,oliv oil,oracle,4,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,7.657205973053164,1.0,1.0
+Q073,oliv oil,oracle,5,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,7.349650547791623,,
+Q073,oliv oil,oracle,6,4f26db9b-a5f7-5a9d-afb3-b4e7b886f4f4,product,Oil-cake and other solid residues,7.316684873892472,,
+Q073,oliv oil,oracle,7,c1208671-9194-568b-8c4c-34ae6e85116b,product,Liquid refined fixed vegetable oil,6.475368340478163,1.0,1.0
+Q073,oliv oil,oracle,8,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,4.0939572876114,0.0,0.0
+Q073,oliv oil,oracle,9,5b551003-6ceb-5449-a38c-1a04516185bf,product,Machinery,3.3240076965766296,,
+Q073,oliv oil,oracle,10,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,3.1338109530575866,,
+Q073,oliv oil,raw,1,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,17.549873763265847,3.0,3.0
+Q073,oliv oil,raw,2,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",9.048022160289758,,
+Q073,oliv oil,raw,3,6299ba56-be7b-5744-a9c8-a3ebf407e085,product,Oils,8.925044244397881,0.0,0.0
+Q073,oliv oil,raw,4,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,7.657205973053164,1.0,1.0
+Q073,oliv oil,raw,5,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,7.349650547791623,,
+Q073,oliv oil,raw,6,4f26db9b-a5f7-5a9d-afb3-b4e7b886f4f4,product,Oil-cake and other solid residues,7.316684873892472,,
+Q073,oliv oil,raw,7,c1208671-9194-568b-8c4c-34ae6e85116b,product,Liquid refined fixed vegetable oil,6.475368340478163,1.0,1.0
+Q073,oliv oil,raw,8,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,4.0939572876114,0.0,0.0
+Q073,oliv oil,raw,9,5b551003-6ceb-5449-a38c-1a04516185bf,product,Machinery,3.3240076965766296,,
+Q073,oliv oil,raw,10,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,3.1338109530575866,,
+Q077,fertilser urea,oracle,1,6de23ed8-b037-57e9-abb6-6de4bf766e3b,product,"Fertilizers, mineral or chemical",14.78494183691691,3.0,3.0
+Q077,fertilser urea,oracle,2,56212440-fa0d-5255-b20d-cbf6bc31d6c3,product,"Fertilizers, mineral or chemical",9.388056114602163,1.0,1.0
+Q077,fertilser urea,raw,1,6de23ed8-b037-57e9-abb6-6de4bf766e3b,product,"Fertilizers, mineral or chemical",14.78494183691691,3.0,3.0
+Q077,fertilser urea,raw,2,56212440-fa0d-5255-b20d-cbf6bc31d6c3,product,"Fertilizers, mineral or chemical",9.388056114602163,1.0,1.0
+Q078,headfones,oracle,1,f9c85fea-c0d7-57e2-8581-bdce71723541,product,standalone headphones,11.195720236107892,3.0,3.0
+Q078,headfones,raw,1,f9c85fea-c0d7-57e2-8581-bdce71723541,product,standalone headphones,11.195720236107892,3.0,3.0
+Q079,umberella,oracle,1,5e97cfdc-c553-5f81-a896-6d028a71d061,product,Umbrellas and sun umbrellas,13.201704332434476,3.0,3.0
+Q079,umberella,oracle,2,e3100b17-cf0a-55b2-b743-6d42fe41ae4b,product,Umbrellas and sun umbrellas,13.027577859772443,3.0,3.0
+Q079,umberella,raw,1,5e97cfdc-c553-5f81-a896-6d028a71d061,product,Umbrellas and sun umbrellas,13.201704332434476,3.0,3.0
+Q079,umberella,raw,2,e3100b17-cf0a-55b2-b743-6d42fe41ae4b,product,Umbrellas and sun umbrellas,13.027577859772443,3.0,3.0
+Q081,alluminium scrap,oracle,1,118c5ae8-4568-5f50-b8d5-39429abd6d76,product,Aluminium,12.976308117530614,3.0,3.0
+Q081,alluminium scrap,oracle,2,86a03987-b595-5838-938d-2660aca8774d,product,Ferrous waste and scrap,9.468549023582437,1.0,1.0
+Q081,alluminium scrap,oracle,3,88150d6f-9ad4-57c7-9d3a-6bc0ca7b79d7,product,Aluminium,8.422862718193024,,
+Q081,alluminium scrap,oracle,4,375ccb8e-ca76-5f10-95de-bf5b6484751b,product,Aluminium,8.24029908078261,,
+Q081,alluminium scrap,oracle,5,a5b31c50-eefc-5b66-90d9-6e13c5062bb8,product,Aluminium oxide,8.100516813074925,,
+Q081,alluminium scrap,oracle,6,b6a9f989-fe5d-5e46-ba74-c46b0c2ea85d,product,Aluminium,7.708957833079342,,
+Q081,alluminium scrap,oracle,7,74fdb941-fb73-59d3-b362-7bfd8145a106,product,"Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",6.848078432210257,,
+Q081,alluminium scrap,oracle,8,8ff26747-28be-5463-8ef7-e8a68f3fa632,product,Nickel,4.600610041192396,1.0,1.0
+Q081,alluminium scrap,oracle,9,e96bb2e9-7402-5bdb-9e64-b801bd55e2d6,product,Paper or paperboard,3.9804628282541072,0.0,0.0
+Q081,alluminium scrap,raw,1,118c5ae8-4568-5f50-b8d5-39429abd6d76,product,Aluminium,12.976308117530614,3.0,3.0
+Q081,alluminium scrap,raw,2,86a03987-b595-5838-938d-2660aca8774d,product,Ferrous waste and scrap,9.468549023582437,1.0,1.0
+Q081,alluminium scrap,raw,3,88150d6f-9ad4-57c7-9d3a-6bc0ca7b79d7,product,Aluminium,8.422862718193024,,
+Q081,alluminium scrap,raw,4,375ccb8e-ca76-5f10-95de-bf5b6484751b,product,Aluminium,8.24029908078261,,
+Q081,alluminium scrap,raw,5,a5b31c50-eefc-5b66-90d9-6e13c5062bb8,product,Aluminium oxide,8.100516813074925,,
+Q081,alluminium scrap,raw,6,b6a9f989-fe5d-5e46-ba74-c46b0c2ea85d,product,Aluminium,7.708957833079342,,
+Q081,alluminium scrap,raw,7,74fdb941-fb73-59d3-b362-7bfd8145a106,product,"Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",6.848078432210257,,
+Q081,alluminium scrap,raw,8,8ff26747-28be-5463-8ef7-e8a68f3fa632,product,Nickel,4.600610041192396,1.0,1.0
+Q081,alluminium scrap,raw,9,e96bb2e9-7402-5bdb-9e64-b801bd55e2d6,product,Paper or paperboard,3.9804628282541072,0.0,0.0
+Q082,tomatoe,oracle,1,36214e8c-1a1d-5924-a20d-e0b11b5de99b,product,Vegetables,5.760096549657393,3.0,3.0
+Q082,tomatoe,raw,1,36214e8c-1a1d-5924-a20d-e0b11b5de99b,product,Vegetables,5.760096549657393,3.0,3.0
+Q083,sesame sead,oracle,1,2a3e1ea6-a08b-5535-9392-9764af71bcfa,product,Seed,10.477295478632472,1.0,1.0
+Q083,sesame sead,oracle,2,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,10.301349696078654,3.0,3.0
+Q083,sesame sead,oracle,3,ac95a584-24f8-5547-871c-b0939419ba4a,product,"Plants and parts (including seeds and fruits) n.e.s. in heading no. 1211, used primarily in perfumery, pharmacy or for insecticidal, fungicidal purposes",5.98696830138565,0.0,0.0
+Q083,sesame sead,oracle,4,d5c74ded-9112-57f5-90b0-d52cbca10b82,product,Cereals,4.500444443126833,0.0,0.0
+Q083,sesame sead,raw,1,2a3e1ea6-a08b-5535-9392-9764af71bcfa,product,Seed,10.477295478632472,1.0,1.0
+Q083,sesame sead,raw,2,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,10.301349696078654,3.0,3.0
+Q083,sesame sead,raw,3,ac95a584-24f8-5547-871c-b0939419ba4a,product,"Plants and parts (including seeds and fruits) n.e.s. in heading no. 1211, used primarily in perfumery, pharmacy or for insecticidal, fungicidal purposes",5.98696830138565,0.0,0.0
+Q083,sesame sead,raw,4,d5c74ded-9112-57f5-90b0-d52cbca10b82,product,Cereals,4.500444443126833,0.0,0.0
+Q084,lether handbags,oracle,1,baf55696-1623-5e9a-8576-ecb602a6310a,product,Cases and containers,9.063603305807245,3.0,3.0
+Q084,lether handbags,oracle,2,915b31b8-b925-5748-9fe1-2a2f766c5964,product,Pretanned bovine leather sold by net mass,8.662926404234035,0.0,0.0
+Q084,lether handbags,oracle,3,96dab992-d531-5dd3-97bc-2a42e91aea46,product,Bovine full-grain leather sold by net mass,8.547534661412909,,
+Q084,lether handbags,oracle,4,e928bb4c-be41-5044-94e2-91d1dc8e3e4a,product,Footwear,5.426377361804296,,
+Q084,lether handbags,oracle,5,b176b1e5-c205-55a3-9249-52d3a72f09ac,product,Sports footwear,5.225595512295406,,
+Q084,lether handbags,oracle,6,2a461e11-378b-5cf3-9b18-5812e0cc3b9a,product,Footwear,4.721327634680498,,
+Q084,lether handbags,oracle,7,27f1036f-cdca-5a67-8d6e-a5cc92cb2d1a,product,Cases and containers,3.9920170720433323,1.0,1.0
+Q084,lether handbags,oracle,8,3b904b34-22a0-5d55-957d-50296a7c6f2f,product,Cases and containers,3.956007563579524,1.0,1.0
+Q084,lether handbags,raw,1,baf55696-1623-5e9a-8576-ecb602a6310a,product,Cases and containers,9.063603305807245,3.0,3.0
+Q084,lether handbags,raw,2,915b31b8-b925-5748-9fe1-2a2f766c5964,product,Pretanned bovine leather sold by net mass,8.662926404234035,0.0,0.0
+Q084,lether handbags,raw,3,96dab992-d531-5dd3-97bc-2a42e91aea46,product,Bovine full-grain leather sold by net mass,8.547534661412909,,
+Q084,lether handbags,raw,4,e928bb4c-be41-5044-94e2-91d1dc8e3e4a,product,Footwear,5.426377361804296,,
+Q084,lether handbags,raw,5,b176b1e5-c205-55a3-9249-52d3a72f09ac,product,Sports footwear,5.225595512295406,,
+Q084,lether handbags,raw,6,2a461e11-378b-5cf3-9b18-5812e0cc3b9a,product,Footwear,4.721327634680498,,
+Q084,lether handbags,raw,7,27f1036f-cdca-5a67-8d6e-a5cc92cb2d1a,product,Cases and containers,3.9920170720433323,1.0,1.0
+Q084,lether handbags,raw,8,3b904b34-22a0-5d55-957d-50296a7c6f2f,product,Cases and containers,3.956007563579524,1.0,1.0
+Q105,olive oil from Algeria,oracle,1,093923d9-a7cc-50a4-be42-741e0106fd54,listing,Liquid non-virgin olive oil,18.22915580679436,3.0,3.0
+Q105,olive oil from Algeria,oracle,2,262e9df0-f50f-5475-94a3-9868d6bcc95b,listing,Liquid non-virgin olive oil,18.22915580679436,3.0,3.0
+Q105,olive oil from Algeria,oracle,3,fd0b29bd-b603-5edb-988b-f2c9dc927268,listing,Liquid non-virgin olive oil,18.22915580679436,3.0,3.0
+Q105,olive oil from Algeria,raw,1,093923d9-a7cc-50a4-be42-741e0106fd54,listing,Liquid non-virgin olive oil,18.22915580679436,3.0,3.0
+Q105,olive oil from Algeria,raw,2,262e9df0-f50f-5475-94a3-9868d6bcc95b,listing,Liquid non-virgin olive oil,18.22915580679436,3.0,3.0
+Q105,olive oil from Algeria,raw,3,fd0b29bd-b603-5edb-988b-f2c9dc927268,listing,Liquid non-virgin olive oil,18.22915580679436,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,oracle,1,3a591625-7e22-53e0-bf1b-c86291241f54,listing,Fish,12.996113260868482,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,oracle,2,706662ef-e4f7-5ca5-90e9-c757011cdf79,listing,Fish,12.996113260868482,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,oracle,3,88f2ad27-58b2-59c7-b1c9-fed9cee8852d,listing,Fish,12.996113260868482,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,oracle,4,a00fb8e9-bd8d-561f-b279-ae775f9612e0,listing,Fish,12.996113260868482,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,oracle,5,47398203-83af-5ade-b77e-80cd534ebbea,listing,Fish,9.05855709896003,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,oracle,6,f162bd70-3353-5d65-afb6-8dee9445bfcf,listing,Fish,9.05855709896003,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,oracle,7,22c00165-dfa0-5c29-bfd3-15b77d5ffd06,listing,Fish,4.421055840298756,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,oracle,8,32de87cf-ee52-58d8-b13d-96d886bb5f4d,listing,Homogenised composite food preparations,1.0652583768813033,,
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,oracle,9,99f0233c-37b0-5037-b2d8-2c9bb253fe8c,listing,Homogenised composite food preparations,1.0652583768813033,,
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,oracle,10,cbaaa623-7275-54b4-8e34-bccc368708ab,listing,Homogenised composite food preparations,1.0652583768813033,,
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,raw,1,47398203-83af-5ade-b77e-80cd534ebbea,listing,Fish,7.993298722078727,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,raw,2,f162bd70-3353-5d65-afb6-8dee9445bfcf,listing,Fish,7.993298722078727,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,raw,3,3a591625-7e22-53e0-bf1b-c86291241f54,listing,Fish,7.769756890467548,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,raw,4,706662ef-e4f7-5ca5-90e9-c757011cdf79,listing,Fish,7.769756890467548,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,raw,5,88f2ad27-58b2-59c7-b1c9-fed9cee8852d,listing,Fish,7.769756890467548,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,raw,6,a00fb8e9-bd8d-561f-b279-ae775f9612e0,listing,Fish,7.769756890467548,3.0,3.0
+Q106,frozen tuna from Solomon Isds under 4.00 USD per KG,raw,7,22c00165-dfa0-5c29-bfd3-15b77d5ffd06,listing,Fish,3.3557974634174528,3.0,3.0
+Q108,cotton t-shirts under 9.00 USD per piece,oracle,1,1b44f837-f6c9-5e77-8c70-5a78b5d7f80e,listing,"T-shirts, singlets and other vests",20.532651247957528,3.0,3.0
+Q108,cotton t-shirts under 9.00 USD per piece,oracle,2,d96597d9-8339-50a1-aa18-289303efd4f6,listing,"T-shirts, singlets and other vests",20.532651247957528,3.0,3.0
+Q108,cotton t-shirts under 9.00 USD per piece,oracle,3,6e3ae32a-bdab-50bf-9f14-a303ac0a2880,listing,"T-shirts, singlets and other vests",20.039758635839593,1.0,1.0
+Q108,cotton t-shirts under 9.00 USD per piece,oracle,4,7394d92e-01f7-551f-86c9-c781cf16a1b6,listing,"T-shirts, singlets and other vests",20.039758635839593,1.0,1.0
+Q108,cotton t-shirts under 9.00 USD per piece,oracle,5,8ff1966f-3d1f-5734-8f05-6ff55bbf1c1a,listing,"T-shirts, singlets and other vests",20.039758635839593,1.0,1.0
+Q108,cotton t-shirts under 9.00 USD per piece,oracle,6,158701bf-2832-5499-b789-727c6ede3125,listing,"Blouses, shirts and shirt-blouses",13.355974410096,0.0,0.0
+Q108,cotton t-shirts under 9.00 USD per piece,oracle,7,1ee57134-de25-5712-877e-4aa4e329d08f,listing,"Blouses, shirts and shirt-blouses",13.355974410096,0.0,0.0
+Q108,cotton t-shirts under 9.00 USD per piece,oracle,8,a508adf1-2a59-5be8-a37b-92e80b935ee3,listing,"Blouses, shirts and shirt-blouses",13.355974410096,0.0,0.0
+Q108,cotton t-shirts under 9.00 USD per piece,oracle,9,664a5502-eaa6-535b-b191-1e8ff52363b5,listing,Shirts,8.472209922474832,0.0,0.0
+Q108,cotton t-shirts under 9.00 USD per piece,oracle,10,6ab25afa-1dce-5a59-bdd7-5ea79f097bbf,listing,Shirts,8.472209922474832,0.0,0.0
+Q108,cotton t-shirts under 9.00 USD per piece,raw,1,1b44f837-f6c9-5e77-8c70-5a78b5d7f80e,listing,"T-shirts, singlets and other vests",20.532651247957528,3.0,3.0
+Q108,cotton t-shirts under 9.00 USD per piece,raw,2,d96597d9-8339-50a1-aa18-289303efd4f6,listing,"T-shirts, singlets and other vests",20.532651247957528,3.0,3.0
+Q108,cotton t-shirts under 9.00 USD per piece,raw,3,6e3ae32a-bdab-50bf-9f14-a303ac0a2880,listing,"T-shirts, singlets and other vests",20.039758635839593,1.0,1.0
+Q108,cotton t-shirts under 9.00 USD per piece,raw,4,7394d92e-01f7-551f-86c9-c781cf16a1b6,listing,"T-shirts, singlets and other vests",20.039758635839593,1.0,1.0
+Q108,cotton t-shirts under 9.00 USD per piece,raw,5,8ff1966f-3d1f-5734-8f05-6ff55bbf1c1a,listing,"T-shirts, singlets and other vests",20.039758635839593,1.0,1.0
+Q108,cotton t-shirts under 9.00 USD per piece,raw,6,158701bf-2832-5499-b789-727c6ede3125,listing,"Blouses, shirts and shirt-blouses",13.355974410096,0.0,0.0
+Q108,cotton t-shirts under 9.00 USD per piece,raw,7,1ee57134-de25-5712-877e-4aa4e329d08f,listing,"Blouses, shirts and shirt-blouses",13.355974410096,0.0,0.0
+Q108,cotton t-shirts under 9.00 USD per piece,raw,8,a508adf1-2a59-5be8-a37b-92e80b935ee3,listing,"Blouses, shirts and shirt-blouses",13.355974410096,0.0,0.0
+Q108,cotton t-shirts under 9.00 USD per piece,raw,9,664a5502-eaa6-535b-b191-1e8ff52363b5,listing,Shirts,8.472209922474832,0.0,0.0
+Q108,cotton t-shirts under 9.00 USD per piece,raw,10,6ab25afa-1dce-5a59-bdd7-5ea79f097bbf,listing,Shirts,8.472209922474832,0.0,0.0
+Q111,fertilizer from Algeria,oracle,1,3232828e-e6e1-59a4-9773-53794ba7d2b1,listing,"Fertilizers, mineral or chemical",9.840092702208288,3.0,3.0
+Q111,fertilizer from Algeria,oracle,2,85c7c9bb-cf0a-5740-919b-b84e1d8f7061,listing,"Fertilizers, mineral or chemical",9.840092702208288,3.0,3.0
+Q111,fertilizer from Algeria,oracle,3,f5aba922-92dd-5903-8753-05206120c1bf,listing,"Fertilizers, mineral or chemical",9.840092702208288,3.0,3.0
+Q111,fertilizer from Algeria,raw,1,3232828e-e6e1-59a4-9773-53794ba7d2b1,listing,"Fertilizers, mineral or chemical",9.840092702208288,3.0,3.0
+Q111,fertilizer from Algeria,raw,2,85c7c9bb-cf0a-5740-919b-b84e1d8f7061,listing,"Fertilizers, mineral or chemical",9.840092702208288,3.0,3.0
+Q111,fertilizer from Algeria,raw,3,f5aba922-92dd-5903-8753-05206120c1bf,listing,"Fertilizers, mineral or chemical",9.840092702208288,3.0,3.0
+Q116,products sold per metre,oracle,1,6e96fbf5-9f8d-51d3-a376-f14840006f92,product,length-sold rubber belting,2.8933294798119653,3.0,3.0
+Q116,products sold per metre,oracle,2,c68469dc-7b56-52cd-a4b9-d78f65ea50a0,product,length-sold rubberised tape,2.8933294798119653,3.0,3.0
+Q116,products sold per metre,oracle,3,2f65dbfa-d02a-5011-ad4a-3857f91438ee,product,length-sold narrow woven trim,2.780971369412941,3.0,3.0
+Q116,products sold per metre,oracle,4,0a784c38-179b-5597-b995-d67a607289fd,product,Welded circular steel tube sold by linear length,2.4907927665929197,3.0,3.0
+Q116,products sold per metre,oracle,5,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,2.4907927665929197,3.0,3.0
+Q116,products sold per metre,oracle,6,78c5f676-d1dc-5d54-b5bb-0e6ccf4b3354,product,Continuous made-up textile cord sold by length,2.4907927665929197,3.0,3.0
+Q117,goods sold by square metre,oracle,1,fa83b3ac-fe40-581d-bbae-1cbd4ff8ff72,product,Textile floor covering sold by measured surface,5.290461451415574,3.0,3.0
+Q117,goods sold by square metre,oracle,2,27b723d1-c74d-57c5-b080-695f005d262a,product,Knotted textile floor covering sold by measured surface,5.1064515608272325,3.0,3.0
+Q117,goods sold by square metre,oracle,3,46f968c3-aca6-55ed-9456-e59b30cd78aa,product,Fabrics,3.3354920942210606,3.0,3.0
+Q117,goods sold by square metre,oracle,4,e9992681-627c-52f7-8760-b63da00b323f,product,"Fabrics, woven",2.7817071046832225,3.0,3.0
+Q117,goods sold by square metre,raw,1,46f968c3-aca6-55ed-9456-e59b30cd78aa,product,Fabrics,3.3354920942210606,3.0,3.0
+Q118,suppliers based in Algeria,oracle,1,27e9756e-e4cc-5f66-a353-453e088fbe2d,company,Quendunor Product Supply,0.8376195434115583,3.0,3.0
+Q118,suppliers based in Algeria,oracle,2,4b27555e-a94f-508b-8f21-feba401c8c52,company,Mavselin Trading Network,0.8376195434115583,3.0,3.0
+Q118,suppliers based in Algeria,oracle,3,dcffd8c0-bcc1-539c-84ee-db3b478698e3,company,Dolantoran Trade Supply,0.8169080730536928,3.0,3.0
+Q118,suppliers based in Algeria,oracle,4,fee35769-4241-5502-a9a5-737d6ed7c4bc,company,Brinvenor Trade Distribution,0.8169080730536928,3.0,3.0
+Q118,suppliers based in Algeria,oracle,5,10ddd3bc-3d26-5f84-b572-9f100e74a721,company,Lunriven Supply Trade,0.7781624661888438,3.0,3.0
+Q118,suppliers based in Algeria,oracle,6,3af20cb3-a84d-5b2c-8575-1fbb13ca70ac,company,Nivamyren Wholesale Trading,0.7574509958309783,3.0,3.0
+Q118,suppliers based in Algeria,oracle,7,3eaad4bc-3520-5de5-8db3-83e7354505d0,company,Kaivadunor Supply Trading,0.7574509958309783,3.0,3.0
+Q118,suppliers based in Algeria,oracle,8,5624caca-2bd8-5529-a808-9287baf18709,company,Gavraisten Supply Trade,0.7574509958309783,3.0,3.0
+Q118,suppliers based in Algeria,oracle,9,09955bbd-cf1a-5d96-b2d3-44cbe0f9c80b,company,Ulvabicor Trade Supply,0.7555687274335209,3.0,3.0
+Q118,suppliers based in Algeria,oracle,10,799a15fd-bbf8-574a-a619-028710642b16,company,Beljavor Supply Trade,0.7555687274335209,3.0,3.0
+Q118,suppliers based in Algeria,raw,1,09955bbd-cf1a-5d96-b2d3-44cbe0f9c80b,company,Ulvabicor Trade Supply,0.0,3.0,3.0
+Q118,suppliers based in Algeria,raw,2,10ddd3bc-3d26-5f84-b572-9f100e74a721,company,Lunriven Supply Trade,0.0,3.0,3.0
+Q118,suppliers based in Algeria,raw,3,1a3459ab-9d39-5967-9979-b5f5b70cb49c,company,Lorfinora Trade Distribution,0.0,3.0,3.0
+Q118,suppliers based in Algeria,raw,4,27e9756e-e4cc-5f66-a353-453e088fbe2d,company,Quendunor Product Supply,0.0,3.0,3.0
+Q118,suppliers based in Algeria,raw,5,3af20cb3-a84d-5b2c-8575-1fbb13ca70ac,company,Nivamyren Wholesale Trading,0.0,3.0,3.0
+Q118,suppliers based in Algeria,raw,6,3eaad4bc-3520-5de5-8db3-83e7354505d0,company,Kaivadunor Supply Trading,0.0,3.0,3.0
+Q118,suppliers based in Algeria,raw,7,4b27555e-a94f-508b-8f21-feba401c8c52,company,Mavselin Trading Network,0.0,3.0,3.0
+Q118,suppliers based in Algeria,raw,8,541a97d1-3a4c-5221-9fba-ef8e70b3026b,company,Zenqorin Commerce Supply,0.0,3.0,3.0
+Q118,suppliers based in Algeria,raw,9,5624caca-2bd8-5529-a808-9287baf18709,company,Gavraisten Supply Trade,0.0,3.0,3.0
+Q118,suppliers based in Algeria,raw,10,5fd2c28b-bce7-5db3-a070-8753b3c3516d,company,Peravgavel Trading Supply,0.0,3.0,3.0
+Q119,importers in Antigua and Barbuda,oracle,1,08e88bdc-42ba-5b37-8c50-a2c49b0abd65,company,Rivaheran Procurement Partners,1.3047411436127274,3.0,3.0
+Q119,importers in Antigua and Barbuda,oracle,2,2f73e373-4916-51ba-86d7-1fb556c35fff,company,Avonwelis Buying Group,1.3000684907859805,3.0,3.0
+Q119,importers in Antigua and Barbuda,oracle,3,bbb0d3fd-1f20-535c-8094-b2bb1d3e304a,company,Ivenwelis Import Trading,1.016043624208706,3.0,3.0
+Q119,importers in Antigua and Barbuda,raw,1,08e88bdc-42ba-5b37-8c50-a2c49b0abd65,company,Rivaheran Procurement Partners,0.0,3.0,3.0
+Q119,importers in Antigua and Barbuda,raw,2,2f73e373-4916-51ba-86d7-1fb556c35fff,company,Avonwelis Buying Group,0.0,3.0,3.0
+Q119,importers in Antigua and Barbuda,raw,3,bbb0d3fd-1f20-535c-8094-b2bb1d3e304a,company,Ivenwelis Import Trading,0.0,3.0,3.0
+Q120,frozen beef or chicken from Botswana with MOQ at most 10 kg,oracle,1,444c4019-48f6-54d7-b581-395373b35959,listing,Meat,4.852796812580121,3.0,3.0
+Q120,frozen beef or chicken from Botswana with MOQ at most 10 kg,oracle,2,6f1ea36c-ffd2-5cb9-85db-c2f014f2871f,listing,Meat,4.852796812580121,3.0,3.0
+Q120,frozen beef or chicken from Botswana with MOQ at most 10 kg,oracle,3,b36e8d71-0ccc-5280-bbbb-3c758f1b18de,listing,Meat,4.852796812580121,3.0,3.0
+Q120,frozen beef or chicken from Botswana with MOQ at most 10 kg,oracle,4,1b642c04-471e-5e7c-8b9b-9f6970245b7e,listing,One decorative article made with reconstructed stone,4.812732919618571,,
+Q120,frozen beef or chicken from Botswana with MOQ at most 10 kg,oracle,5,c8a6f484-d734-5142-88ab-5e8fb4b5ec5f,listing,One decorative article made with reconstructed stone,4.812732919618571,,
+Q120,frozen beef or chicken from Botswana with MOQ at most 10 kg,oracle,6,e5296159-8da6-522e-919d-fdc45fa8ab87,listing,One decorative article made with reconstructed stone,4.812732919618571,,
+Q120,frozen beef or chicken from Botswana with MOQ at most 10 kg,oracle,7,5bb1d7d6-f9c7-5734-b6fb-e63ab47298cd,listing,"Pastels, drawing charcoals, writing or drawing chalks, tailors' chalk",2.7010631264482794,,
+Q120,frozen beef or chicken from Botswana with MOQ at most 10 kg,oracle,8,a5fee966-ce97-526d-ac29-3deaeb8cc542,listing,"Pastels, drawing charcoals, writing or drawing chalks, tailors' chalk",2.7010631264482794,,
+Q120,frozen beef or chicken from Botswana with MOQ at most 10 kg,oracle,9,e8ef0230-ca78-5f2d-92c7-d7f209dbf216,listing,"Pastels, drawing charcoals, writing or drawing chalks, tailors' chalk",2.7010631264482794,,
+Q120,frozen beef or chicken from Botswana with MOQ at most 10 kg,oracle,10,99515d5c-e81e-5301-8c93-7c6f0b39b83b,listing,Wood,0.7045591842024745,,
+Q120,frozen beef or chicken from Botswana with MOQ at most 10 kg,raw,1,444c4019-48f6-54d7-b581-395373b35959,listing,Meat,3.787538435698818,3.0,3.0
+Q120,frozen beef or chicken from Botswana with MOQ at most 10 kg,raw,2,6f1ea36c-ffd2-5cb9-85db-c2f014f2871f,listing,Meat,3.787538435698818,3.0,3.0
+Q120,frozen beef or chicken from Botswana with MOQ at most 10 kg,raw,3,b36e8d71-0ccc-5280-bbbb-3c758f1b18de,listing,Meat,3.787538435698818,3.0,3.0
+Q121,"reliable supplier of olive oil or other vegetable oil, minimum order under 13 litres and below 5.00 USD per litre",oracle,1,a77977fc-7891-5480-a7f6-83299a5be466,listing,Liquid refined rapeseed oil,12.935308624604584,3.0,3.0
+Q121,"reliable supplier of olive oil or other vegetable oil, minimum order under 13 litres and below 5.00 USD per litre",oracle,2,f44488f1-8998-51d6-97f7-5c0d8c69f87e,listing,Liquid refined rapeseed oil,12.935308624604584,3.0,3.0
+Q121,"reliable supplier of olive oil or other vegetable oil, minimum order under 13 litres and below 5.00 USD per litre",oracle,3,99a3185a-caa0-539f-87e3-bbc0f149531d,listing,Non-alcoholic beverages,3.9612961211121913,0.0,0.0
+Q121,"reliable supplier of olive oil or other vegetable oil, minimum order under 13 litres and below 5.00 USD per litre",oracle,4,0a198e7d-314c-5150-bbee-a192410c5f29,listing,Paints and varnishes,3.950654426514011,,
+Q121,"reliable supplier of olive oil or other vegetable oil, minimum order under 13 litres and below 5.00 USD per litre",oracle,5,26a9cac5-3a97-534b-8683-f4c693fef309,listing,Paints and varnishes,3.950654426514011,,
+Q121,"reliable supplier of olive oil or other vegetable oil, minimum order under 13 litres and below 5.00 USD per litre",oracle,6,b3376e61-02b1-5c9e-8fce-bc75fb0ffd7b,listing,Waters,2.6420078122525856,,
+Q121,"reliable supplier of olive oil or other vegetable oil, minimum order under 13 litres and below 5.00 USD per litre",oracle,7,e0c880dc-eb11-57af-90bb-13848c744e2c,listing,Waters,2.6420078122525856,,
+Q121,"reliable supplier of olive oil or other vegetable oil, minimum order under 13 litres and below 5.00 USD per litre",oracle,8,0306ed34-a6a6-543b-9e83-38a6911ec5f5,listing,liquid ink,2.5715704850578263,,
+Q121,"reliable supplier of olive oil or other vegetable oil, minimum order under 13 litres and below 5.00 USD per litre",oracle,9,56692bb7-2a4e-588e-ba38-e05ac537445e,listing,liquid ink,2.5715704850578263,,
+Q121,"reliable supplier of olive oil or other vegetable oil, minimum order under 13 litres and below 5.00 USD per litre",oracle,10,6f9aca05-1185-5517-8358-692a83f2f865,listing,liquid ink,2.5715704850578263,,
+Q122,halal certified frozen chicken supplier,oracle,1,2f55e4f4-b2ff-5cc7-9738-af0f2d85fa68,listing,"Vegetables, leguminous",5.6663987124969095,,
+Q122,halal certified frozen chicken supplier,oracle,2,5407a64c-ca3a-553d-9341-1ae102b5ec79,listing,"Vegetables, leguminous",5.6663987124969095,,
+Q122,halal certified frozen chicken supplier,oracle,3,a526e7f5-f8e9-51a4-a619-8dc54961c102,listing,"Vegetables, leguminous",5.6663987124969095,,
+Q122,halal certified frozen chicken supplier,oracle,4,03383fae-118f-52ba-873a-b903bd63be45,listing,Connector-fitted insulated conductor quoted by supplied linear length,4.503187640600421,,
+Q122,halal certified frozen chicken supplier,oracle,5,95474a68-d129-55ae-8895-7a872952da6a,listing,Connector-fitted insulated conductor quoted by supplied linear length,4.503187640600421,,
+Q122,halal certified frozen chicken supplier,oracle,6,a87c8d64-d4d1-5e4d-9b21-1da1a57bfbd7,listing,Connector-fitted insulated conductor quoted by supplied linear length,4.503187640600421,,
+Q122,halal certified frozen chicken supplier,oracle,7,444c4019-48f6-54d7-b581-395373b35959,listing,Meat,3.787538435698818,0.0,0.0
+Q122,halal certified frozen chicken supplier,oracle,8,6f1ea36c-ffd2-5cb9-85db-c2f014f2871f,listing,Meat,3.787538435698818,0.0,0.0
+Q122,halal certified frozen chicken supplier,oracle,9,b36e8d71-0ccc-5280-bbbb-3c758f1b18de,listing,Meat,3.787538435698818,0.0,0.0
+Q122,halal certified frozen chicken supplier,oracle,10,d9b29332-a0d1-58de-8dc7-7ce51ee4628f,listing,Meat,3.787538435698818,0.0,0.0
+Q123,ISO 9001 certified manufacturer of steel pipes with delivery within 30 days,oracle,1,2dd72786-7f05-5610-9397-e2308cfee6c8,listing,Seamless steel line pipe sold by linear length,15.646826859129161,3.0,3.0
+Q123,ISO 9001 certified manufacturer of steel pipes with delivery within 30 days,oracle,2,aa0c8377-dcab-5afe-9655-f9ba57526e90,listing,Seamless steel line pipe sold by linear length,15.646826859129161,3.0,3.0
+Q123,ISO 9001 certified manufacturer of steel pipes with delivery within 30 days,oracle,3,f8fc3678-67aa-5198-b12d-89a5198fcd95,listing,Seamless steel line pipe sold by linear length,15.646826859129161,3.0,3.0
+Q123,ISO 9001 certified manufacturer of steel pipes with delivery within 30 days,oracle,4,6e9533ea-511a-5340-886c-00f674d266d7,listing,Welded circular steel tube sold by linear length,11.472498716171227,3.0,3.0
+Q123,ISO 9001 certified manufacturer of steel pipes with delivery within 30 days,oracle,5,c00d1c66-6967-5fc6-af4b-2ee51b25d3c8,listing,Welded circular steel tube sold by linear length,11.472498716171227,3.0,3.0
+Q123,ISO 9001 certified manufacturer of steel pipes with delivery within 30 days,oracle,6,fa6ac780-a784-58ae-a32a-3ad51e671803,listing,Welded circular steel tube sold by linear length,11.472498716171227,3.0,3.0
+Q123,ISO 9001 certified manufacturer of steel pipes with delivery within 30 days,oracle,7,8b81cfe4-54b4-506a-99d5-3d268e4549f3,listing,One threaded steel bolt,8.524573177953195,,
+Q123,ISO 9001 certified manufacturer of steel pipes with delivery within 30 days,oracle,8,bf5f07d6-3d70-58dd-8952-4ba29a5b7364,listing,One threaded steel bolt,8.524573177953195,,
+Q123,ISO 9001 certified manufacturer of steel pipes with delivery within 30 days,oracle,9,c21567df-8ea5-5c3d-a709-f8b1a364f366,listing,One threaded steel bolt,8.524573177953195,,
+Q123,ISO 9001 certified manufacturer of steel pipes with delivery within 30 days,oracle,10,360dfb82-e8b1-55a0-80d4-daa0b8f8b27a,listing,Finished roll of self-adhesive plastic tape within the reference width limit,7.906647983951899,,
+Q124,cheapest cotton t-shirts in stock,oracle,1,1b44f837-f6c9-5e77-8c70-5a78b5d7f80e,listing,"T-shirts, singlets and other vests",20.532651247957528,3.0,3.0
+Q124,cheapest cotton t-shirts in stock,oracle,2,4cd38ee2-d38c-5188-8488-93faa2a0da64,listing,"T-shirts, singlets and other vests",20.532651247957528,3.0,3.0
+Q124,cheapest cotton t-shirts in stock,oracle,3,d96597d9-8339-50a1-aa18-289303efd4f6,listing,"T-shirts, singlets and other vests",20.532651247957528,3.0,3.0
+Q124,cheapest cotton t-shirts in stock,oracle,4,6e3ae32a-bdab-50bf-9f14-a303ac0a2880,listing,"T-shirts, singlets and other vests",20.039758635839593,1.0,1.0
+Q124,cheapest cotton t-shirts in stock,oracle,5,7394d92e-01f7-551f-86c9-c781cf16a1b6,listing,"T-shirts, singlets and other vests",20.039758635839593,1.0,1.0
+Q124,cheapest cotton t-shirts in stock,oracle,6,8ff1966f-3d1f-5734-8f05-6ff55bbf1c1a,listing,"T-shirts, singlets and other vests",20.039758635839593,1.0,1.0
+Q124,cheapest cotton t-shirts in stock,oracle,7,158701bf-2832-5499-b789-727c6ede3125,listing,"Blouses, shirts and shirt-blouses",13.355974410096,0.0,0.0
+Q124,cheapest cotton t-shirts in stock,oracle,8,1ee57134-de25-5712-877e-4aa4e329d08f,listing,"Blouses, shirts and shirt-blouses",13.355974410096,0.0,0.0
+Q124,cheapest cotton t-shirts in stock,oracle,9,a508adf1-2a59-5be8-a37b-92e80b935ee3,listing,"Blouses, shirts and shirt-blouses",13.355974410096,0.0,0.0
+Q124,cheapest cotton t-shirts in stock,oracle,10,485e2ee8-9e67-5c69-be4b-11a86fd9df8e,listing,"Blouses, shirts and shirt-blouses",11.047012416345552,0.0,0.0
+Q129,importer of fertilizer in Morocco,oracle,1,5a9785fa-f18a-5ae6-bd25-fcdc93812813,company,Orevmeran Trade Procurement,5.235386894820599,3.0,3.0
+Q129,importer of fertilizer in Morocco,oracle,2,6fae337f-e4ea-5db0-85a5-a1e72926e41c,company,Vorcrenor Sourcing Commerce,5.1427469811792665,3.0,3.0
+Q129,importer of fertilizer in Morocco,oracle,3,7b37feec-8cfa-52b5-9d6a-85375b94188c,company,Aruvenor Import Trading,1.5075135005635076,,
+Q129,importer of fertilizer in Morocco,raw,1,5a9785fa-f18a-5ae6-bd25-fcdc93812813,company,Orevmeran Trade Procurement,3.6782703919093804,3.0,3.0
+Q129,importer of fertilizer in Morocco,raw,2,6fae337f-e4ea-5db0-85a5-a1e72926e41c,company,Vorcrenor Sourcing Commerce,3.5931863178862518,3.0,3.0
+Q130,bulk frozen fish such as tuna in cartons of 20 kg,oracle,1,3d65383f-aabb-563a-9a7a-19310e792398,product,Fish,22.009595962455766,3.0,3.0
+Q130,bulk frozen fish such as tuna in cartons of 20 kg,oracle,2,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,21.32513626242987,3.0,3.0
+Q130,bulk frozen fish such as tuna in cartons of 20 kg,oracle,3,dcaa0ff1-a443-5c28-9680-759c347d5a27,product,Fish,16.705393019933624,3.0,3.0
+Q130,bulk frozen fish such as tuna in cartons of 20 kg,oracle,4,aa37529b-ccdd-5ab9-b3fd-e6a99ff45d0b,product,Ferro-alloys,8.650131813776975,,
+Q130,bulk frozen fish such as tuna in cartons of 20 kg,oracle,5,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,8.112634251854969,,
+Q130,bulk frozen fish such as tuna in cartons of 20 kg,oracle,6,ac95a584-24f8-5547-871c-b0939419ba4a,product,"Plants and parts (including seeds and fruits) n.e.s. in heading no. 1211, used primarily in perfumery, pharmacy or for insecticidal, fungicidal purposes",7.8991527584924155,,
+Q130,bulk frozen fish such as tuna in cartons of 20 kg,oracle,7,012dbec6-1277-5e63-9fc1-80ceea2f5050,product,"Fruit, nuts and other edible parts of plants",7.854384442323471,,
+Q130,bulk frozen fish such as tuna in cartons of 20 kg,oracle,8,3a01518c-509a-5295-8c25-7708a2ec967a,product,Meat and edible offal,7.8342727697317756,0.0,0.0
+Q130,bulk frozen fish such as tuna in cartons of 20 kg,oracle,9,cb547c16-deda-566a-8d7e-cd54cc03415e,product,Animal products,7.353256328142165,0.0,0.0
+Q130,bulk frozen fish such as tuna in cartons of 20 kg,oracle,10,09b031cb-d5a2-5037-8a08-3c9025f91c7a,product,Lead,7.274356242339248,,
+Q131,oil,oracle,1,6299ba56-be7b-5744-a9c8-a3ebf407e085,product,Oils,1000002.0,2.0,2.0
+Q131,oil,oracle,2,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",9.048022160289758,2.0,2.0
+Q131,oil,oracle,3,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,7.657205973053164,2.0,2.0
+Q131,oil,oracle,4,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,7.598781780788443,2.0,2.0
+Q131,oil,oracle,5,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,7.349650547791623,,
+Q131,oil,oracle,6,4f26db9b-a5f7-5a9d-afb3-b4e7b886f4f4,product,Oil-cake and other solid residues,7.316684873892472,,
+Q131,oil,oracle,7,c1208671-9194-568b-8c4c-34ae6e85116b,product,Liquid refined fixed vegetable oil,6.475368340478163,2.0,2.0
+Q131,oil,oracle,8,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,4.0939572876114,2.0,2.0
+Q131,oil,oracle,9,5b551003-6ceb-5449-a38c-1a04516185bf,product,Machinery,3.3240076965766296,,
+Q131,oil,oracle,10,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,3.1338109530575866,,
+Q133,steel,oracle,1,031a61bc-77cb-58c0-a255-17528b0ca19c,product,Iron or steel,7.285984350594625,2.0,2.0
+Q133,steel,oracle,2,997469a3-1db7-5e45-a5e0-076e2ff7e1a8,product,Iron or steel,7.128829943550038,2.0,2.0
+Q133,steel,oracle,3,c8d28a3e-cff5-5435-ba49-35146cb2004f,product,Iron or steel,7.128829943550038,2.0,2.0
+Q133,steel,oracle,4,d59eec52-a906-5424-8acb-c7c79fa047ce,product,Iron or steel,7.09159060988968,2.0,2.0
+Q133,steel,oracle,5,7e43b65d-f16a-56c3-ac5d-99cb8bc4dd60,product,Iron or steel,7.019395161596586,2.0,2.0
+Q133,steel,oracle,6,16af68fc-b195-5bf7-86c8-96c581443c27,product,One threaded steel bolt,6.584163215733527,2.0,2.0
+Q133,steel,oracle,7,0a784c38-179b-5597-b995-d67a607289fd,product,Welded circular steel tube sold by linear length,6.36544586212692,2.0,2.0
+Q133,steel,oracle,8,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,6.169451632853203,2.0,2.0
+Q133,steel,oracle,9,e1669450-7dff-51b4-a0a3-c642c6bb3923,product,Continuous flexible base-metal tubing,3.324445160268511,,
+Q134,tubes,oracle,1,e54daf5f-000d-5468-9cfc-347b4f3acbc6,product,Glass envelopes (including bulbs and tubes),8.57201641910339,1.0,1.0
+Q134,tubes,oracle,2,0a784c38-179b-5597-b995-d67a607289fd,product,Welded circular steel tube sold by linear length,8.405884213272532,2.0,2.0
+Q134,tubes,oracle,3,2fe05f82-3ceb-5d79-a0e1-2ee217498308,product,Copper,4.481534388362859,1.0,1.0
+Q135,cotton,oracle,1,6af23820-0c41-5496-8b0c-3bb3a822b737,product,Cotton,1000002.0,2.0,2.0
+Q135,cotton,oracle,2,d4ac07c3-0a1d-528b-bd1a-db4e10b31f83,product,Bed linen,3.280220490195626,2.0,2.0
+Q135,cotton,oracle,3,f8028209-ab2c-5260-a80b-45aa633361ad,product,Dresses,3.2460016536232237,2.0,2.0
+Q135,cotton,oracle,4,ce27a004-c303-50d8-b22e-04be6131a95e,product,Dresses,3.2124893792539138,2.0,2.0
+Q135,cotton,oracle,5,dd6423e0-bf46-5b8b-b4cd-ff5b5f89a836,product,"T-shirts, singlets and other vests",3.2124893792539138,2.0,2.0
+Q135,cotton,oracle,6,6d10a6ec-a78c-5d1d-be0b-46fc65208025,product,"Blouses, shirts and shirt-blouses",3.085085581602651,2.0,2.0
+Q135,cotton,oracle,7,6da359ad-f458-524e-8ad4-871743d4775d,product,"T-shirts, singlets and other vests",3.085085581602651,,
+Q135,cotton,oracle,8,49a10d74-aef0-560b-966d-bcbf39200dbe,product,"Trousers, bib and brace overalls, breeches and shorts",2.9959728393493688,2.0,2.0
+Q135,cotton,oracle,9,fd34d555-a9ae-524b-8599-9871e94413a9,product,Nightshirts and pyjamas,2.9393703358536527,,
+Q135,cotton,oracle,10,3a95205f-a2f2-5932-bef8-84ad86a168f4,product,"Jerseys, pullovers, cardigans, waistcoats and similar articles",2.806799158079341,,
+Q135,cotton,raw,1,6af23820-0c41-5496-8b0c-3bb3a822b737,product,Cotton,1000002.0,2.0,2.0
+Q135,cotton,raw,2,d4ac07c3-0a1d-528b-bd1a-db4e10b31f83,product,Bed linen,3.280220490195626,2.0,2.0
+Q135,cotton,raw,3,f8028209-ab2c-5260-a80b-45aa633361ad,product,Dresses,3.2460016536232237,2.0,2.0
+Q135,cotton,raw,4,ce27a004-c303-50d8-b22e-04be6131a95e,product,Dresses,3.2124893792539138,2.0,2.0
+Q135,cotton,raw,5,dd6423e0-bf46-5b8b-b4cd-ff5b5f89a836,product,"T-shirts, singlets and other vests",3.2124893792539138,2.0,2.0
+Q135,cotton,raw,6,6d10a6ec-a78c-5d1d-be0b-46fc65208025,product,"Blouses, shirts and shirt-blouses",3.085085581602651,2.0,2.0
+Q135,cotton,raw,7,6da359ad-f458-524e-8ad4-871743d4775d,product,"T-shirts, singlets and other vests",3.085085581602651,,
+Q135,cotton,raw,8,49a10d74-aef0-560b-966d-bcbf39200dbe,product,"Trousers, bib and brace overalls, breeches and shorts",2.9959728393493688,2.0,2.0
+Q135,cotton,raw,9,fd34d555-a9ae-524b-8599-9871e94413a9,product,Nightshirts and pyjamas,2.9393703358536527,,
+Q135,cotton,raw,10,3a95205f-a2f2-5932-bef8-84ad86a168f4,product,"Jerseys, pullovers, cardigans, waistcoats and similar articles",2.806799158079341,,
+Q138,glass,oracle,1,de6f4a79-dba2-5549-b4c9-4f8fc5b63aae,product,Glass,1000002.0,2.0,2.0
+Q138,glass,oracle,2,e54daf5f-000d-5468-9cfc-347b4f3acbc6,product,Glass envelopes (including bulbs and tubes),9.63814154715671,2.0,2.0
+Q138,glass,oracle,3,04883a63-afdb-5b7b-9b65-757fea95cc67,product,Chopped glass-fibre strands sold by net mass,9.552302644395994,2.0,2.0
+Q138,glass,raw,1,de6f4a79-dba2-5549-b4c9-4f8fc5b63aae,product,Glass,1000002.0,2.0,2.0
+Q138,glass,raw,2,e54daf5f-000d-5468-9cfc-347b4f3acbc6,product,Glass envelopes (including bulbs and tubes),9.63814154715671,2.0,2.0
+Q138,glass,raw,3,04883a63-afdb-5b7b-9b65-757fea95cc67,product,Chopped glass-fibre strands sold by net mass,9.552302644395994,2.0,2.0
+Q139,paper,oracle,1,e96bb2e9-7402-5bdb-9e64-b801bd55e2d6,product,Paper or paperboard,9.017838652747429,2.0,2.0
+Q139,paper,oracle,2,0a8d6441-0ac2-51dc-84d0-89fd7fd18170,product,Paper articles,7.865433508918953,2.0,2.0
+Q139,paper,oracle,3,4ec5a5d0-b111-59cf-a7f2-9535225c52f9,product,Paper and paperboard,7.7287945059092555,2.0,2.0
+Q139,paper,oracle,4,796eef05-650d-5a5a-a3a9-78c206ebabd3,product,Paper and paperboard,7.7287945059092555,2.0,2.0
+Q139,paper,oracle,5,b22c574a-3d01-5fa8-a305-00e7b62a45fd,product,Paper articles,7.6120486674612415,2.0,2.0
+Q139,paper,oracle,6,81cb8478-574d-5297-9752-61884c3a7e24,product,"Plaster, or plaster compositions",3.2730648150670794,,
+Q139,paper,oracle,7,686f19e9-6862-569b-8e92-b10e1175228e,product,Food preparations,3.045095985555761,,
+Q139,paper,oracle,8,79214f32-66c5-5d16-9de0-97b77b903f31,product,Soap and organic surface-active products,2.9675863845267756,,
+Q142,solar panels,oracle,1,e00b56b3-3e3e-5c33-a181-d437c6703527,product,"Boards, panels, consoles, desks and other bases",8.633909025368876,0.0,0.0
+Q142,solar panels,oracle,2,81cb8478-574d-5297-9752-61884c3a7e24,product,"Plaster, or plaster compositions",4.419220262251961,0.0,0.0
+Q142,solar panels,raw,1,e00b56b3-3e3e-5c33-a181-d437c6703527,product,"Boards, panels, consoles, desks and other bases",8.633909025368876,0.0,0.0
+Q142,solar panels,raw,2,81cb8478-574d-5297-9752-61884c3a7e24,product,"Plaster, or plaster compositions",4.419220262251961,0.0,0.0
+Q144,frozen salmon fillets,oracle,1,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,7.590243355579508,0.0,0.0
+Q144,frozen salmon fillets,oracle,2,dcaa0ff1-a443-5c28-9680-759c347d5a27,product,Fish,7.517858867709887,0.0,0.0
+Q144,frozen salmon fillets,oracle,3,3d65383f-aabb-563a-9a7a-19310e792398,product,Fish,7.377154149809975,0.0,0.0
+Q144,frozen salmon fillets,oracle,4,1dc86e2c-5af4-5a0d-9cd1-764e97296870,product,Meat,3.766526658668152,,
+Q144,frozen salmon fillets,oracle,5,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,3.648650899495443,,
+Q144,frozen salmon fillets,oracle,6,28eb4a9f-7159-5534-847a-b1929f3d1d0b,product,Vegetable preparations,3.5025003730671243,,
+Q144,frozen salmon fillets,oracle,7,3a01518c-509a-5295-8c25-7708a2ec967a,product,Meat and edible offal,3.467774044344806,,
+Q144,frozen salmon fillets,oracle,8,ec70d094-c2e1-5400-9a1f-2126b7877999,product,"Vegetables, leguminous",3.3039835971406797,,
+Q144,frozen salmon fillets,raw,1,652e7320-60ee-53f5-9506-c495eea6d481,product,Fish,7.590243355579508,0.0,0.0
+Q144,frozen salmon fillets,raw,2,dcaa0ff1-a443-5c28-9680-759c347d5a27,product,Fish,7.517858867709887,0.0,0.0
+Q144,frozen salmon fillets,raw,3,3d65383f-aabb-563a-9a7a-19310e792398,product,Fish,7.377154149809975,0.0,0.0
+Q144,frozen salmon fillets,raw,4,1dc86e2c-5af4-5a0d-9cd1-764e97296870,product,Meat,3.766526658668152,,
+Q144,frozen salmon fillets,raw,5,73bbe00d-dbcb-5fa8-8b96-5d379bcd63dd,product,Meat,3.648650899495443,,
+Q144,frozen salmon fillets,raw,6,28eb4a9f-7159-5534-847a-b1929f3d1d0b,product,Vegetable preparations,3.5025003730671243,,
+Q144,frozen salmon fillets,raw,7,3a01518c-509a-5295-8c25-7708a2ec967a,product,Meat and edible offal,3.467774044344806,,
+Q144,frozen salmon fillets,raw,8,ec70d094-c2e1-5400-9a1f-2126b7877999,product,"Vegetables, leguminous",3.3039835971406797,,
+Q145,unmanned aerial vehicles drones,oracle,1,05db6e0e-e17f-5382-a3a1-4576481563b6,product,Vehicles,12.7301872036814,,
+Q145,unmanned aerial vehicles drones,oracle,2,aeeba0fe-57b8-5431-b470-0686b1b8f3d2,product,Vehicles,11.92387300061589,,
+Q145,unmanned aerial vehicles drones,oracle,3,aba8bb5e-9e1b-5303-986a-4d63263de186,product,"Trailers, semi-trailers and other vehicles not mechanically propelled",10.44670316448038,,
+Q145,unmanned aerial vehicles drones,oracle,4,de6f4a79-dba2-5549-b4c9-4f8fc5b63aae,product,Glass,7.73922888135907,,
+Q145,unmanned aerial vehicles drones,oracle,5,ec7aae6f-ea18-5067-8f3f-af6194579ad8,product,Vehicles,7.639596502973639,,
+Q145,unmanned aerial vehicles drones,oracle,6,5ef86947-5a76-5a66-b778-9eb23a495c42,product,Vehicles,7.366501922115294,,
+Q145,unmanned aerial vehicles drones,oracle,7,ef63a391-0fd9-5166-9058-25c7daba7442,product,One unbranded vehicle trim clip,7.353794614647725,,
+Q145,unmanned aerial vehicles drones,oracle,8,67e686c0-00c1-572a-82d0-3a31d3e4a62e,product,Railway or tramway locomotives or rolling stock,3.795333097402064,,
+Q145,unmanned aerial vehicles drones,oracle,9,da09e059-112a-5253-a392-0baafd9d87ab,product,Ignition or starting equipment,3.795333097402064,,
+Q145,unmanned aerial vehicles drones,raw,1,05db6e0e-e17f-5382-a3a1-4576481563b6,product,Vehicles,12.7301872036814,,
+Q145,unmanned aerial vehicles drones,raw,2,aeeba0fe-57b8-5431-b470-0686b1b8f3d2,product,Vehicles,11.92387300061589,,
+Q145,unmanned aerial vehicles drones,raw,3,aba8bb5e-9e1b-5303-986a-4d63263de186,product,"Trailers, semi-trailers and other vehicles not mechanically propelled",10.44670316448038,,
+Q145,unmanned aerial vehicles drones,raw,4,de6f4a79-dba2-5549-b4c9-4f8fc5b63aae,product,Glass,7.73922888135907,,
+Q145,unmanned aerial vehicles drones,raw,5,ec7aae6f-ea18-5067-8f3f-af6194579ad8,product,Vehicles,7.639596502973639,,
+Q145,unmanned aerial vehicles drones,raw,6,5ef86947-5a76-5a66-b778-9eb23a495c42,product,Vehicles,7.366501922115294,,
+Q145,unmanned aerial vehicles drones,raw,7,ef63a391-0fd9-5166-9058-25c7daba7442,product,One unbranded vehicle trim clip,7.353794614647725,,
+Q145,unmanned aerial vehicles drones,raw,8,67e686c0-00c1-572a-82d0-3a31d3e4a62e,product,Railway or tramway locomotives or rolling stock,3.795333097402064,,
+Q145,unmanned aerial vehicles drones,raw,9,da09e059-112a-5253-a392-0baafd9d87ab,product,Ignition or starting equipment,3.795333097402064,,
+Q146,liquefied natural gas,oracle,1,74fdb941-fb73-59d3-b362-7bfd8145a106,product,"Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",12.134096691376772,,
+Q146,liquefied natural gas,oracle,2,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,4.991058895643247,,
+Q146,liquefied natural gas,oracle,3,dab5d323-9dbb-5939-bf05-51e76200ec82,product,One decorative article made with reconstructed stone,4.825647289734932,,
+Q146,liquefied natural gas,raw,1,74fdb941-fb73-59d3-b362-7bfd8145a106,product,"Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",12.134096691376772,,
+Q146,liquefied natural gas,raw,2,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,4.991058895643247,,
+Q146,liquefied natural gas,raw,3,dab5d323-9dbb-5939-bf05-51e76200ec82,product,One decorative article made with reconstructed stone,4.825647289734932,,
+Q147,live camels,oracle,1,f695bf08-9c93-5e73-9b40-08f1cefd4e0b,product,"Plants, live",11.195720236107892,0.0,0.0
+Q147,live camels,raw,1,f695bf08-9c93-5e73-9b40-08f1cefd4e0b,product,"Plants, live",11.195720236107892,0.0,0.0
+Q148,hospital beds,oracle,1,d4ac07c3-0a1d-528b-bd1a-db4e10b31f83,product,Bed linen,11.076891815935245,,
+Q148,hospital beds,raw,1,d4ac07c3-0a1d-528b-bd1a-db4e10b31f83,product,Bed linen,11.076891815935245,,
+Q149,cryptocurrency mining machines,oracle,1,dc4e3239-f1ab-5d0a-9d3c-fd19e75eb966,product,Machines and mechanical appliances,9.685469467660216,,
+Q149,cryptocurrency mining machines,oracle,2,9247ac77-4c51-5118-8b23-2a92461c711c,product,"Head-bands, linings, covers, hat foundations, hat frames, peaks and chinstraps",9.277733335746994,,
+Q149,cryptocurrency mining machines,oracle,3,b5f54395-7cf1-5808-ab2c-164c1c2f608e,product,One mounting bracket for an automatic data-processing unit,4.348234842517801,,
+Q149,cryptocurrency mining machines,oracle,4,e95c3d2a-a903-5eb7-86b4-41a8532d8700,product,"Tools, interchangeable",4.2636882478603235,,
+Q149,cryptocurrency mining machines,raw,1,dc4e3239-f1ab-5d0a-9d3c-fd19e75eb966,product,Machines and mechanical appliances,9.685469467660216,,
+Q149,cryptocurrency mining machines,raw,2,9247ac77-4c51-5118-8b23-2a92461c711c,product,"Head-bands, linings, covers, hat foundations, hat frames, peaks and chinstraps",9.277733335746994,,
+Q149,cryptocurrency mining machines,raw,3,b5f54395-7cf1-5808-ab2c-164c1c2f608e,product,One mounting bracket for an automatic data-processing unit,4.348234842517801,,
+Q149,cryptocurrency mining machines,raw,4,e95c3d2a-a903-5eb7-86b4-41a8532d8700,product,"Tools, interchangeable",4.2636882478603235,,
+Q151,supplier of lithium batteries,oracle,1,0c13a1b9-7058-5f77-86dd-46eeafe98353,company,Cevranolar Supply Trading,4.783742582823836,,
+Q151,supplier of lithium batteries,oracle,2,5e5ec88f-2f0d-52a5-b405-03c9e8a90cee,company,Bravatanek Supply Partners,4.783742582823836,,
+Q151,supplier of lithium batteries,oracle,3,acb8f8f6-b1a3-5e7a-975e-d679071e9945,company,Nerterin Product Supply,4.783742582823836,,
+Q151,supplier of lithium batteries,oracle,4,deaef603-a6cb-5f49-b875-064189a2608e,company,Yordawinor Trading Supply,4.783742582823836,,
+Q151,supplier of lithium batteries,oracle,5,0f82a0d6-ce12-57fe-9b58-84bf36d8b7d7,company,Lunalvan Import Distribution,4.546074278798047,,
+Q151,supplier of lithium batteries,oracle,6,2872c872-6280-5d32-afbb-adff9a05f8f7,company,Calheran Trade Procurement,4.453978813098332,,
+Q151,supplier of lithium batteries,oracle,7,616c053b-aa07-56d1-84a5-f286c7c55b90,company,Rivaneris Buying Group,4.313130636564664,,
+Q151,supplier of lithium batteries,oracle,8,77ed26a7-e694-5945-98cf-b9687e6ca49c,company,Brinvora Trade Distribution,0.9530924301380579,,
+Q151,supplier of lithium batteries,oracle,9,9260e823-d0d4-5125-9b94-229fc1d21197,company,Drenzelan Trade Supply,0.9530924301380579,,
+Q151,supplier of lithium batteries,oracle,10,b4f034d4-14a4-53b0-bc04-6376d20b582c,company,Adraevantis Supply Partners,0.9530924301380579,,
+Q151,supplier of lithium batteries,raw,1,0c13a1b9-7058-5f77-86dd-46eeafe98353,company,Cevranolar Supply Trading,3.9423049207878784,,
+Q151,supplier of lithium batteries,raw,2,5e5ec88f-2f0d-52a5-b405-03c9e8a90cee,company,Bravatanek Supply Partners,3.9423049207878784,,
+Q151,supplier of lithium batteries,raw,3,acb8f8f6-b1a3-5e7a-975e-d679071e9945,company,Nerterin Product Supply,3.9423049207878784,,
+Q151,supplier of lithium batteries,raw,4,deaef603-a6cb-5f49-b875-064189a2608e,company,Yordawinor Trading Supply,3.9423049207878784,,
+Q152,frozen tuna suppliers,oracle,1,b7f2ae36-4e6a-578b-a07a-cbecc424b0f2,company,Norsarin Supply Trading,9.301430554159623,3.0,3.0
+Q152,frozen tuna suppliers,oracle,2,c0d71989-3432-5978-aaa9-6e6cf688b0fb,company,Elarkelis Trade Supply,9.301430554159623,3.0,3.0
+Q152,frozen tuna suppliers,oracle,3,d2f7881e-6cdf-5735-95f8-f70fd904678b,company,Ravgavel Trading Network,9.301430554159623,3.0,3.0
+Q152,frozen tuna suppliers,oracle,4,78ea7f64-0570-5a12-b4c6-aa840b86567b,company,Dovaulron Trading Network,9.280719083801758,3.0,3.0
+Q152,frozen tuna suppliers,oracle,5,4546582a-d260-5d87-9a08-270f57114e74,company,Velcalis Commerce Supply,3.2659603331305673,,
+Q152,frozen tuna suppliers,oracle,6,f26b018e-a836-552e-bf79-97d1ff520f9a,company,Selnolaris Trading Network,3.2659603331305673,,
+Q152,frozen tuna suppliers,oracle,7,1fbd1e22-8f75-5828-bbed-d086e99e8329,company,Mirterin Trade Distribution,3.2452488627727014,,
+Q152,frozen tuna suppliers,oracle,8,8498ee55-8f0d-596e-8f6a-9a8f55bf0ae3,company,Quendaren Supply Trading,3.2452488627727014,,
+Q152,frozen tuna suppliers,oracle,9,38a1dadd-2acc-50ca-ab73-c8db8031620a,company,Cantafinora Wholesale Trading,3.1733286008772916,,
+Q152,frozen tuna suppliers,oracle,10,b472bef4-ae15-57f8-b0f5-07dd9e3921e1,company,Bravasarin Supply Trading,3.1733286008772916,,
+Q152,frozen tuna suppliers,raw,1,78ea7f64-0570-5a12-b4c6-aa840b86567b,company,Dovaulron Trading Network,8.779458544017707,3.0,3.0
+Q152,frozen tuna suppliers,raw,2,b7f2ae36-4e6a-578b-a07a-cbecc424b0f2,company,Norsarin Supply Trading,8.779458544017707,3.0,3.0
+Q152,frozen tuna suppliers,raw,3,c0d71989-3432-5978-aaa9-6e6cf688b0fb,company,Elarkelis Trade Supply,8.779458544017707,3.0,3.0
+Q152,frozen tuna suppliers,raw,4,d2f7881e-6cdf-5735-95f8-f70fd904678b,company,Ravgavel Trading Network,8.779458544017707,3.0,3.0
+Q152,frozen tuna suppliers,raw,5,1fbd1e22-8f75-5828-bbed-d086e99e8329,company,Mirterin Trade Distribution,2.7439883229886517,,
+Q152,frozen tuna suppliers,raw,6,4546582a-d260-5d87-9a08-270f57114e74,company,Velcalis Commerce Supply,2.7439883229886517,,
+Q152,frozen tuna suppliers,raw,7,8498ee55-8f0d-596e-8f6a-9a8f55bf0ae3,company,Quendaren Supply Trading,2.7439883229886517,,
+Q152,frozen tuna suppliers,raw,8,f26b018e-a836-552e-bf79-97d1ff520f9a,company,Selnolaris Trading Network,2.7439883229886517,,
+Q152,frozen tuna suppliers,raw,9,06182e13-7ca4-577f-a7a4-45d6190060cc,company,Valcoria Supply Trade,2.651356590735376,,
+Q152,frozen tuna suppliers,raw,10,38a1dadd-2acc-50ca-ab73-c8db8031620a,company,Cantafinora Wholesale Trading,2.651356590735376,,
+Q154,olive oil supplier in Algeria,oracle,1,10ddd3bc-3d26-5f84-b572-9f100e74a721,company,Lunriven Supply Trade,8.04618786298568,3.0,3.0
+Q154,olive oil supplier in Algeria,oracle,2,3af20cb3-a84d-5b2c-8575-1fbb13ca70ac,company,Nivamyren Wholesale Trading,8.025476392627814,3.0,3.0
+Q154,olive oil supplier in Algeria,oracle,3,3eaad4bc-3520-5de5-8db3-83e7354505d0,company,Kaivadunor Supply Trading,8.025476392627814,3.0,3.0
+Q154,olive oil supplier in Algeria,oracle,4,5624caca-2bd8-5529-a808-9287baf18709,company,Gavraisten Supply Trade,8.025476392627814,3.0,3.0
+Q154,olive oil supplier in Algeria,oracle,5,27e9756e-e4cc-5f66-a353-453e088fbe2d,company,Quendunor Product Supply,0.8376195434115583,,
+Q154,olive oil supplier in Algeria,oracle,6,4b27555e-a94f-508b-8f21-feba401c8c52,company,Mavselin Trading Network,0.8376195434115583,,
+Q154,olive oil supplier in Algeria,oracle,7,dcffd8c0-bcc1-539c-84ee-db3b478698e3,company,Dolantoran Trade Supply,0.8169080730536928,,
+Q154,olive oil supplier in Algeria,oracle,8,fee35769-4241-5502-a9a5-737d6ed7c4bc,company,Brinvenor Trade Distribution,0.8169080730536928,,
+Q154,olive oil supplier in Algeria,oracle,9,09955bbd-cf1a-5d96-b2d3-44cbe0f9c80b,company,Ulvabicor Trade Supply,0.7555687274335209,,
+Q154,olive oil supplier in Algeria,oracle,10,799a15fd-bbf8-574a-a619-028710642b16,company,Beljavor Supply Trade,0.7555687274335209,,
+Q154,olive oil supplier in Algeria,raw,1,10ddd3bc-3d26-5f84-b572-9f100e74a721,company,Lunriven Supply Trade,7.268025396796835,3.0,3.0
+Q154,olive oil supplier in Algeria,raw,2,3af20cb3-a84d-5b2c-8575-1fbb13ca70ac,company,Nivamyren Wholesale Trading,7.268025396796835,3.0,3.0
+Q154,olive oil supplier in Algeria,raw,3,3eaad4bc-3520-5de5-8db3-83e7354505d0,company,Kaivadunor Supply Trading,7.268025396796835,3.0,3.0
+Q154,olive oil supplier in Algeria,raw,4,5624caca-2bd8-5529-a808-9287baf18709,company,Gavraisten Supply Trade,7.268025396796835,3.0,3.0
+Q155,cotton t-shirt exporters,oracle,1,60e54c43-5ba3-593b-b803-a329c6be6c27,company,Brenauvalis Supply Trade,8.724224233833084,1.0,1.0
+Q155,cotton t-shirt exporters,oracle,2,9f62bb3d-3a3f-5344-be2f-a123fdc6eedb,company,Farariven Trading Network,8.724224233833084,1.0,1.0
+Q155,cotton t-shirt exporters,oracle,3,c57559eb-74f0-5e7b-8409-b84693704e77,company,Kaivalotra Trading Network,8.724224233833084,1.0,1.0
+Q155,cotton t-shirt exporters,oracle,4,fe370a72-0669-5c35-b177-0c2e9e5721e2,company,Nermavik Supply Partners,8.724224233833084,1.0,1.0
+Q155,cotton t-shirt exporters,oracle,5,4001b6a5-6dda-56e3-8cbf-be7d46d8bc86,company,Nerulron Supply Partners,8.166607917851756,3.0,3.0
+Q155,cotton t-shirt exporters,oracle,6,777bc4f8-1ca0-5785-8fbf-aa57891e0695,company,Nivazirel Supply Trade,8.166607917851756,3.0,3.0
+Q155,cotton t-shirt exporters,oracle,7,8815793d-4520-5b89-b9a9-5b3384907313,company,Ulvahelion Product Supply,8.166607917851756,3.0,3.0
+Q155,cotton t-shirt exporters,oracle,8,a98114e0-0105-5283-b66a-6cf5df626045,company,Yordazelan Supply Partners,8.166607917851756,3.0,3.0
+Q155,cotton t-shirt exporters,oracle,9,016d9065-4db3-5492-b532-8108d93bd805,company,Xelasalor Commerce Supply,6.271917347158545,,
+Q155,cotton t-shirt exporters,oracle,10,36dfd063-912f-5709-96b4-449056a0031e,company,Urvfosan Wholesale Trading,6.271917347158545,,
+Q155,cotton t-shirt exporters,raw,1,60e54c43-5ba3-593b-b803-a329c6be6c27,company,Brenauvalis Supply Trade,8.724224233833084,1.0,1.0
+Q155,cotton t-shirt exporters,raw,2,9f62bb3d-3a3f-5344-be2f-a123fdc6eedb,company,Farariven Trading Network,8.724224233833084,1.0,1.0
+Q155,cotton t-shirt exporters,raw,3,c57559eb-74f0-5e7b-8409-b84693704e77,company,Kaivalotra Trading Network,8.724224233833084,1.0,1.0
+Q155,cotton t-shirt exporters,raw,4,fe370a72-0669-5c35-b177-0c2e9e5721e2,company,Nermavik Supply Partners,8.724224233833084,1.0,1.0
+Q155,cotton t-shirt exporters,raw,5,4001b6a5-6dda-56e3-8cbf-be7d46d8bc86,company,Nerulron Supply Partners,8.166607917851756,3.0,3.0
+Q155,cotton t-shirt exporters,raw,6,777bc4f8-1ca0-5785-8fbf-aa57891e0695,company,Nivazirel Supply Trade,8.166607917851756,3.0,3.0
+Q155,cotton t-shirt exporters,raw,7,8815793d-4520-5b89-b9a9-5b3384907313,company,Ulvahelion Product Supply,8.166607917851756,3.0,3.0
+Q155,cotton t-shirt exporters,raw,8,a98114e0-0105-5283-b66a-6cf5df626045,company,Yordazelan Supply Partners,8.166607917851756,3.0,3.0
+Q155,cotton t-shirt exporters,raw,9,016d9065-4db3-5492-b532-8108d93bd805,company,Xelasalor Commerce Supply,6.271917347158545,,
+Q155,cotton t-shirt exporters,raw,10,36dfd063-912f-5709-96b4-449056a0031e,company,Urvfosan Wholesale Trading,6.271917347158545,,
+Q158,wholesale distributor in Bahamas,oracle,1,bb85e8e5-778c-505e-bab2-2038d5142d57,company,Fennfosan Wholesale Trading,6.300273325313603,3.0,3.0
+Q158,wholesale distributor in Bahamas,oracle,2,83e0ae8e-c0b8-5e59-b16f-fdf6877d72e8,company,Trelrilan Supply Trading,3.624626548266053,3.0,3.0
+Q158,wholesale distributor in Bahamas,raw,1,83e0ae8e-c0b8-5e59-b16f-fdf6877d72e8,company,Trelrilan Supply Trading,0.0,3.0,3.0
+Q158,wholesale distributor in Bahamas,raw,2,bb85e8e5-778c-505e-bab2-2038d5142d57,company,Fennfosan Wholesale Trading,0.0,3.0,3.0
+Q161,leather shoes that are not sports shoes,oracle,1,7c933095-6698-57fc-b913-78dd85b4d0cb,product,Sports footwear,17.0620369579324,0.0,0.0
+Q161,leather shoes that are not sports shoes,oracle,2,b176b1e5-c205-55a3-9249-52d3a72f09ac,product,Sports footwear,14.501950306748986,0.0,0.0
+Q161,leather shoes that are not sports shoes,oracle,3,915b31b8-b925-5748-9fe1-2a2f766c5964,product,Pretanned bovine leather sold by net mass,10.216984383295372,,
+Q161,leather shoes that are not sports shoes,oracle,4,96dab992-d531-5dd3-97bc-2a42e91aea46,product,Bovine full-grain leather sold by net mass,8.547534661412909,,
+Q161,leather shoes that are not sports shoes,oracle,5,baf55696-1623-5e9a-8576-ecb602a6310a,product,Cases and containers,6.179267372339255,,
+Q161,leather shoes that are not sports shoes,oracle,6,2a461e11-378b-5cf3-9b18-5812e0cc3b9a,product,Footwear,5.779130799463074,3.0,3.0
+Q161,leather shoes that are not sports shoes,oracle,7,e928bb4c-be41-5044-94e2-91d1dc8e3e4a,product,Footwear,5.426377361804296,2.0,2.0
+Q161,leather shoes that are not sports shoes,oracle,8,257ddb01-fdbe-5c60-bcdf-f1022d468a64,product,"Tobacco, (not stemmed or stripped)",5.360175718722424,,
+Q161,leather shoes that are not sports shoes,oracle,9,4188b073-a23d-54b8-9350-d718a0038e24,product,Precious-metal-clad material sold by net mass,5.138056388166031,,
+Q161,leather shoes that are not sports shoes,oracle,10,aba8bb5e-9e1b-5303-986a-4d63263de186,product,"Trailers, semi-trailers and other vehicles not mechanically propelled",4.683421766046843,,
+Q162,vegetable oil not from Bhutan,oracle,1,1aab1b4d-fb58-5b00-9919-84084d1ada3e,listing,"Petroleum oils and oils from bituminous minerals, not crude",22.56248501392767,,
+Q162,vegetable oil not from Bhutan,oracle,2,3e22a126-ba19-553f-86bc-c04c473b65fa,listing,"Petroleum oils and oils from bituminous minerals, not crude",22.56248501392767,,
+Q162,vegetable oil not from Bhutan,oracle,3,63b38ba7-a13a-565c-b88d-86359d86cd63,listing,"Petroleum oils and oils from bituminous minerals, not crude",22.56248501392767,,
+Q162,vegetable oil not from Bhutan,oracle,4,0190cd33-e8dd-57e9-8961-84e11f074992,listing,Oils,12.866119294887476,0.0,0.0
+Q162,vegetable oil not from Bhutan,oracle,5,183d2821-623b-55a5-bbad-449930ab3d5c,listing,Oils,12.866119294887476,0.0,0.0
+Q162,vegetable oil not from Bhutan,oracle,6,661b9304-5135-536d-95c2-d977cfa35187,listing,Oils,12.866119294887476,0.0,0.0
+Q162,vegetable oil not from Bhutan,oracle,7,ca86cac2-c0d0-53d0-bbf8-8a2bf49b7322,listing,Oils,12.866119294887476,0.0,0.0
+Q162,vegetable oil not from Bhutan,oracle,8,093923d9-a7cc-50a4-be42-741e0106fd54,listing,Liquid non-virgin olive oil,11.929733438950628,3.0,3.0
+Q162,vegetable oil not from Bhutan,oracle,9,262e9df0-f50f-5475-94a3-9868d6bcc95b,listing,Liquid non-virgin olive oil,11.929733438950628,3.0,3.0
+Q162,vegetable oil not from Bhutan,oracle,10,fd0b29bd-b603-5edb-988b-f2c9dc927268,listing,Liquid non-virgin olive oil,11.929733438950628,3.0,3.0
+Q162,vegetable oil not from Bhutan,raw,1,093923d9-a7cc-50a4-be42-741e0106fd54,listing,Liquid non-virgin olive oil,10.472003112605464,3.0,3.0
+Q162,vegetable oil not from Bhutan,raw,2,262e9df0-f50f-5475-94a3-9868d6bcc95b,listing,Liquid non-virgin olive oil,10.472003112605464,3.0,3.0
+Q162,vegetable oil not from Bhutan,raw,3,fd0b29bd-b603-5edb-988b-f2c9dc927268,listing,Liquid non-virgin olive oil,10.472003112605464,3.0,3.0
+Q162,vegetable oil not from Bhutan,raw,4,a77977fc-7891-5480-a7f6-83299a5be466,listing,Liquid refined rapeseed oil,10.451880105897096,3.0,3.0
+Q162,vegetable oil not from Bhutan,raw,5,f44488f1-8998-51d6-97f7-5c0d8c69f87e,listing,Liquid refined rapeseed oil,10.451880105897096,3.0,3.0
+Q162,vegetable oil not from Bhutan,raw,6,1aab1b4d-fb58-5b00-9919-84084d1ada3e,listing,"Petroleum oils and oils from bituminous minerals, not crude",9.151553871926282,,
+Q162,vegetable oil not from Bhutan,raw,7,3e22a126-ba19-553f-86bc-c04c473b65fa,listing,"Petroleum oils and oils from bituminous minerals, not crude",9.151553871926282,,
+Q162,vegetable oil not from Bhutan,raw,8,63b38ba7-a13a-565c-b88d-86359d86cd63,listing,"Petroleum oils and oils from bituminous minerals, not crude",9.151553871926282,,
+Q162,vegetable oil not from Bhutan,raw,9,0190cd33-e8dd-57e9-8961-84e11f074992,listing,Oils,9.025684553760966,0.0,0.0
+Q162,vegetable oil not from Bhutan,raw,10,183d2821-623b-55a5-bbad-449930ab3d5c,listing,Oils,9.025684553760966,0.0,0.0
+Q165,olive oill,oracle,1,093923d9-a7cc-50a4-be42-741e0106fd54,listing,Liquid non-virgin olive oil,18.22915580679436,3.0,3.0
+Q165,olive oill,oracle,2,262e9df0-f50f-5475-94a3-9868d6bcc95b,listing,Liquid non-virgin olive oil,18.22915580679436,3.0,3.0
+Q165,olive oill,oracle,3,fd0b29bd-b603-5edb-988b-f2c9dc927268,listing,Liquid non-virgin olive oil,18.22915580679436,3.0,3.0
+Q165,olive oill,oracle,4,1aab1b4d-fb58-5b00-9919-84084d1ada3e,listing,"Petroleum oils and oils from bituminous minerals, not crude",9.151553871926282,,
+Q165,olive oill,oracle,5,3e22a126-ba19-553f-86bc-c04c473b65fa,listing,"Petroleum oils and oils from bituminous minerals, not crude",9.151553871926282,,
+Q165,olive oill,oracle,6,63b38ba7-a13a-565c-b88d-86359d86cd63,listing,"Petroleum oils and oils from bituminous minerals, not crude",9.151553871926282,,
+Q165,olive oill,oracle,7,0190cd33-e8dd-57e9-8961-84e11f074992,listing,Oils,9.025684553760966,0.0,0.0
+Q165,olive oill,oracle,8,183d2821-623b-55a5-bbad-449930ab3d5c,listing,Oils,9.025684553760966,0.0,0.0
+Q165,olive oill,oracle,9,661b9304-5135-536d-95c2-d977cfa35187,listing,Oils,9.025684553760966,0.0,0.0
+Q165,olive oill,oracle,10,ca86cac2-c0d0-53d0-bbf8-8a2bf49b7322,listing,Oils,9.025684553760966,0.0,0.0
+Q165,olive oill,raw,1,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,17.549873763265847,,
+Q165,olive oill,raw,2,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",9.048022160289758,,
+Q165,olive oill,raw,3,6299ba56-be7b-5744-a9c8-a3ebf407e085,product,Oils,8.925044244397881,,
+Q165,olive oill,raw,4,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,7.657205973053164,,
+Q165,olive oill,raw,5,1aa0e39f-8489-5e1b-98a0-99eaa3a2bfae,product,Oil seeds,7.349650547791623,,
+Q165,olive oill,raw,6,4f26db9b-a5f7-5a9d-afb3-b4e7b886f4f4,product,Oil-cake and other solid residues,7.316684873892472,,
+Q165,olive oill,raw,7,c1208671-9194-568b-8c4c-34ae6e85116b,product,Liquid refined fixed vegetable oil,6.475368340478163,,
+Q165,olive oill,raw,8,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,4.0939572876114,,
+Q165,olive oill,raw,9,5b551003-6ceb-5449-a38c-1a04516185bf,product,Machinery,3.3240076965766296,,
+Q165,olive oill,raw,10,2b3ccf6f-3ea6-5159-a893-d23d26fd436e,product,Seamless steel line pipe sold by linear length,3.1338109530575866,,
+Q168,oil for lubricating engines and machinery,oracle,1,5b551003-6ceb-5449-a38c-1a04516185bf,product,Machinery,19.658636332429687,,
+Q168,oil for lubricating engines and machinery,oracle,2,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,16.031691874616897,3.0,3.0
+Q168,oil for lubricating engines and machinery,oracle,3,550686b9-8710-58cd-9842-47824c4db417,product,Engines,12.935778521180803,,
+Q168,oil for lubricating engines and machinery,oracle,4,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",10.702400184027656,1.0,1.0
+Q168,oil for lubricating engines and machinery,oracle,5,6299ba56-be7b-5744-a9c8-a3ebf407e085,product,Oils,9.622941346356328,,
+Q168,oil for lubricating engines and machinery,oracle,6,4f26db9b-a5f7-5a9d-afb3-b4e7b886f4f4,product,Oil-cake and other solid residues,9.159962836325608,,
+Q168,oil for lubricating engines and machinery,oracle,7,53a080b9-0b3e-5c77-91c5-0eefa269fa19,product,Data processing machinery,9.13522583871731,,
+Q168,oil for lubricating engines and machinery,oracle,8,0c575a57-9620-5bd2-86f3-95647734ee23,product,Data processing machinery,8.810938419078466,,
+Q168,oil for lubricating engines and machinery,oracle,9,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,8.283262702479746,0.0,0.0
+Q168,oil for lubricating engines and machinery,oracle,10,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,8.242922168022773,0.0,0.0
+Q168,oil for lubricating engines and machinery,raw,1,5b551003-6ceb-5449-a38c-1a04516185bf,product,Machinery,19.658636332429687,,
+Q168,oil for lubricating engines and machinery,raw,2,a50e5e03-976f-50e8-a2ac-5e410d5573b5,product,Liquid non-petroleum lubricating preparation,16.031691874616897,3.0,3.0
+Q168,oil for lubricating engines and machinery,raw,3,550686b9-8710-58cd-9842-47824c4db417,product,Engines,12.935778521180803,,
+Q168,oil for lubricating engines and machinery,raw,4,88da9823-81e4-5d51-b781-824f4cad22b7,product,"Petroleum oils and oils from bituminous minerals, not crude",10.702400184027656,1.0,1.0
+Q168,oil for lubricating engines and machinery,raw,5,6299ba56-be7b-5744-a9c8-a3ebf407e085,product,Oils,9.622941346356328,,
+Q168,oil for lubricating engines and machinery,raw,6,4f26db9b-a5f7-5a9d-afb3-b4e7b886f4f4,product,Oil-cake and other solid residues,9.159962836325608,,
+Q168,oil for lubricating engines and machinery,raw,7,53a080b9-0b3e-5c77-91c5-0eefa269fa19,product,Data processing machinery,9.13522583871731,,
+Q168,oil for lubricating engines and machinery,raw,8,0c575a57-9620-5bd2-86f3-95647734ee23,product,Data processing machinery,8.810938419078466,,
+Q168,oil for lubricating engines and machinery,raw,9,4d1eb693-7865-5a76-844e-bd12c68ef2ab,product,Liquid refined rapeseed oil,8.283262702479746,0.0,0.0
+Q168,oil for lubricating engines and machinery,raw,10,e9e21295-68e8-50b8-bc51-b5054f126a73,product,Liquid non-virgin olive oil,8.242922168022773,0.0,0.0
+Q169,things you use to brush your teeth,oracle,1,4cb29526-cdc5-5259-85d5-5c3e3f88baa1,listing,Brushes,11.448813956150284,3.0,3.0
+Q169,things you use to brush your teeth,oracle,2,b55867ac-43c7-54d0-ad76-9e6ac6ab0977,listing,Brushes,11.448813956150284,3.0,3.0
+Q169,things you use to brush your teeth,oracle,3,fb09c542-c71f-5e26-8a6a-8514e006d446,listing,Brushes,11.448813956150284,3.0,3.0
+Q169,things you use to brush your teeth,oracle,4,b6b65bb1-6567-5895-97fc-11c505a2ee5f,listing,"Brooms, brushes, mops, feather dusters, squeegees, hand operated mechanical floor sweepers",10.181018635457447,1.0,1.0
+Q169,things you use to brush your teeth,oracle,5,c7fb5704-33f4-5eff-8919-8077f0d83edd,listing,"Brooms, brushes, mops, feather dusters, squeegees, hand operated mechanical floor sweepers",10.181018635457447,1.0,1.0
+Q169,things you use to brush your teeth,oracle,6,62d25c67-ae63-5e74-96ab-c989d3d27946,listing,Dry food-use flavouring mixture,5.202187725547523,,
+Q169,things you use to brush your teeth,oracle,7,895f3c6b-375f-562c-b255-ae94a46f12a8,listing,Dry food-use flavouring mixture,5.202187725547523,,
+Q169,things you use to brush your teeth,oracle,8,999d0f53-facd-53eb-9128-ad7cf66e5e9e,listing,Dry food-use flavouring mixture,5.202187725547523,,
+Q169,things you use to brush your teeth,oracle,9,0d838771-d38c-51ef-a5d5-cc69d9cf5480,listing,Vehicles,3.9392774697826884,,
+Q169,things you use to brush your teeth,oracle,10,1438f992-4e8d-5cc7-b663-0075f4fd1739,listing,Vehicles,3.9392774697826884,,
+Q169,things you use to brush your teeth,raw,1,03ee455f-e008-5476-8010-7c406f4e4ed9,product,Brushes,10.622113745202029,,
+Q169,things you use to brush your teeth,raw,2,a06a268f-fc86-5460-86c4-aab45fe679b0,product,"Brooms, brushes, mops, feather dusters, squeegees, hand operated mechanical floor sweepers",9.44149044055502,,
+Q169,things you use to brush your teeth,raw,3,2587ff38-2f86-529a-ab85-2d4828eb1e4c,product,Dry food-use flavouring mixture,4.911977483710243,,
+Q169,things you use to brush your teeth,raw,4,05db6e0e-e17f-5382-a3a1-4576481563b6,product,Vehicles,3.938787173239827,,
+Q169,things you use to brush your teeth,raw,5,fea25582-c995-5b4d-9fce-5ef638f51417,product,Wood,3.938787173239827,,
+Q169,things you use to brush your teeth,raw,6,505f8564-cf0f-5b9e-bc70-a0133a22ff2d,product,Furniture,3.8494349405700827,,
+Q169,things you use to brush your teeth,raw,7,f7d0eaa9-7bca-5ce5-bffb-3dcf627dbbe7,product,Furniture,3.8494349405700827,,
+Q169,things you use to brush your teeth,raw,8,793e92f5-b0ed-55d0-a437-c93b85104ba7,product,packaged hand-tool assortment,3.787091272915352,,
+Q169,things you use to brush your teeth,raw,9,4236ba43-a883-5717-8355-3e008b77359d,product,Furniture,3.648650899495443,,
+Q169,things you use to brush your teeth,raw,10,8560aba8-acb4-52c6-86f1-03fb96e8e4c3,product,"Basketwork, wickerwork and other articles",3.547964272832609,,

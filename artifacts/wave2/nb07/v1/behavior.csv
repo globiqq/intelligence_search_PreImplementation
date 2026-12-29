@@ -1,0 +1,13 @@
+language,method,expected,false_accept,false_reject,gold,predicted,tp,precision,recall,f1
+ar,oracle,no_match,15,0,0,15,0,0.0,,0.0
+ar,oracle,clarification,0,1,1,0,0,,0.0,0.0
+ar,oracle,results,0,14,14,0,0,,0.0,0.0
+ar,raw,no_match,15,0,0,15,0,0.0,,0.0
+ar,raw,clarification,0,1,1,0,0,,0.0,0.0
+ar,raw,results,0,14,14,0,0,,0.0,0.0
+en,oracle,no_match,2,8,12,6,4,0.6666666666666666,0.3333333333333333,0.4444444444444444
+en,oracle,clarification,0,7,7,0,0,,0.0,0.0
+en,oracle,results,14,1,81,94,80,0.851063829787234,0.9876543209876543,0.9142857142857143
+en,raw,no_match,2,8,12,6,4,0.6666666666666666,0.3333333333333333,0.4444444444444444
+en,raw,clarification,3,3,7,7,4,0.5714285714285714,0.5714285714285714,0.5714285714285714
+en,raw,results,10,10,81,81,71,0.8765432098765432,0.8765432098765432,0.8765432098765432

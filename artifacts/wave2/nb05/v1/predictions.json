@@ -1,0 +1,3765 @@
+[
+  {
+    "query_id": "Q003",
+    "raw": "HS 030342",
+    "semantic_query": "",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "exact_identifier": "030342",
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "exact_identifier",
+        0,
+        9
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "exact_identifier"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q004",
+    "raw": "0203.29",
+    "semantic_query": "",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "exact_identifier": "020329",
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "exact_identifier",
+        0,
+        7
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "exact_identifier"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q006",
+    "raw": "610910",
+    "semantic_query": "",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "exact_identifier": "610910",
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "exact_identifier",
+        0,
+        6
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "exact_identifier"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q007",
+    "raw": "6403",
+    "semantic_query": "",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "exact_identifier": "6403",
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "exact_identifier",
+        0,
+        4
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "exact_identifier"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q008",
+    "raw": "8708",
+    "semantic_query": "",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "exact_identifier": "8708",
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "exact_identifier",
+        0,
+        4
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "exact_identifier"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q009",
+    "raw": "20230",
+    "semantic_query": "",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "exact_identifier": "20230",
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [
+      "malformed_identifier"
+    ],
+    "spans": [
+      [
+        "exact_identifier",
+        0,
+        5
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "exact_identifier"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q012",
+    "raw": "CMP-000249",
+    "semantic_query": "",
+    "target_grain": "company",
+    "intent": "code_lookup",
+    "exact_identifier": "CMP-000249",
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "exact_identifier",
+        0,
+        10
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "exact_identifier"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q013",
+    "raw": "851712",
+    "semantic_query": "",
+    "target_grain": "product",
+    "intent": "code_lookup",
+    "exact_identifier": "851712",
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "exact_identifier",
+        0,
+        6
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "exact_identifier"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q014",
+    "raw": "LST-999999",
+    "semantic_query": "",
+    "target_grain": "listing",
+    "intent": "code_lookup",
+    "exact_identifier": "LST-999999",
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "exact_identifier",
+        0,
+        10
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "exact_identifier"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q016",
+    "raw": "Liquid refined rapeseed oil",
+    "semantic_query": "Liquid refined rapeseed oil",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q017",
+    "raw": "One printed paperback book",
+    "semantic_query": "One printed paperback book",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q018",
+    "raw": "Headphones, earphones and combined microphone/speaker sets",
+    "semantic_query": "Headphones, earphones and combined microphone/speaker sets",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q019",
+    "raw": "Aluminium: waste and scrap",
+    "semantic_query": "Aluminium: waste and scrap",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q020",
+    "raw": "Tractors",
+    "semantic_query": "Tractors",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q023",
+    "raw": "Calendars",
+    "semantic_query": "Calendars",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q024",
+    "raw": "Leather",
+    "semantic_query": "Leather",
+    "target_grain": "product",
+    "intent": "explore_ambiguous",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [
+      "broad_product"
+    ],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q026",
+    "raw": "One agglomerated cork tile",
+    "semantic_query": "One agglomerated cork tile",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q027",
+    "raw": "Trelrilan Supply Trading",
+    "semantic_query": "Trelrilan Supply Trading",
+    "target_grain": "company",
+    "intent": "name_lookup",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q028",
+    "raw": "frozen tuna",
+    "semantic_query": "frozen tuna",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q029",
+    "raw": "olive oil",
+    "semantic_query": "olive oil",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q031",
+    "raw": "cotton t-shirts",
+    "semantic_query": "cotton t-shirts",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q032",
+    "raw": "sesame seeds",
+    "semantic_query": "sesame seeds",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q034",
+    "raw": "urea fertilizer",
+    "semantic_query": "urea fertilizer",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q035",
+    "raw": "crude petroleum oil",
+    "semantic_query": "crude petroleum oil",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q037",
+    "raw": "leather handbags",
+    "semantic_query": "leather handbags",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q038",
+    "raw": "hand tools",
+    "semantic_query": "hand tools",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q039",
+    "raw": "spark plugs",
+    "semantic_query": "spark plugs",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q041",
+    "raw": "baby napkins",
+    "semantic_query": "baby napkins",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q042",
+    "raw": "frozen beef",
+    "semantic_query": "frozen beef",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q043",
+    "raw": "dates",
+    "semantic_query": "dates",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q044",
+    "raw": "green tea",
+    "semantic_query": "green tea",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q047",
+    "raw": "steel pipes",
+    "semantic_query": "steel pipes",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q048",
+    "raw": "toys",
+    "semantic_query": "toys",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q049",
+    "raw": "vehicle bumpers",
+    "semantic_query": "vehicle bumpers",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q050",
+    "raw": "frozen tuna",
+    "semantic_query": "frozen tuna",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q051",
+    "raw": "olive oil",
+    "semantic_query": "olive oil",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q053",
+    "raw": "steel pipes",
+    "semantic_query": "steel pipes",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q055",
+    "raw": "fish caught at sea and sold frozen such as skipjack",
+    "semantic_query": "fish caught at sea and sold frozen such as skipjack",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q056",
+    "raw": "a drink made by pressing fruit with no alcohol",
+    "semantic_query": "a drink made by pressing fruit with no alcohol",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q057",
+    "raw": "things you use to brush your teeth",
+    "semantic_query": "things you use to brush your teeth",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q058",
+    "raw": "diapers for infants",
+    "semantic_query": "diapers for infants",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q059",
+    "raw": "bags that women carry on the shoulder",
+    "semantic_query": "bags that women carry on the shoulder",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q062",
+    "raw": "hard hat to protect workers' heads",
+    "semantic_query": "hard hat to protect workers' heads",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q063",
+    "raw": "food for pet cats and dogs",
+    "semantic_query": "food for pet cats and dogs",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q064",
+    "raw": "metal screws and bolts to hold things together",
+    "semantic_query": "metal screws and bolts to hold things together",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q066",
+    "raw": "appliance for squeezing juice from fruit",
+    "semantic_query": "appliance for squeezing juice from fruit",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [
+      "unresolved_location"
+    ],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q067",
+    "raw": "string instrument played with a bow",
+    "semantic_query": "string instrument played with a bow",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q068",
+    "raw": "liquid that stops a car engine freezing in winter",
+    "semantic_query": "liquid that stops a car engine freezing in winter",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q069",
+    "raw": "woven floor coverings for a living room",
+    "semantic_query": "woven floor coverings for a living room",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q070",
+    "raw": "shoes for playing basketball and tennis",
+    "semantic_query": "shoes for playing basketball and tennis",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q072",
+    "raw": "froen tuna",
+    "semantic_query": "froen tuna",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q073",
+    "raw": "oliv oil",
+    "semantic_query": "oliv oil",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q077",
+    "raw": "fertilser urea",
+    "semantic_query": "fertilser urea",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q078",
+    "raw": "headfones",
+    "semantic_query": "headfones",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q079",
+    "raw": "umberella",
+    "semantic_query": "umberella",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q081",
+    "raw": "alluminium scrap",
+    "semantic_query": "alluminium scrap",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q082",
+    "raw": "tomatoe",
+    "semantic_query": "tomatoe",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q083",
+    "raw": "sesame sead",
+    "semantic_query": "sesame sead",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q084",
+    "raw": "lether handbags",
+    "semantic_query": "lether handbags",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q105",
+    "raw": "olive oil from Algeria",
+    "semantic_query": "olive oil",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [
+      12
+    ],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "markets",
+        10,
+        22
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "markets"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q106",
+    "raw": "frozen tuna from Solomon Isds under 4.00 USD per KG",
+    "semantic_query": "frozen tuna",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": "KG",
+    "markets": [
+      90
+    ],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": {
+      "value": "4.00",
+      "unit": "KG",
+      "operator": "lt",
+      "currency": "USD"
+    },
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "markets",
+        12,
+        29
+      ],
+      [
+        "price",
+        30,
+        51
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "markets",
+        "price"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q108",
+    "raw": "cotton t-shirts under 9.00 USD per piece",
+    "semantic_query": "cotton t-shirts",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": "PCS",
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": {
+      "value": "9.00",
+      "unit": "PCS",
+      "operator": "lt",
+      "currency": "USD"
+    },
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "price",
+        16,
+        40
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "price"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q111",
+    "raw": "fertilizer from Algeria",
+    "semantic_query": "fertilizer",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [
+      12
+    ],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "markets",
+        11,
+        23
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "markets"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q114",
+    "raw": "tuna from Sweden",
+    "semantic_query": "tuna",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [
+      752
+    ],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "markets",
+        5,
+        16
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "markets"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q115",
+    "raw": "olive oil from Japan",
+    "semantic_query": "olive oil",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [
+      392
+    ],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "markets",
+        10,
+        20
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "markets"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q116",
+    "raw": "products sold per metre",
+    "semantic_query": "products",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": "M",
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "unit",
+        9,
+        23
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "unit"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q117",
+    "raw": "goods sold by square metre",
+    "semantic_query": "goods",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": "M2",
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "unit",
+        6,
+        26
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "unit"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q118",
+    "raw": "suppliers based in Algeria",
+    "semantic_query": "",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "exact_identifier": null,
+    "role": "supplier",
+    "business_type": null,
+    "unit": null,
+    "markets": [
+      12
+    ],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "markets",
+        10,
+        26
+      ],
+      [
+        "role",
+        0,
+        9
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "markets",
+        "role"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q119",
+    "raw": "importers in Antigua and Barbuda",
+    "semantic_query": "",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "exact_identifier": null,
+    "role": "importer",
+    "business_type": null,
+    "unit": null,
+    "markets": [
+      28
+    ],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "markets",
+        10,
+        32
+      ],
+      [
+        "role",
+        0,
+        9
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "markets",
+        "role"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q120",
+    "raw": "frozen beef or chicken from Botswana with MOQ at most 10 kg",
+    "semantic_query": "frozen beef or chicken",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": "KG",
+    "markets": [
+      72
+    ],
+    "excluded": [],
+    "quantity": null,
+    "moq": {
+      "value": "10",
+      "unit": "KG",
+      "operator": "le",
+      "currency": null
+    },
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "markets",
+        23,
+        36
+      ],
+      [
+        "moq",
+        42,
+        59
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "markets",
+        "moq"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q121",
+    "raw": "reliable supplier of olive oil or other vegetable oil, minimum order under 13 litres and below 5.00 USD per litre",
+    "semantic_query": "olive oil or other vegetable oil",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "exact_identifier": null,
+    "role": "supplier",
+    "business_type": null,
+    "unit": "L",
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": {
+      "value": "13",
+      "unit": "L",
+      "operator": "lt",
+      "currency": null
+    },
+    "stock": null,
+    "price": {
+      "value": "5.00",
+      "unit": "L",
+      "operator": "lt",
+      "currency": "USD"
+    },
+    "active": false,
+    "unsupported": [
+      "reliability"
+    ],
+    "ambiguity": [],
+    "spans": [
+      [
+        "moq",
+        55,
+        84
+      ],
+      [
+        "price",
+        89,
+        113
+      ],
+      [
+        "reliability",
+        0,
+        8
+      ],
+      [
+        "role",
+        9,
+        17
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "moq",
+        "price",
+        "reliability",
+        "role"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q122",
+    "raw": "halal certified frozen chicken supplier",
+    "semantic_query": "frozen chicken",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "exact_identifier": null,
+    "role": "supplier",
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [
+      "certification"
+    ],
+    "ambiguity": [],
+    "spans": [
+      [
+        "certification",
+        0,
+        5
+      ],
+      [
+        "certification",
+        6,
+        15
+      ],
+      [
+        "role",
+        31,
+        39
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "certification",
+        "role"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q123",
+    "raw": "ISO 9001 certified manufacturer of steel pipes with delivery within 30 days",
+    "semantic_query": "manufacturer of steel pipes",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [
+      "certification",
+      "lead_time"
+    ],
+    "ambiguity": [],
+    "spans": [
+      [
+        "certification",
+        0,
+        8
+      ],
+      [
+        "certification",
+        9,
+        18
+      ],
+      [
+        "lead_time",
+        52,
+        75
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "certification",
+        "lead_time"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q124",
+    "raw": "cheapest cotton t-shirts in stock",
+    "semantic_query": "cotton t-shirts",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": true,
+    "unsupported": [
+      "sort"
+    ],
+    "ambiguity": [],
+    "spans": [
+      [
+        "active",
+        25,
+        33
+      ],
+      [
+        "sort",
+        0,
+        8
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "active",
+        "sort"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q129",
+    "raw": "importer of fertilizer in Morocco",
+    "semantic_query": "fertilizer",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "exact_identifier": null,
+    "role": "importer",
+    "business_type": null,
+    "unit": null,
+    "markets": [
+      504
+    ],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "markets",
+        23,
+        33
+      ],
+      [
+        "role",
+        0,
+        8
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "markets",
+        "role"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q130",
+    "raw": "bulk frozen fish such as tuna in cartons of 20 kg",
+    "semantic_query": "bulk frozen fish such as tuna in",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [
+      "packaging"
+    ],
+    "ambiguity": [],
+    "spans": [
+      [
+        "packaging",
+        33,
+        49
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "packaging"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q131",
+    "raw": "oil",
+    "semantic_query": "oil",
+    "target_grain": "product",
+    "intent": "explore_ambiguous",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [
+      "broad_product"
+    ],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q132",
+    "raw": "bags",
+    "semantic_query": "bags",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q133",
+    "raw": "steel",
+    "semantic_query": "steel",
+    "target_grain": "product",
+    "intent": "explore_ambiguous",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [
+      "broad_product"
+    ],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q134",
+    "raw": "tubes",
+    "semantic_query": "tubes",
+    "target_grain": "product",
+    "intent": "explore_ambiguous",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [
+      "broad_product"
+    ],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q135",
+    "raw": "cotton",
+    "semantic_query": "cotton",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q138",
+    "raw": "glass",
+    "semantic_query": "glass",
+    "target_grain": "product",
+    "intent": "name_lookup",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q139",
+    "raw": "paper",
+    "semantic_query": "paper",
+    "target_grain": "product",
+    "intent": "explore_ambiguous",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [
+      "broad_product"
+    ],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q142",
+    "raw": "solar panels",
+    "semantic_query": "solar panels",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q144",
+    "raw": "frozen salmon fillets",
+    "semantic_query": "frozen salmon fillets",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q145",
+    "raw": "unmanned aerial vehicles drones",
+    "semantic_query": "unmanned aerial vehicles drones",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q146",
+    "raw": "liquefied natural gas",
+    "semantic_query": "liquefied natural gas",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q147",
+    "raw": "live camels",
+    "semantic_query": "live camels",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q148",
+    "raw": "hospital beds",
+    "semantic_query": "hospital beds",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q149",
+    "raw": "cryptocurrency mining machines",
+    "semantic_query": "cryptocurrency mining machines",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q151",
+    "raw": "supplier of lithium batteries",
+    "semantic_query": "lithium batteries",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "exact_identifier": null,
+    "role": "supplier",
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "role",
+        0,
+        8
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "role"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q152",
+    "raw": "frozen tuna suppliers",
+    "semantic_query": "frozen tuna",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "exact_identifier": null,
+    "role": "supplier",
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "role",
+        12,
+        21
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "role"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q154",
+    "raw": "olive oil supplier in Algeria",
+    "semantic_query": "olive oil",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "exact_identifier": null,
+    "role": "supplier",
+    "business_type": null,
+    "unit": null,
+    "markets": [
+      12
+    ],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "markets",
+        19,
+        29
+      ],
+      [
+        "role",
+        10,
+        18
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "markets",
+        "role"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q155",
+    "raw": "cotton t-shirt exporters",
+    "semantic_query": "cotton t-shirt",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "exact_identifier": null,
+    "role": "supplier",
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "role",
+        15,
+        24
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "role"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q158",
+    "raw": "wholesale distributor in Bahamas",
+    "semantic_query": "",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": "wholesale_distributor",
+    "unit": null,
+    "markets": [
+      44
+    ],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "business_type",
+        0,
+        21
+      ],
+      [
+        "markets",
+        22,
+        32
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "business_type",
+        "markets"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q161",
+    "raw": "leather shoes that are not sports shoes",
+    "semantic_query": "leather shoes that are not sports shoes",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [
+      "negation"
+    ],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q162",
+    "raw": "vegetable oil not from Bhutan",
+    "semantic_query": "vegetable oil",
+    "target_grain": "listing",
+    "intent": "listing_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [
+      64
+    ],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "excluded",
+        14,
+        29
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "excluded"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q165",
+    "raw": "olive oill",
+    "semantic_query": "olive oill",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q168",
+    "raw": "oil for lubricating engines and machinery",
+    "semantic_query": "oil for lubricating engines and machinery",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q169",
+    "raw": "things you use to brush your teeth",
+    "semantic_query": "things you use to brush your teeth",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q086",
+    "raw": "تونة مجمدة",
+    "semantic_query": "تونة مجمدة",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q087",
+    "raw": "زيت الزيتون",
+    "semantic_query": "زيت الزيتون",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q089",
+    "raw": "شاي أخضر",
+    "semantic_query": "شاي أخضر",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q090",
+    "raw": "تمور",
+    "semantic_query": "تمور",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q092",
+    "raw": "سماد اليوريا",
+    "semantic_query": "سماد اليوريا",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q094",
+    "raw": "حقائب يد نسائية",
+    "semantic_query": "حقائب يد نسائية",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q097",
+    "raw": "ملابس نسائية",
+    "semantic_query": "ملابس نسائية",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q098",
+    "raw": "أحذية رياضية",
+    "semantic_query": "أحذية رياضية",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q099",
+    "raw": "خردة الألمنيوم",
+    "semantic_query": "خردة الألمنيوم",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q100",
+    "raw": "بذور السمسم",
+    "semantic_query": "بذور السمسم",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q101",
+    "raw": "مياه معدنية",
+    "semantic_query": "مياه معدنية",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q103",
+    "raw": "سماعات الرأس",
+    "semantic_query": "سماعات الرأس",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q104",
+    "raw": "حقائب يد نسائيه",
+    "semantic_query": "حقائب يد نسائيه",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q140",
+    "raw": "زيت",
+    "semantic_query": "زيت",
+    "target_grain": "product",
+    "intent": "product_search",
+    "exact_identifier": null,
+    "role": null,
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [],
+    "provenance": {
+      "explicit": [],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  },
+  {
+    "query_id": "Q156",
+    "raw": "موردو زيت الزيتون",
+    "semantic_query": "زيت الزيتون",
+    "target_grain": "company",
+    "intent": "supplier_search",
+    "exact_identifier": null,
+    "role": "supplier",
+    "business_type": null,
+    "unit": null,
+    "markets": [],
+    "excluded": [],
+    "quantity": null,
+    "moq": null,
+    "stock": null,
+    "price": null,
+    "active": false,
+    "unsupported": [],
+    "ambiguity": [],
+    "spans": [
+      [
+        "role",
+        0,
+        5
+      ]
+    ],
+    "provenance": {
+      "explicit": [
+        "role"
+      ],
+      "inferred": [
+        "intent",
+        "target_grain"
+      ],
+      "absent": "unknown"
+    }
+  }
+]
